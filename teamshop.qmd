@@ -1,0 +1,29 @@
+---
+title: "Teamshop"
+description: "Vereinskleidung der TSG Niederdorfelden - Trikots, Trainingsanzuege und Fanartikel."
+---
+
+Im Teamshop gibt es Vereinskleidung im TSG-Design: Trikots, Trainingsanzuege,
+Jacken und Taschen - fuer Mannschaften wie fuer Mitglieder und Fans.
+
+::: {.tsg-infobox}
+**Shop verlinken:** Die Adresse des Shop-Partners hier eintragen. Ein
+Online-Shop wird **verlinkt** und nicht eingebettet - so bleibt die Homepage
+frei von fremden Cookies.
+:::
+
+<!-- [Zum Teamshop](https://...){.btn .btn-primary} -->
+
+## Bestellung ueber den Verein
+
+- Sammelbestellungen fuer Mannschaften laufen ueber die Abteilungsleitung.
+- Beflockung mit Name und Nummer ist moeglich.
+- Lieferzeit: TODO
+
+## Fragen zur Bestellung
+
+```{r}
+source("R/tsg_content.R")
+tsg_ansprechpartner("verein")
+tsg_stand()
+```

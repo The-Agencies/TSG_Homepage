@@ -1,0 +1,22 @@
+# Abteilungsstruktur - steuert die Kacheln auf der Startseite.
+# Reihenfolge hier = Reihenfolge auf der Startseite.
+abteilungen:
+  - id: fussball
+    name: "Fussball"
+    kurz: "Senioren, Junioren, Alte Herren und Schiedsrichter."
+    link: "fussball/index.qmd"
+
+  - id: tischtennis
+    name: "Tischtennis"
+    kurz: "Herrenmannschaft, Jugend und offenes Training."
+    link: "tischtennis/index.qmd"
+
+  - id: turnen
+    name: "Turnen & Sportsfun"
+    kurz: "Gymnastik, Kinderturnen und Leichtathletik."
+    link: "turnen/index.qmd"
+
+  - id: skyline-run
+    name: "Dorfelder Skyline Run"
+    kurz: "Der Volkslauf der TSG - Strecken, Ausschreibung, Laufkurs."
+    link: "skyline-run/index.qmd"

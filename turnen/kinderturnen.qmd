@@ -1,0 +1,30 @@
+---
+title: "Kinderturnen"
+description: "Eltern-Kind-Turnen und Kinderturnen bei der TSG Niederdorfelden."
+---
+
+Beim Kinderturnen stehen Bewegung, Koordination und Spiel im Vordergrund:
+Geraetelandschaften, Bewegungsspiele und erste turnerische Grundformen.
+
+## Gruppen und Zeiten
+
+```{r}
+source("R/tsg_content.R")
+zeiten <- Filter(function(z) identical(z$abteilung, "turnen") &&
+                   grepl("Turnen", z$gruppe), tsg_data("trainingszeiten")$einheiten)
+tsg_tabelle(zeiten, c("Gruppe" = "gruppe", "Tag" = "tag", "Uhrzeit" = "uhrzeit",
+                      "Ort" = "ort", "Leitung" = "leitung"))
+```
+
+## Hinweise fuer Eltern
+
+- **Eltern-Kind-Turnen:** fuer Kinder ab etwa zwei Jahren in Begleitung eines
+  Elternteils.
+- **Kinderturnen:** ab vier Jahren ohne Begleitung.
+- Bitte bequeme Sportkleidung, Turnschlaeppchen oder Stoppersocken mitbringen.
+- Die Gruppengroesse ist begrenzt - bitte vorab kurz Kontakt aufnehmen.
+
+```{r}
+tsg_ansprechpartner("turnen")
+tsg_stand()
+```

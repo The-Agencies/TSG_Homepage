@@ -1,0 +1,37 @@
+---
+title: "Spielerpassantrag"
+description: "Spielerpass beantragen bei der TSG Niederdorfelden - Ablauf, Unterlagen und Fristen."
+---
+
+Wer am Punktspielbetrieb teilnehmen will, braucht einen Spielerpass des
+Hessischen Fussball-Verbandes. Der Antrag laeuft immer ueber den Verein.
+
+## Ablauf
+
+1. **Antrag ausfuellen** - Formular vollstaendig ausfuellen und unterschreiben
+   (bei Minderjaehrigen durch eine erziehungsberechtigte Person).
+2. **Passbild** beilegen.
+3. **Bei Vereinswechsel:** zusaetzlich die Abmeldung beim bisherigen Verein.
+4. **Abgabe** bei der Abteilungs- bzw. Jugendleitung oder im Vereinsheim.
+5. **Bearbeitung** durch den Verein beim Verband; die Spielberechtigung wird
+   anschliessend mitgeteilt.
+
+::: {.tsg-infobox}
+**Formular hinterlegen:** PDF nach `dateien/spielerpassantrag.pdf` legen und
+den Link unten einkommentieren. Alternativ auf das Antragsformular des
+Hessischen Fussball-Verbandes verlinken.
+:::
+
+<!-- [Spielerpassantrag (PDF)](../dateien/spielerpassantrag.pdf) -->
+
+## Wichtige Hinweise
+
+- Wechselfristen des Verbandes beachten (Sommer- und Winterwechselperiode).
+- Ohne gueltigen Pass ist ein Einsatz im Punktspiel nicht moeglich.
+- Fragen beantwortet der Spielausschuss bzw. die Jugendleitung.
+
+```{r}
+source("R/tsg_content.R")
+tsg_ansprechpartner("fussball")
+tsg_stand()
+```

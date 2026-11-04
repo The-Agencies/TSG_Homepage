@@ -1,0 +1,59 @@
+---
+title: "Impressum"
+description: "Impressum der TSG 1905 Niederdorfelden e.V."
+toc: false
+---
+
+```{r}
+source("R/tsg_content.R")
+v <- tsg_data("verein")
+```
+
+::: {.tsg-infobox}
+**Rechtlicher Hinweis:** Dieses Impressum ist ein Geruest. Vor der
+Veroeffentlichung muessen die Angaben vom Vorstand geprueft und vervollstaendigt
+werden (Paragraf 5 DDG, frueher Paragraf 5 TMG, und Paragraf 18 Absatz 2 MStV).
+:::
+
+## Angaben gemaess Paragraf 5 DDG
+
+```{r}
+tsg_html(sprintf(
+  '<p><strong>%s</strong><br>%s<br>%s %s</p>
+   <p>Registergericht: %s<br>Registernummer: %s</p>
+   <p>Vertreten durch: %s</p>',
+  v$name, v$strasse, v$plz, v$ort,
+  v$registergericht, v$registernummer, v$vertretungsberechtigt))
+```
+
+## Kontakt
+
+```{r}
+tsg_html(sprintf('<p>Telefon: %s<br>E-Mail: %s</p>',
+                 v$telefon, gsub("@", "&#64;", v$mail, fixed = TRUE)))
+```
+
+## Verantwortlich fuer den Inhalt nach Paragraf 18 Absatz 2 MStV
+
+TODO: Name und Anschrift der verantwortlichen Person (muss eine natuerliche
+Person mit ladungsfaehiger Anschrift im Inland sein).
+
+## Streitschlichtung
+
+Die Europaeische Kommission stellt eine Plattform zur Online-Streitbeilegung
+bereit. Wir sind nicht verpflichtet und nicht bereit, an einem
+Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle
+teilzunehmen.
+
+## Haftung fuer Inhalte und Links
+
+Als Diensteanbieter sind wir fuer eigene Inhalte auf diesen Seiten nach den
+allgemeinen Gesetzen verantwortlich. Fuer die Inhalte externer Links sind
+ausschliesslich deren Betreiber verantwortlich. Zum Zeitpunkt der Verlinkung
+waren keine rechtswidrigen Inhalte erkennbar.
+
+## Urheberrecht
+
+Die durch den Verein erstellten Inhalte und Werke auf diesen Seiten
+unterliegen dem deutschen Urheberrecht. Beitraege Dritter sind als solche
+gekennzeichnet.

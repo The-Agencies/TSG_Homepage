@@ -1,0 +1,37 @@
+---
+title: "TSG Laufkurs"
+description: "Der Laufkurs der TSG Niederdorfelden - in zehn Wochen vorbereitet zum Dorfelder Skyline Run."
+---
+
+Der TSG Laufkurs bereitet Einsteigerinnen und Einsteiger auf den
+[Dorfelder Skyline Run](index.qmd) vor. Trainiert wird in der Gruppe, im
+lockeren Tempo und mit wachsender Dauer.
+
+## Eckdaten
+
+| | |
+|---|---|
+| Dauer | TODO Wochen |
+| Termine | TODO |
+| Treffpunkt | Sportgelaende Am Sportfeld |
+| Leitung | N.N. |
+| Kosten | fuer Mitglieder kostenfrei, sonst TODO |
+
+: Eckdaten zum Laufkurs {.tsg-table}
+
+## Fuer wen ist der Kurs?
+
+- Fuer alle, die bei null anfangen oder nach laengerer Pause wieder einsteigen
+- Fuer Laeuferinnen und Laeufer, die regelmaessig in der Gruppe laufen moechten
+- Vorkenntnisse sind nicht noetig
+
+## Was mitbringen?
+
+Laufschuhe, wetterangepasste Kleidung und ein Getraenk. Alles Weitere
+bespricht die Kursleitung beim ersten Termin.
+
+```{r}
+source("R/tsg_content.R")
+tsg_ansprechpartner("skyline-run")
+tsg_stand()
+```

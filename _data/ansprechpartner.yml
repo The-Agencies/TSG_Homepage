@@ -1,0 +1,49 @@
+# Ansprechpartner je Abteilung. Das Feld "abteilung" kann mehrere Werte haben.
+personen:
+  - funktion: "Abteilungsleitung Fussball"
+    name: "N.N."
+    mail: "fussball@tsg-niederdorfelden.de"
+    telefon: ""
+    abteilung: [fussball]
+
+  - funktion: "Jugendleitung Fussball"
+    name: "N.N."
+    mail: "jugend@tsg-niederdorfelden.de"
+    telefon: ""
+    abteilung: [fussball]
+
+  - funktion: "Schiedsrichterobmann/-frau"
+    name: "N.N."
+    mail: "schiedsrichter@tsg-niederdorfelden.de"
+    telefon: ""
+    abteilung: [fussball]
+
+  - funktion: "Abteilungsleitung Tischtennis"
+    name: "N.N."
+    mail: "tischtennis@tsg-niederdorfelden.de"
+    telefon: ""
+    abteilung: [tischtennis]
+
+  - funktion: "Abteilungsleitung Turnen & Sportsfun"
+    name: "N.N."
+    mail: "turnen@tsg-niederdorfelden.de"
+    telefon: ""
+    abteilung: [turnen]
+
+  - funktion: "Organisation Skyline Run"
+    name: "N.N."
+    mail: "skylinerun@tsg-niederdorfelden.de"
+    telefon: ""
+    abteilung: [skyline-run]
+
+  - funktion: "Vermietung Vereinsheim"
+    name: "N.N."
+    mail: "vereinsheim@tsg-niederdorfelden.de"
+    telefon: ""
+    abteilung: [verein]
+
+  - funktion: "Webredaktion"
+    name: "N.N."
+    mail: "web@tsg-niederdorfelden.de"
+    telefon: ""
+    abteilung: [verein]

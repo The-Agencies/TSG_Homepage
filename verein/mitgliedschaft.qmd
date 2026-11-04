@@ -1,0 +1,49 @@
+---
+title: "Mitgliedschaft & Abmeldungen"
+description: "Mitglied werden bei der TSG Niederdorfelden - Beitraege, Aufnahmeantrag und Kuendigung."
+---
+
+## Mitglied werden
+
+Ein Probetraining ist in allen Abteilungen jederzeit und unverbindlich
+moeglich. Fuer die Aufnahme wird der Aufnahmeantrag ausgefuellt, unterschrieben
+und bei der Abteilungsleitung oder im Vereinsheim abgegeben.
+
+::: {.tsg-infobox}
+**Aufnahmeantrag:** `dateien/aufnahmeantrag.pdf` im Projekt hinterlegen und
+hier verlinken.
+<!-- [Aufnahmeantrag (PDF)](../dateien/aufnahmeantrag.pdf) -->
+:::
+
+## Beitraege
+
+<!-- Redaktion: Beitragssaetze nach Beschluss der Mitgliederversammlung pflegen. -->
+
+| Mitgliedschaft | Beitrag pro Jahr |
+|----------------|------------------|
+| Kinder und Jugendliche | TODO |
+| Erwachsene | TODO |
+| Familien | TODO |
+| Passive Mitglieder | TODO |
+
+: Beitragsuebersicht {.tsg-table tbl-colwidths="[60,40]"}
+
+Der Beitrag wird per SEPA-Lastschrift eingezogen.
+
+## Abmeldung
+
+Die Kuendigung der Mitgliedschaft erfolgt schriftlich (Brief oder E-Mail) unter
+Einhaltung der in der [Satzung](satzung.qmd) genannten Frist zum Ende des
+Geschaeftsjahres.
+
+```{r}
+source("R/tsg_content.R")
+tsg_kontaktblock()
+```
+
+## Fragen zur Mitgliedschaft
+
+```{r}
+tsg_ansprechpartner("verein")
+tsg_stand()
+```

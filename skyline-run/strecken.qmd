@@ -1,0 +1,40 @@
+---
+title: "Strecken"
+description: "Die Strecken des Dorfelder Skyline Run - Laengen, Verlauf und Untergrund."
+---
+
+## Streckenuebersicht
+
+| Strecke | Laenge | Runden | Untergrund |
+|---------|--------|--------|------------|
+| Bambinilauf | TODO | 1 | Sportplatz |
+| Schuelerlauf | TODO | TODO | Asphalt / Feldweg |
+| Hauptlauf | TODO | TODO | Asphalt / Feldweg |
+| Walking | TODO | TODO | Feldweg |
+
+: Strecken des Dorfelder Skyline Run {.tsg-table}
+
+## Streckenverlauf
+
+Start und Ziel liegen am Sportgelaende. Die Strecke fuehrt durch die Feldlage
+rund um Niederdorfelden - bei klarer Sicht mit Blick auf die Frankfurter
+Skyline, die dem Lauf seinen Namen gibt.
+
+::: {.tsg-infobox}
+**Kartenmaterial einbinden:** Streckenplan als Bild nach
+`images/skyline-run/strecke.png` legen und hier mit
+`![Streckenplan](../images/skyline-run/strecke.png)` einbinden. GPX-Dateien
+koennen unter `dateien/` abgelegt und verlinkt werden.
+:::
+
+## Hinweise
+
+- Die Strecke ist markiert und an den Kreuzungspunkten durch Helfer gesichert.
+- Verpflegungsstellen: TODO
+- Die Laufstrecke ist auch ausserhalb der Veranstaltung frei zugaenglich und
+  eignet sich fuer das Training im [TSG Laufkurs](laufkurs.qmd).
+
+```{r}
+source("R/tsg_content.R")
+tsg_stand()
+```

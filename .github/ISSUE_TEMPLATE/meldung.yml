@@ -1,0 +1,49 @@
+name: "Meldung einreichen"
+description: "Spielbericht, Ankuendigung oder Terminhinweis an die Webredaktion"
+title: "[Meldung] "
+labels: ["inhalt", "meldung"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Mit diesem Formular koennen Abteilungen Meldungen einreichen, ohne
+        selbst Dateien zu bearbeiten. Die Webredaktion erstellt daraus den
+        Beitrag.
+
+  - type: dropdown
+    id: abteilung
+    attributes:
+      label: Abteilung
+      options: [Fussball, Tischtennis, Turnen, Skyline Run, Verein]
+    validations:
+      required: true
+
+  - type: input
+    id: titel
+    attributes:
+      label: Ueberschrift
+      placeholder: "Derbysieg der Ersten"
+    validations:
+      required: true
+
+  - type: textarea
+    id: text
+    attributes:
+      label: Text der Meldung
+      description: "Wer, was, wann, wo - gerne in ganzen Saetzen."
+    validations:
+      required: true
+
+  - type: input
+    id: termin
+    attributes:
+      label: Zugehoeriger Termin (optional)
+      placeholder: "2026-06-20, 10:00 Uhr, Sportgelaende"
+
+  - type: checkboxes
+    id: bilder
+    attributes:
+      label: Bilder
+      options:
+        - label: "Ich haenge Bilder an dieses Formular an."
+        - label: "Fuer alle erkennbaren Personen liegt eine Einwilligung zur Veroeffentlichung vor."

@@ -1,0 +1,36 @@
+---
+title: "Chronik"
+description: "Die Geschichte der TSG 1905 Niederdorfelden seit der Gruendung."
+---
+
+```{r}
+source("R/tsg_content.R")
+```
+
+Seit **1905** gibt es organisierten Sport in Niederdorfelden. Die folgende
+Zeitleiste ist ein Geruest - die Redaktion ergaenzt die Eintraege aus den
+Festschriften und Protokollen des Vereins.
+
+## Zeitleiste
+
+::: {.tsg-infobox}
+**Redaktionshinweis:** Jahreszahlen und Ereignisse unten ergaenzen. Historische
+Fotos nach `images/chronik/` legen und mit
+`![Bildunterschrift](../images/chronik/datei.jpg)` einbinden.
+:::
+
+**1905** - Gruendung der Turn- und Sportgemeinde Niederdorfelden.
+
+**TODO** - Aufbau der Fussballabteilung.
+
+**TODO** - Gruendung der Tischtennisabteilung.
+
+**TODO** - Einweihung des Vereinsheims am Sportfeld.
+
+**TODO** - Erster Dorfelder Skyline Run.
+
+**2005** - 100-jaehriges Vereinsjubilaeum.
+
+```{r}
+tsg_stand()
+```

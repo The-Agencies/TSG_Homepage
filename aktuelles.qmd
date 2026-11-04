@@ -1,0 +1,27 @@
+---
+title: "Aktuelles"
+description: "Berichte, Ankuendigungen und Meldungen aus allen Abteilungen der TSG Niederdorfelden."
+toc: false
+listing:
+  id: alle-beitraege
+  contents: beitraege
+  type: default
+  sort: "date desc"
+  page-size: 12
+  fields: [image, date, title, description, categories, author]
+  image-placeholder: images/tsg-logo.png
+  date-format: "DD.MM.YYYY"
+  categories: true
+  sort-ui: [date, title]
+  filter-ui: true
+  feed:
+    title: "TSG 1905 Niederdorfelden - Aktuelles"
+    items: 20
+---
+
+Alle Meldungen des Vereins - ueber die Kategorien rechts laesst sich nach
+Abteilungen filtern. Den Nachrichtenstrom gibt es auch als
+[RSS-Feed](aktuelles.xml).
+
+::: {#alle-beitraege}
+:::

@@ -1,0 +1,44 @@
+---
+title: "Die TSG"
+description: "Turn- und Sportgemeinde 1905 Niederdorfelden e.V. - Verein, Gremien und Mitgliedschaft."
+---
+
+Die Turn- und Sportgemeinde 1905 Niederdorfelden e.V. ist der Sportverein der
+Gemeinde Niederdorfelden. Unter einem Dach bieten wir Fussball, Tischtennis
+sowie Turnen & Sportsfun an - vom Bambini-Training bis zur Gymnastikgruppe.
+
+```{r}
+source("R/tsg_content.R")
+tsg_abteilungskacheln(basis = "../")
+```
+
+## Der Verein auf einen Blick
+
+```{r}
+v <- tsg_data("verein")
+tsg_html(sprintf(
+  '<table class="tsg-table"><tbody>
+     <tr><th style="width:14rem">Name</th><td>%s</td></tr>
+     <tr><th>Gegruendet</th><td>%s</td></tr>
+     <tr><th>Anschrift</th><td>%s, %s %s</td></tr>
+     <tr><th>Register</th><td>%s, %s</td></tr>
+     <tr><th>Vertretung</th><td>%s</td></tr>
+   </tbody></table>',
+  v$name, v$gruendungsjahr, v$strasse, v$plz, v$ort,
+  v$registergericht, v$registernummer, v$vertretungsberechtigt))
+```
+
+## Gremien
+
+- [Vorstand](vorstand.qmd) - die Vereinsfuehrung nach Paragraf 26 BGB
+- [Aeltestenrat](aeltestenrat.qmd) - beratendes Gremium des Vereins
+
+## Mitmachen
+
+Eine Mitgliedschaft ist in jeder Abteilung moeglich; ein Probetraining ist
+jederzeit und unverbindlich moeglich. Alles Weitere steht unter
+[Mitgliedschaft & Abmeldungen](mitgliedschaft.qmd).
+
+```{r}
+tsg_stand()
+```

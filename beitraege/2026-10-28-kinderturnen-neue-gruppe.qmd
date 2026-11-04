@@ -1,0 +1,20 @@
+---
+title: "Kinderturnen: Neue Gruppe ab November"
+description: "Die Abteilung Turnen & Sportsfun richtet eine zusaetzliche Gruppe fuer Kinder von vier bis sieben Jahren ein."
+author: "Abteilung Turnen & Sportsfun"
+date: 2026-10-28
+categories: [Turnen]
+image: ../images/slider/platzhalter-3.svg
+image-alt: "Platzhalterbild Kinderturnen"
+---
+
+Wegen der grossen Nachfrage richten wir eine zusaetzliche Kinderturngruppe
+ein. Eine Schnupperstunde ist jederzeit moeglich, eine Anmeldung vorab ist
+nicht noetig.
+
+Weitere Informationen auf der Seite
+[Kinderturnen](../turnen/kinderturnen.qmd).
+
+::: {.tsg-infobox}
+**Beispielbeitrag** - dient nur der Demonstration und kann entfernt werden.
+:::

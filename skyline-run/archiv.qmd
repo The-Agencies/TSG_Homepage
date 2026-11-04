@@ -1,0 +1,40 @@
+---
+title: "Archiv frueherer Laeufe"
+description: "Ergebnisse, Berichte und Bilder der vergangenen Auflagen des Dorfelder Skyline Run."
+---
+
+Hier werden die vergangenen Auflagen des Dorfelder Skyline Run dokumentiert.
+Die jeweils aktuelle Ausschreibung steht unter
+[Ausschreibung](ausschreibung.qmd).
+
+## 3. Dorfelder Skyline Run
+
+- Datum: TODO
+- Teilnehmerzahl: TODO
+- Ergebnisliste: `dateien/skyline-run-3-ergebnisse.pdf` hinterlegen und
+  verlinken
+- Bericht: unter [Aktuelles](../aktuelles.qmd) verlinken
+
+## 2. Dorfelder Skyline Run
+
+- Datum: TODO
+- Teilnehmerzahl: TODO
+- Ergebnisliste: TODO
+
+## 1. Dorfelder Skyline Run
+
+- Datum: TODO
+- Teilnehmerzahl: TODO
+- Ergebnisliste: TODO
+
+::: {.tsg-infobox}
+**Redaktion:** Nach jedem Lauf hier einen neuen Abschnitt oben einfuegen,
+Ergebnisliste nach `dateien/` legen und Bilder nach
+`images/skyline-run/`. Bilder nur mit Einwilligung der abgebildeten Personen
+veroeffentlichen.
+:::
+
+```{r}
+source("R/tsg_content.R")
+tsg_stand()
+```

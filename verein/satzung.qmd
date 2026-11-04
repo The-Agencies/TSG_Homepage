@@ -1,0 +1,31 @@
+---
+title: "Satzung"
+description: "Satzung und Ordnungen der TSG 1905 Niederdorfelden e.V."
+---
+
+Die Satzung regelt Zweck, Mitgliedschaft, Organe und Finanzen des Vereins. Sie
+wird von der Mitgliederversammlung beschlossen.
+
+::: {.tsg-infobox}
+**Dokumente hinterlegen:** PDF-Dateien in den Ordner `dateien/` legen und hier
+verlinken. Der Ordner wird beim Rendern unveraendert mit veroeffentlicht.
+:::
+
+<!-- Nach dem Hinterlegen einkommentieren:
+- [Satzung der TSG 1905 Niederdorfelden e.V. (PDF)](../dateien/satzung.pdf)
+- [Jugendordnung (PDF)](../dateien/jugendordnung.pdf)
+- [Beitragsordnung (PDF)](../dateien/beitragsordnung.pdf)
+- [FAQ zur DS-GVO (PDF)](../dateien/faq-dsgvo.pdf)
+-->
+
+## Organe des Vereins
+
+- Mitgliederversammlung
+- [Vorstand](vorstand.qmd)
+- [Aeltestenrat](aeltestenrat.qmd)
+- Abteilungsversammlungen der [Abteilungen](index.qmd)
+
+```{r}
+source("R/tsg_content.R")
+tsg_stand()
+```

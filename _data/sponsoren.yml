@@ -1,0 +1,12 @@
+# Sponsoren und Partner.
+# logo: Pfad relativ zum Projektstamm, z.B. images/sponsoren/firma.png
+# stufe: hauptsponsor | premium | partner
+sponsoren:
+  - name: "Ihr Logo hier"
+    stufe: hauptsponsor
+    logo: ""
+    web: ""
+  - name: "Partner werden"
+    stufe: partner
+    logo: ""
+    web: ""

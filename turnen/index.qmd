@@ -1,0 +1,58 @@
+---
+title: "Turnen & Sportsfun"
+description: "Die Abteilung Turnen & Sportsfun der TSG Niederdorfelden - Gymnastik, Kinderturnen und Leichtathletik."
+listing:
+  id: turnen-news
+  contents: ../beitraege/*.qmd
+  type: grid
+  grid-columns: 3
+  max-items: 3
+  sort: "date desc"
+  include:
+    categories: "Turnen"
+  fields: [image, date, title, description]
+  image-placeholder: ../images/tsg-logo.png
+  date-format: "DD.MM.YYYY"
+  categories: false
+  sort-ui: false
+  filter-ui: false
+---
+
+```{r}
+source("R/tsg_content.R")
+```
+
+Turnen & Sportsfun ist die Breitensportabteilung der TSG: Bewegung fuer die
+Kleinsten, Gymnastik fuer Erwachsene und Leichtathletik fuer alle, die es
+sportlich moegen. Es gibt keinen Leistungsdruck - Mitmachen zaehlt.
+
+## Neues aus der Abteilung
+
+::: {#turnen-news}
+:::
+
+## Unsere Gruppen
+
+```{r}
+tsg_kacheln(list(
+  list(titel = "Gymnastik", text = "Kraeftigung, Beweglichkeit und Ruecken fuer Erwachsene.",
+       link = "gymnastik.qmd"),
+  list(titel = "Kinderturnen", text = "Eltern-Kind-Turnen und Kinderturnen ab vier Jahren.",
+       link = "kinderturnen.qmd"),
+  list(titel = "Leichtathletik", text = "Laufen, Springen, Werfen - und das Sportabzeichen.",
+       link = "leichtathletik.qmd")
+))
+```
+
+## Trainingszeiten
+
+```{r}
+tsg_trainingszeiten("turnen")
+```
+
+## Ansprechpartner
+
+```{r}
+tsg_ansprechpartner("turnen")
+tsg_stand()
+```

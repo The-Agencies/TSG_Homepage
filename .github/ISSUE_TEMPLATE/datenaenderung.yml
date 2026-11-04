@@ -1,0 +1,39 @@
+name: "Daten aendern"
+description: "Trainingszeit, Ansprechpartner, Mannschaft oder Termin aktualisieren"
+title: "[Daten] "
+labels: ["inhalt", "daten"]
+body:
+  - type: dropdown
+    id: bereich
+    attributes:
+      label: Was soll geaendert werden?
+      options:
+        - "Trainingszeiten (_data/trainingszeiten.yml)"
+        - "Ansprechpartner (_data/ansprechpartner.yml)"
+        - "Vorstand / Aeltestenrat (_data/vorstand.yml)"
+        - "Mannschaft / Liga / Trainer (_data/mannschaften.yml)"
+        - "Termine (_data/termine.yml)"
+        - "Sponsoren (_data/sponsoren.yml)"
+        - "Sonstiges"
+    validations:
+      required: true
+
+  - type: textarea
+    id: alt
+    attributes:
+      label: Bisheriger Stand
+      placeholder: "Was steht aktuell auf der Seite?"
+
+  - type: textarea
+    id: neu
+    attributes:
+      label: Neuer Stand
+      description: "Bitte vollstaendig angeben - Tag, Uhrzeit, Ort, Name."
+    validations:
+      required: true
+
+  - type: input
+    id: gueltig_ab
+    attributes:
+      label: Gueltig ab
+      placeholder: "sofort / 01.03.2026"

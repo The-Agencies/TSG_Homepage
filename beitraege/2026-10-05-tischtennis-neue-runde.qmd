@@ -1,0 +1,20 @@
+---
+title: "Tischtennis: Neue Runde, neues Training"
+description: "Die Tischtennisabteilung startet in die Punktrunde und oeffnet das Training fuer Neueinsteiger."
+author: "Abteilung Tischtennis"
+date: 2026-10-05
+categories: [Tischtennis]
+image: ../images/slider/platzhalter-2.svg
+image-alt: "Platzhalterbild Tischtennis"
+---
+
+Unsere Herrenmannschaft startet in die neue Punktrunde. Parallel oeffnen wir
+das Dienstagstraining fuer alle, die wieder einsteigen oder neu anfangen
+moechten - Schlaeger sind vorhanden.
+
+Alle Zeiten stehen auf der Seite
+[Training](../tischtennis/training.qmd).
+
+::: {.tsg-infobox}
+**Beispielbeitrag** - dient nur der Demonstration und kann entfernt werden.
+:::

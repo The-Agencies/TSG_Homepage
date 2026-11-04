@@ -1,0 +1,332 @@
+/*-- scss:defaults --*/
+
+// ===========================================================================
+// TSG 1905 Niederdorfelden e.V. - Vereins-Stylesheet
+// Farben uebernommen aus dem Kassenpruefungs-Theme (tsg-theme.scss):
+//   Rot  #b3121a | Dunkelrot #8a0e15 | Anthrazit #4b5563
+// Aufbau analog zum Vorbild SV Rot-Weiss Walldorf: Bootstrap-Raster
+// plus ein schlankes lokales Vereins-Stylesheet.
+// Redaktion: Hier NUR Farben/Schriften anpassen, keine Inhalte.
+// ===========================================================================
+
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400&family=News+Cycle:wght@400;700&display=swap");
+
+// --- Vereinsfarben ---------------------------------------------------------
+$tsg-red:        #b3121a;
+$tsg-red-dark:   #8a0e15;
+$tsg-red-light:  #e8343c;
+$tsg-grey:       #4b5563;
+$tsg-grey-light: #f1f3f5;
+$tsg-anthracite: #1f2429;
+$white:          #ffffff;
+
+// --- Bootstrap-Zuordnung ---------------------------------------------------
+$primary:   $tsg-red;
+$secondary: $tsg-grey;
+$dark:      $tsg-anthracite;
+$light:     $tsg-grey-light;
+$body-color: #1a1a1a;
+$body-bg:    $white;
+$link-color: $tsg-red;
+$link-hover-color: $tsg-red-dark;
+
+$font-family-sans-serif: "Lato", "Segoe UI", Arial, Roboto, sans-serif;
+$headings-font-family:   "News Cycle", "Lato", Arial, sans-serif;
+$headings-font-weight:   700;
+$headings-color:         $tsg-anthracite;
+
+$border-radius:    0.25rem;
+$border-radius-lg: 0.4rem;
+
+$navbar-padding-y: 0.35rem;
+$navbar-brand-font-size: 1.1rem;
+
+$table-striped-bg: rgba($tsg-red, 0.04);
+$card-border-color: rgba(0, 0, 0, 0.1);
+
+/*-- scss:rules --*/
+
+:root {
+  --tsg-red: #{$tsg-red};
+  --tsg-red-dark: #{$tsg-red-dark};
+  --tsg-grey: #{$tsg-grey};
+  --tsg-grey-light: #{$tsg-grey-light};
+}
+
+// --- Navigation ------------------------------------------------------------
+.navbar {
+  border-bottom: 4px solid $tsg-red-dark;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+.navbar-brand img,
+.navbar .navbar-logo {
+  max-height: 54px;
+  width: auto;
+}
+
+.navbar .nav-link {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  font-size: 0.92rem;
+}
+
+.navbar .dropdown-menu {
+  border-top: 3px solid $tsg-red;
+  border-radius: 0 0 $border-radius $border-radius;
+}
+
+.navbar .dropdown-item:hover,
+.navbar .dropdown-item:focus {
+  background-color: rgba($tsg-red, 0.1);
+  color: $tsg-red-dark;
+}
+
+// --- Ueberschriften --------------------------------------------------------
+h1, .h1 {
+  border-bottom: 3px solid $tsg-red;
+  padding-bottom: 0.25rem;
+  margin-bottom: 1rem;
+}
+
+h2, .h2 {
+  color: $tsg-red-dark;
+  margin-top: 2rem;
+}
+
+// --- Startseiten-Karussell (Teaser-Slider wie beim Vorbild) ----------------
+.tsg-carousel {
+  margin-bottom: 2rem;
+
+  .carousel-item {
+    height: clamp(220px, 42vw, 430px);
+    background-color: $tsg-anthracite;
+  }
+
+  .carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.85;
+  }
+
+  .carousel-caption {
+    background: linear-gradient(
+      to top,
+      rgba($tsg-anthracite, 0.9) 0%,
+      rgba($tsg-anthracite, 0.65) 60%,
+      rgba($tsg-anthracite, 0) 100%
+    );
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 2.5rem 1.5rem 1.25rem;
+    text-align: left;
+
+    h3 {
+      color: $white;
+      font-size: clamp(1.1rem, 2.6vw, 1.9rem);
+      border: 0;
+      margin-bottom: 0.25rem;
+    }
+
+    p {
+      color: rgba($white, 0.9);
+      margin-bottom: 0.5rem;
+      font-size: 0.95rem;
+    }
+  }
+
+  .carousel-indicators [data-bs-target] {
+    background-color: $tsg-red;
+  }
+}
+
+.tsg-kicker {
+  display: inline-block;
+  background: $tsg-red;
+  color: $white;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 0.15rem 0.55rem;
+  border-radius: 2px;
+}
+
+// --- Abteilungs-Kacheln ----------------------------------------------------
+.tsg-abteilungen {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 2.5rem;
+}
+
+.tsg-tile {
+  display: block;
+  padding: 1.25rem 1.1rem;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-top: 4px solid $tsg-red;
+  border-radius: $border-radius;
+  background: $white;
+  color: inherit !important;
+  text-decoration: none !important;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+
+  &:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+    border-top-color: $tsg-red-dark;
+  }
+
+  .tsg-tile-title {
+    font-family: $headings-font-family;
+    font-weight: 700;
+    font-size: 1.25rem;
+    color: $tsg-red-dark;
+    margin-bottom: 0.3rem;
+  }
+
+  .tsg-tile-text {
+    font-size: 0.92rem;
+    color: $tsg-grey;
+    margin: 0;
+  }
+}
+
+// --- News-Teaser (Quarto-Listing) ------------------------------------------
+.quarto-listing .card {
+  border-top: 3px solid $tsg-red;
+  height: 100%;
+}
+
+.quarto-listing .listing-title {
+  font-family: $headings-font-family;
+}
+
+.quarto-post .metadata {
+  color: $tsg-grey;
+}
+
+// --- Infoboxen / Callouts --------------------------------------------------
+.tsg-infobox {
+  border-left: 5px solid $tsg-red;
+  background: $tsg-grey-light;
+  padding: 0.9rem 1.1rem;
+  border-radius: 0 $border-radius $border-radius 0;
+  margin: 1.25rem 0;
+}
+
+// --- Tabellen (Mannschaften, Trainingszeiten, Ansprechpartner) -------------
+table.tsg-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0 1.5rem;
+  font-size: 0.95rem;
+
+  thead th {
+    background: $tsg-red;
+    color: $white;
+    text-align: left;
+    padding: 0.5rem 0.65rem;
+    font-weight: 700;
+  }
+
+  tbody td {
+    padding: 0.45rem 0.65rem;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+    vertical-align: top;
+  }
+
+  tbody tr:nth-child(even) {
+    background: rgba($tsg-red, 0.035);
+  }
+}
+
+// --- Externe Widgets (fussball.de / FuPa) ----------------------------------
+.tsg-widget {
+  position: relative;
+  width: 100%;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: $border-radius;
+  overflow: hidden;
+  margin: 1rem 0 1.5rem;
+
+  iframe {
+    width: 100%;
+    border: 0;
+    display: block;
+  }
+}
+
+.tsg-widget-placeholder {
+  padding: 1.25rem;
+  background: $tsg-grey-light;
+  color: $tsg-grey;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+// --- Sponsoren -------------------------------------------------------------
+.tsg-sponsoren {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+  align-items: center;
+  margin: 1.5rem 0;
+
+  img {
+    max-width: 100%;
+    filter: grayscale(100%);
+    opacity: 0.8;
+    transition: all 0.2s ease;
+
+    &:hover {
+      filter: none;
+      opacity: 1;
+    }
+  }
+}
+
+// --- Buttons ---------------------------------------------------------------
+.btn-primary {
+  --bs-btn-bg: #{$tsg-red};
+  --bs-btn-border-color: #{$tsg-red};
+  --bs-btn-hover-bg: #{$tsg-red-dark};
+  --bs-btn-hover-border-color: #{$tsg-red-dark};
+  font-weight: 700;
+}
+
+// --- Footer ----------------------------------------------------------------
+.nav-footer {
+  border-top: 4px solid $tsg-red;
+  font-size: 0.9rem;
+
+  a {
+    color: rgba($white, 0.85);
+
+    &:hover {
+      color: $white;
+    }
+  }
+}
+
+// --- Sidebar ---------------------------------------------------------------
+.sidebar-navigation .sidebar-item-text {
+  font-size: 0.93rem;
+}
+
+.sidebar nav[role="doc-toc"] ul > li > a.active,
+.sidebar-navigation li a.active {
+  border-left-color: $tsg-red !important;
+  color: $tsg-red-dark !important;
+  font-weight: 700;
+}
+
+// --- Mobil -----------------------------------------------------------------
+@media (max-width: 575.98px) {
+  .tsg-carousel .carousel-caption p {
+    display: none;
+  }
+}

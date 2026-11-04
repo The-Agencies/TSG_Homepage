@@ -1,0 +1,26 @@
+---
+title: "Gymnastik"
+description: "Gymnastikgruppe der TSG Niederdorfelden - Kraeftigung, Beweglichkeit und Ruecken."
+---
+
+Die Gymnastikgruppe trainiert ganzjaehrig in der Sporthalle. Auf dem Programm
+stehen Kraeftigung, Dehnung, Rueckenschule und Bewegung zu Musik - in einem
+Tempo, das jede und jeder mitgehen kann.
+
+## Trainingszeiten
+
+```{r}
+source("R/tsg_content.R")
+tsg_trainingszeiten("turnen", gruppe = "Gymnastik")
+```
+
+## Gut zu wissen
+
+- Einstieg jederzeit moeglich, zwei Schnupperstunden sind kostenlos.
+- Mitbringen: bequeme Sportkleidung, Hallenschuhe, Handtuch, Getraenk.
+- Matten und Kleingeraete stellt der Verein.
+
+```{r}
+tsg_ansprechpartner("turnen")
+tsg_stand()
+```

@@ -1,0 +1,14 @@
+/* Zusatz-CSS fuer schnelle Korrekturen ohne SCSS-Kompilierung.
+   Dauerhafte Regeln gehoeren nach scss/tsg.scss. */
+
+.tsg-hinweis {
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+
+.tsg-stand {
+  display: block;
+  margin-top: 2rem;
+  font-size: 0.8rem;
+  color: #9ca3af;
+}

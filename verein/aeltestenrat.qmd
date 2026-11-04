@@ -1,0 +1,13 @@
+---
+title: "Aeltestenrat"
+description: "Der Aeltestenrat der TSG 1905 Niederdorfelden e.V."
+---
+
+Der Aeltestenrat beraet den Vorstand, vermittelt bei Meinungsverschiedenheiten
+innerhalb des Vereins und wacht ueber die Einhaltung der Satzung.
+
+```{r}
+source("R/tsg_content.R")
+tsg_vorstand("aeltestenrat")
+tsg_stand()
+```

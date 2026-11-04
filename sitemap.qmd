@@ -1,0 +1,39 @@
+---
+title: "Sitemap"
+description: "Alle Seiten der Internetpraesenz der TSG 1905 Niederdorfelden e.V. im Ueberblick."
+toc: false
+---
+
+```{r}
+#| label: sitemap
+# Die Sitemap wird automatisch aus der Navigation in _quarto.yml erzeugt -
+# sie kann also nie veralten.
+source("R/tsg_content.R")
+
+nav <- yaml::read_yaml("_quarto.yml")$website$navbar$left
+
+als_link <- function(text, href) {
+  href <- sub("\\.qmd$", ".html", href)
+  sprintf('<a href="%s">%s</a>', href, tsg_escape(text))
+}
+
+teile <- vapply(nav, function(eintrag) {
+  if (!is.null(eintrag$href)) {
+    sprintf("<li>%s</li>", als_link(eintrag$text, eintrag$href))
+  } else {
+    kinder <- Filter(function(m) !identical(m$text, "---"), eintrag$menu)
+    punkte <- vapply(kinder, function(m) sprintf("<li>%s</li>", als_link(m$text, m$href)),
+                     character(1))
+    sprintf("<li><strong>%s</strong><ul>%s</ul></li>",
+            tsg_escape(eintrag$text), paste(punkte, collapse = ""))
+  }
+}, character(1))
+
+tsg_html("<ul>", paste(teile, collapse = "\n"), "</ul>")
+```
+
+### Weitere Seiten
+
+- [Aktuelles](aktuelles.qmd) - alle Meldungen des Vereins
+- [Impressum](impressum.qmd)
+- [Datenschutzerklaerung](datenschutz.qmd)

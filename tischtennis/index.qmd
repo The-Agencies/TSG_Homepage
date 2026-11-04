@@ -1,0 +1,56 @@
+---
+title: "Tischtennis"
+description: "Die Tischtennisabteilung der TSG Niederdorfelden - Erwachsene, Jugend und Training."
+listing:
+  id: tt-news
+  contents: ../beitraege/*.qmd
+  type: grid
+  grid-columns: 3
+  max-items: 3
+  sort: "date desc"
+  include:
+    categories: "Tischtennis"
+  fields: [image, date, title, description]
+  image-placeholder: ../images/tsg-logo.png
+  date-format: "DD.MM.YYYY"
+  categories: false
+  sort-ui: false
+  filter-ui: false
+---
+
+```{r}
+source("R/tsg_content.R")
+```
+
+Tischtennis bei der TSG heisst: Punktrunde fuer die Aktiven, Jugendtraining
+fuer den Nachwuchs und ein offenes Training fuer alle, die einfach spielen
+moechten. Schlaeger und Baelle sind in der Halle vorhanden.
+
+## Neues aus der Abteilung
+
+::: {#tt-news}
+:::
+
+## Bereiche
+
+```{r}
+tsg_kacheln(list(
+  list(titel = "Herren 1", text = "Unsere Mannschaft in der Punktrunde.", link = "herren-1.qmd"),
+  list(titel = "Jugend", text = "Training und Spielbetrieb fuer den Nachwuchs.", link = "jugend.qmd"),
+  list(titel = "Training", text = "Alle Trainingszeiten auf einen Blick.", link = "training.qmd"),
+  list(titel = "Adresse & Halle", text = "So finden Gastmannschaften zu uns.", link = "adresse.qmd")
+))
+```
+
+## Trainingszeiten
+
+```{r}
+tsg_trainingszeiten("tischtennis")
+```
+
+## Ansprechpartner
+
+```{r}
+tsg_ansprechpartner("tischtennis")
+tsg_stand()
+```

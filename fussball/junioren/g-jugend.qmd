@@ -1,0 +1,29 @@
+---
+title: "G-Jugend (Bambini)"
+description: "G-Jugend (Bambini) der TSG Niederdorfelden - Trainingszeiten, Ansprechpartner und Spielbetrieb."
+---
+
+```{r}
+source("R/tsg_content.R")
+tsg_mannschaft_steckbrief("g-jugend")
+```
+
+Jahrgang: **2020 und juenger**
+
+## Spielplan & Ergebnisse
+
+```{r}
+teams <- tsg_data("mannschaften")$teams
+t <- Filter(function(x) identical(x$id, "g-jugend"), teams)[[1]]
+tsg_widget("fussball.de", id = t$widget, titel = "Spielplan G-Jugend (Bambini)", hoehe = 500)
+```
+
+## Mitmachen
+
+Ein Schnuppertraining ist jederzeit moeglich. Bitte einfach in Sportsachen zum
+Training kommen - Fragen beantwortet die Jugendleitung.
+
+```{r}
+tsg_ansprechpartner("fussball")
+tsg_stand()
+```

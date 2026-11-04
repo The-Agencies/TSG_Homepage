@@ -1,0 +1,81 @@
+---
+title: "Datenschutzerklaerung"
+description: "Datenschutzerklaerung der TSG 1905 Niederdorfelden e.V."
+toc: true
+---
+
+::: {.tsg-infobox}
+**Rechtlicher Hinweis:** Dieser Text ist ein Geruest und ersetzt keine
+Rechtsberatung. Er muss an die tatsaechlich eingesetzte Technik angepasst und
+vom Vorstand freigegeben werden - insbesondere die Abschnitte zu Hosting und
+eingebetteten Inhalten.
+:::
+
+## Verantwortliche Stelle
+
+```{r}
+source("R/tsg_content.R")
+v <- tsg_data("verein")
+tsg_html(sprintf('<p><strong>%s</strong><br>%s<br>%s %s<br>E-Mail: %s</p>',
+                 v$name, v$strasse, v$plz, v$ort,
+                 gsub("@", "&#64;", v$mail, fixed = TRUE)))
+```
+
+## Umfang der Datenverarbeitung
+
+Diese Internetseite ist eine **statische Seite**. Sie setzt selbst keine
+Cookies, verwendet kein Tracking und bindet keine Werbenetzwerke ein.
+
+## Server-Logdateien
+
+Der Hosting-Anbieter erhebt beim Aufruf der Seite automatisch Daten in
+sogenannten Server-Logdateien: aufgerufene Seite, Datum und Uhrzeit,
+uebertragene Datenmenge, Referrer, Browsertyp und IP-Adresse. Die Verarbeitung
+erfolgt zur Sicherstellung eines stoerungsfreien Betriebs auf Grundlage von
+Artikel 6 Absatz 1 Buchstabe f DS-GVO.
+
+TODO: Hosting-Anbieter benennen und - falls erforderlich - auf den Vertrag zur
+Auftragsverarbeitung hinweisen.
+
+## Schriftarten
+
+Diese Seite laedt Schriftarten von einem externen Anbieter (Google Fonts).
+Dabei wird die IP-Adresse an dessen Server uebertragen.
+
+TODO: Schriften lokal einbinden (empfohlen) oder diesen Abschnitt beibehalten.
+Beim lokalen Einbinden entfaellt die Uebertragung vollstaendig.
+
+## Eingebettete Inhalte Dritter
+
+Auf einzelnen Seiten koennen Spielplaene und Tabellen externer Anbieter
+(z.B. fussball.de, FuPa, click-TT) eingebettet sein. Beim Aufruf dieser Seiten
+wird eine Verbindung zu den Servern der Anbieter hergestellt, wobei die
+IP-Adresse uebertragen wird. Es gelten zusaetzlich die Datenschutzhinweise der
+jeweiligen Anbieter.
+
+## Fotos von Mitgliedern
+
+Fotos von Veranstaltungen werden nur mit Einwilligung der abgebildeten
+Personen beziehungsweise deren Erziehungsberechtigten veroeffentlicht. Eine
+erteilte Einwilligung kann jederzeit mit Wirkung fuer die Zukunft widerrufen
+werden - eine formlose Nachricht an die oben genannte Adresse genuegt.
+
+## Ihre Rechte
+
+Sie haben das Recht auf Auskunft (Artikel 15 DS-GVO), Berichtigung
+(Artikel 16), Loeschung (Artikel 17), Einschraenkung der Verarbeitung
+(Artikel 18), Datenuebertragbarkeit (Artikel 20) und Widerspruch
+(Artikel 21). Ausserdem besteht ein Beschwerderecht bei einer
+Datenschutzaufsichtsbehoerde; zustaendig ist der Hessische Beauftragte fuer
+Datenschutz und Informationsfreiheit.
+
+## Mitgliederdaten
+
+Die Verarbeitung von Mitgliederdaten (Beitragseinzug, Spielbetrieb, Meldung an
+Verbaende) erfolgt zur Erfuellung des Mitgliedschaftsverhaeltnisses nach
+Artikel 6 Absatz 1 Buchstabe b DS-GVO und ist in einer gesonderten
+Datenschutzinformation geregelt.
+
+```{r}
+tsg_stand()
+```

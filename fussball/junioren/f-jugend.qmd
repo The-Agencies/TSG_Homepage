@@ -1,0 +1,29 @@
+---
+title: "F-Jugend"
+description: "F-Jugend der TSG Niederdorfelden - Trainingszeiten, Ansprechpartner und Spielbetrieb."
+---
+
+```{r}
+source("R/tsg_content.R")
+tsg_mannschaft_steckbrief("f-jugend")
+```
+
+Jahrgang: **2018 / 2019**
+
+## Spielplan & Ergebnisse
+
+```{r}
+teams <- tsg_data("mannschaften")$teams
+t <- Filter(function(x) identical(x$id, "f-jugend"), teams)[[1]]
+tsg_widget("fussball.de", id = t$widget, titel = "Spielplan F-Jugend", hoehe = 500)
+```
+
+## Mitmachen
+
+Ein Schnuppertraining ist jederzeit moeglich. Bitte einfach in Sportsachen zum
+Training kommen - Fragen beantwortet die Jugendleitung.
+
+```{r}
+tsg_ansprechpartner("fussball")
+tsg_stand()
+```

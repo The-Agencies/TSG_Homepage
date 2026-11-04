@@ -1,0 +1,34 @@
+---
+title: "Leichtathletik"
+description: "Leichtathletik bei der TSG Niederdorfelden - Laufen, Springen, Werfen und das Deutsche Sportabzeichen."
+---
+
+Laufen, Springen, Werfen: In der Leichtathletik trainieren wir die sportlichen
+Grundfertigkeiten - im Sommer auf dem Sportplatz, im Winter in der Halle.
+
+## Trainingszeiten
+
+```{r}
+source("R/tsg_content.R")
+tsg_trainingszeiten("turnen", gruppe = "Leichtathletik")
+```
+
+## Deutsches Sportabzeichen
+
+Die Abteilung bietet die Abnahme des Deutschen Sportabzeichens an. Trainiert
+werden die vier Gruppen Ausdauer, Kraft, Schnelligkeit und Koordination.
+
+::: {.tsg-infobox}
+Termine zur Abnahme werden rechtzeitig unter [Aktuelles](../aktuelles.qmd)
+bekannt gegeben.
+:::
+
+## Verbindung zum Skyline Run
+
+Wer auf den [Dorfelder Skyline Run](../skyline-run/index.qmd) hinarbeitet,
+findet im [TSG Laufkurs](../skyline-run/laufkurs.qmd) ein passendes Angebot.
+
+```{r}
+tsg_ansprechpartner("turnen")
+tsg_stand()
+```

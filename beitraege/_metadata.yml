@@ -1,0 +1,11 @@
+# Gemeinsame Voreinstellungen fuer ALLE Beitraege.
+# Was hier steht, muss nicht in jeder einzelnen Beitragsdatei wiederholt werden.
+title-block-banner: false
+toc: false
+author: "TSG Niederdorfelden"
+date-format: "DD.MM.YYYY"
+format:
+  html:
+    comments: false
+# Bildbreite in Beitraegen begrenzen
+fig-align: left

@@ -1,0 +1,27 @@
+# Quarto
+/.quarto/
+/_site/
+/_freeze/
+**/*.quarto_ipynb
+*_files/
+*_cache/
+
+# R
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Betriebssystem
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+*.swp
+*~
+
+# Lokale Zugangsdaten - niemals einchecken
+.env
+*.pem

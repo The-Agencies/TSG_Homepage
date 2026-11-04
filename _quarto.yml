@@ -1,0 +1,272 @@
+project:
+  type: website
+  output-dir: _site
+  # Alle R-Code-Bloecke laufen im Projektstamm -> "R/tsg_content.R" und
+  # "_data/..." funktionieren aus jeder Unterseite heraus gleich.
+  execute-dir: project
+  render:
+    - "*.qmd"
+    - "!README.md"
+    - "!docs/"
+  resources:
+    - "images/**"
+    - "dateien/**"
+    - "CNAME"
+
+# ---------------------------------------------------------------------------
+# Website-Konfiguration
+# Redaktion: Menuestruktur wird ausschliesslich hier gepflegt.
+# Neue Seite = neue .qmd-Datei + ein Eintrag in der passenden Navigation.
+# ---------------------------------------------------------------------------
+website:
+  title: "TSG 1905 Niederdorfelden e.V."
+  description: "Turn- und Sportgemeinde 1905 Niederdorfelden e.V. - Fussball, Tischtennis, Turnen & Sportsfun"
+  site-url: https://www.tsg-niederdorfelden.de
+  favicon: images/tsg-logo.png
+  search:
+    location: navbar
+    type: overlay
+  page-navigation: true
+  back-to-top-navigation: true
+  bread-crumbs: false
+  reader-mode: false
+  twitter-card: true
+  open-graph: true
+
+  # "Bearbeiten"-Link: Redakteure springen aus der Seite direkt in den
+  # GitHub-Web-Editor - der Kern des Redaktionskonzepts.
+  repo-url: https://github.com/TSG-Niederdorfelden/TSG_Homepage
+  repo-branch: develop
+  repo-actions: [edit, issue]
+  repo-link-target: _blank
+
+  navbar:
+    background: primary
+    foreground: light
+    logo: images/tsg-logo.png
+    logo-alt: "Logo TSG 1905 Niederdorfelden e.V."
+    logo-href: "/"
+    title: false
+    collapse-below: lg
+    left:
+      - text: "Startseite"
+        href: index.qmd
+      - text: "Aktuelles"
+        href: aktuelles.qmd
+      - text: "Die TSG"
+        menu:
+          - text: "Der Verein"
+            href: verein/index.qmd
+          - text: "Vereinsheim"
+            href: verein/vereinsheim.qmd
+          - text: "Vorstand"
+            href: verein/vorstand.qmd
+          - text: "Aeltestenrat"
+            href: verein/aeltestenrat.qmd
+          - text: "Mitgliedschaft & Abmeldungen"
+            href: verein/mitgliedschaft.qmd
+          - text: "Satzung"
+            href: verein/satzung.qmd
+          - text: "Chronik"
+            href: verein/chronik.qmd
+          - text: "Sponsoring"
+            href: verein/sponsoring.qmd
+      - text: "Fussball"
+        menu:
+          - text: "Abteilung Fussball"
+            href: fussball/index.qmd
+          - text: "---"
+          - text: "1. Mannschaft"
+            href: fussball/senioren/erste-mannschaft.qmd
+          - text: "2. Mannschaft"
+            href: fussball/senioren/zweite-mannschaft.qmd
+          - text: "Spielausschuss"
+            href: fussball/senioren/spielausschuss.qmd
+          - text: "---"
+          - text: "Junioren (Uebersicht)"
+            href: fussball/junioren/index.qmd
+          - text: "F-Jugend"
+            href: fussball/junioren/f-jugend.qmd
+          - text: "F2-Jugend"
+            href: fussball/junioren/f2-jugend.qmd
+          - text: "G-Jugend"
+            href: fussball/junioren/g-jugend.qmd
+          - text: "G2-Jugend"
+            href: fussball/junioren/g2-jugend.qmd
+          - text: "Inklusiver Eltern-Kind-Fussball"
+            href: fussball/junioren/eltern-kind-fussball.qmd
+          - text: "---"
+          - text: "Alte Herren"
+            href: fussball/alte-herren.qmd
+          - text: "Schiedsrichter"
+            href: fussball/schiedsrichter.qmd
+          - text: "Spielerpassantrag"
+            href: fussball/spielerpassantrag.qmd
+      - text: "Tischtennis"
+        menu:
+          - text: "Abteilung Tischtennis"
+            href: tischtennis/index.qmd
+          - text: "Herren 1"
+            href: tischtennis/herren-1.qmd
+          - text: "Jugend"
+            href: tischtennis/jugend.qmd
+          - text: "Training"
+            href: tischtennis/training.qmd
+          - text: "Adresse & Halle"
+            href: tischtennis/adresse.qmd
+      - text: "Turnen & Sportsfun"
+        menu:
+          - text: "Abteilung Turnen"
+            href: turnen/index.qmd
+          - text: "Gymnastik"
+            href: turnen/gymnastik.qmd
+          - text: "Kinderturnen"
+            href: turnen/kinderturnen.qmd
+          - text: "Leichtathletik"
+            href: turnen/leichtathletik.qmd
+      - text: "Skyline Run"
+        menu:
+          - text: "Dorfelder Skyline Run"
+            href: skyline-run/index.qmd
+          - text: "Ausschreibung"
+            href: skyline-run/ausschreibung.qmd
+          - text: "Strecken"
+            href: skyline-run/strecken.qmd
+          - text: "TSG Laufkurs"
+            href: skyline-run/laufkurs.qmd
+          - text: "Archiv frueherer Laeufe"
+            href: skyline-run/archiv.qmd
+      - text: "Teamshop"
+        href: teamshop.qmd
+      - text: "Kontakt"
+        href: kontakt.qmd
+    tools:
+      - icon: facebook
+        href: https://www.facebook.com/
+        text: Facebook
+      - icon: instagram
+        href: https://www.instagram.com/
+        text: Instagram
+
+  # Je Abteilung eine eigene Sidebar: ersetzt die Subdomain-Trennung
+  # (fussball.* / jugendfussball.*) des Walldorfer Vorbilds.
+  sidebar:
+    - id: verein
+      title: "Die TSG"
+      style: floating
+      background: light
+      contents:
+        - verein/index.qmd
+        - verein/vereinsheim.qmd
+        - verein/vorstand.qmd
+        - verein/aeltestenrat.qmd
+        - verein/mitgliedschaft.qmd
+        - verein/satzung.qmd
+        - verein/chronik.qmd
+        - verein/sponsoring.qmd
+    - id: fussball
+      title: "Fussball"
+      style: floating
+      background: light
+      contents:
+        - fussball/index.qmd
+        - section: "Senioren"
+          contents:
+            - fussball/senioren/erste-mannschaft.qmd
+            - fussball/senioren/zweite-mannschaft.qmd
+            - fussball/senioren/spielausschuss.qmd
+        - section: "Junioren"
+          contents:
+            - fussball/junioren/index.qmd
+            - fussball/junioren/f-jugend.qmd
+            - fussball/junioren/f2-jugend.qmd
+            - fussball/junioren/g-jugend.qmd
+            - fussball/junioren/g2-jugend.qmd
+            - fussball/junioren/eltern-kind-fussball.qmd
+        - fussball/alte-herren.qmd
+        - fussball/schiedsrichter.qmd
+        - fussball/spielerpassantrag.qmd
+    - id: tischtennis
+      title: "Tischtennis"
+      style: floating
+      background: light
+      contents:
+        - tischtennis/index.qmd
+        - tischtennis/herren-1.qmd
+        - tischtennis/jugend.qmd
+        - tischtennis/training.qmd
+        - tischtennis/adresse.qmd
+    - id: turnen
+      title: "Turnen & Sportsfun"
+      style: floating
+      background: light
+      contents:
+        - turnen/index.qmd
+        - turnen/gymnastik.qmd
+        - turnen/kinderturnen.qmd
+        - turnen/leichtathletik.qmd
+    - id: skyline-run
+      title: "Dorfelder Skyline Run"
+      style: floating
+      background: light
+      contents:
+        - skyline-run/index.qmd
+        - skyline-run/ausschreibung.qmd
+        - skyline-run/strecken.qmd
+        - skyline-run/laufkurs.qmd
+        - skyline-run/archiv.qmd
+
+  page-footer:
+    background: dark
+    foreground: light
+    left: |
+      **TSG 1905 Niederdorfelden e.V.**<br>
+      Am Sportfeld 1 - 61138 Niederdorfelden
+    center:
+      - text: "Kontakt"
+        href: kontakt.qmd
+      - text: "Mitglied werden"
+        href: verein/mitgliedschaft.qmd
+      - text: "Sponsoring"
+        href: verein/sponsoring.qmd
+      - text: "Sitemap"
+        href: sitemap.qmd
+    right:
+      - text: "Impressum"
+        href: impressum.qmd
+      - text: "Datenschutz"
+        href: datenschutz.qmd
+
+format:
+  html:
+    theme:
+      - cosmo
+      - scss/tsg.scss
+    css: scss/extra.css
+    toc: true
+    toc-title: "Auf dieser Seite"
+    toc-depth: 3
+    anchor-sections: true
+    smooth-scroll: true
+    link-external-newwindow: true
+    link-external-icon: false
+    grid:
+      sidebar-width: 270px
+      body-width: 1000px
+      margin-width: 220px
+    include-in-header:
+      - _includes/head.html
+
+lang: de
+date-format: "DD.MM.YYYY"
+
+execute:
+  freeze: auto
+  echo: false
+  warning: false
+  message: false
+
+knitr:
+  opts_chunk:
+    comment: ""
+    dev: png

@@ -1,0 +1,72 @@
+---
+title: "Fussball"
+description: "Die Fussballabteilung der TSG Niederdorfelden - Senioren, Junioren, Alte Herren und Schiedsrichter."
+listing:
+  id: fussball-news
+  contents: ../beitraege/*.qmd
+  type: grid
+  grid-columns: 3
+  max-items: 3
+  sort: "date desc"
+  include:
+    categories: "Fussball"
+  fields: [image, date, title, description]
+  image-placeholder: ../images/tsg-logo.png
+  date-format: "DD.MM.YYYY"
+  categories: false
+  sort-ui: false
+  filter-ui: false
+---
+
+```{r}
+source("R/tsg_content.R")
+```
+
+Die Fussballabteilung ist die mitgliederstaerkste Abteilung der TSG. Vom
+Bambini-Training bis zur Freizeitrunde der Alten Herren ist fuer jedes Alter
+etwas dabei.
+
+## Neues aus der Abteilung
+
+::: {#fussball-news}
+:::
+
+## Mannschaften
+
+```{r}
+tsg_kacheln(list(
+  list(titel = "1. Mannschaft", text = "Spielplan, Tabelle und Trainingszeiten.",
+       link = "senioren/erste-mannschaft.qmd"),
+  list(titel = "2. Mannschaft", text = "Reserve und Unterbau der Ersten.",
+       link = "senioren/zweite-mannschaft.qmd"),
+  list(titel = "Junioren", text = "F-, F2-, G- und G2-Jugend sowie Eltern-Kind-Fussball.",
+       link = "junioren/index.qmd"),
+  list(titel = "Alte Herren", text = "Fussball mit Freude - ohne Punktspieldruck.",
+       link = "alte-herren.qmd")
+))
+```
+
+Fuer die Altersklassen A bis E besteht eine Jugendspielgemeinschaft; die
+Trainingsgruppen und Ansprechpartner stehen auf der Seite
+[Junioren](junioren/index.qmd).
+
+## Trainingszeiten
+
+```{r}
+tsg_trainingszeiten("fussball")
+```
+
+## Ansprechpartner
+
+```{r}
+tsg_ansprechpartner("fussball")
+```
+
+## Spielerpass
+
+Ein Vereinswechsel oder eine Neuanmeldung laeuft ueber den
+[Spielerpassantrag](spielerpassantrag.qmd).
+
+```{r}
+tsg_stand()
+```

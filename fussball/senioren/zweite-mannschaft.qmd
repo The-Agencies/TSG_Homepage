@@ -1,0 +1,24 @@
+---
+title: "2. Mannschaft"
+description: "Kader, Trainingszeiten, Spielplan und Tabelle der 2. Mannschaft der TSG Niederdorfelden."
+---
+
+```{r}
+source("R/tsg_content.R")
+tsg_mannschaft_steckbrief("zweite-mannschaft")
+```
+
+## Spielplan & Tabelle
+
+```{r}
+tsg_widget("fussball.de",
+           id = tsg_data("mannschaften")$teams[[2]]$widget,
+           titel = "Spielplan & Tabelle 2. Mannschaft")
+```
+
+## Kader
+
+```{r}
+tsg_kader("zweite-mannschaft")
+tsg_stand()
+```

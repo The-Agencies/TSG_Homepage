@@ -1,0 +1,25 @@
+---
+title: "Saisonstart der 1. Mannschaft"
+description: "Mit einem Heimspiel startet unsere Erste in die neue Runde. Anpfiff ist um 15:00 Uhr am Sportfeld."
+author: "Abteilung Fussball"
+date: 2026-09-14
+categories: [Fussball]
+image: ../images/slider/platzhalter-1.svg
+image-alt: "Platzhalterbild Saisonstart"
+---
+
+Die neue Saison beginnt fuer unsere 1. Mannschaft mit einem Heimspiel auf der
+Sportanlage Am Sportfeld. Anpfiff ist um 15:00 Uhr, der Eintritt ist frei.
+
+## Vorbereitung
+
+In der Vorbereitung standen mehrere Testspiele sowie eine intensive
+Trainingswoche auf dem Programm.
+
+::: {.tsg-infobox}
+**Hinweis an die Redaktion:** Dies ist ein Beispielbeitrag zur Veranschaulichung
+der Struktur. Er kann geloescht oder ueberschrieben werden.
+:::
+
+Aktuelle Spielplaene und Tabellen stehen auf der Seite der
+[1. Mannschaft](../fussball/senioren/erste-mannschaft.qmd).

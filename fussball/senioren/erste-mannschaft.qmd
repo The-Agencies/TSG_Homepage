@@ -1,0 +1,34 @@
+---
+title: "1. Mannschaft"
+description: "Kader, Trainingszeiten, Spielplan und Tabelle der 1. Mannschaft der TSG Niederdorfelden."
+---
+
+```{r}
+source("R/tsg_content.R")
+tsg_mannschaft_steckbrief("erste-mannschaft")
+```
+
+## Spielplan & Tabelle
+
+```{r}
+# Widget-Schluessel in _data/mannschaften.yml eintragen, dann erscheint
+# hier automatisch der Spielplan von fussball.de.
+tsg_widget("fussball.de",
+           id = tsg_data("mannschaften")$teams[[1]]$widget,
+           titel = "Spielplan & Tabelle 1. Mannschaft")
+```
+
+## Kader
+
+```{r}
+tsg_kader("erste-mannschaft")
+```
+
+## Berichte
+
+Spielberichte der Ersten stehen unter
+[Aktuelles](../../aktuelles.qmd) in der Kategorie *Fussball*.
+
+```{r}
+tsg_stand()
+```

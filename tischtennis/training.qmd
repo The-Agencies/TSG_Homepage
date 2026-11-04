@@ -1,0 +1,30 @@
+---
+title: "Training"
+description: "Trainingszeiten der Tischtennisabteilung der TSG Niederdorfelden."
+---
+
+```{r}
+source("R/tsg_content.R")
+tsg_trainingszeiten("tischtennis")
+```
+
+::: {.tsg-infobox}
+In den hessischen Schulferien kann das Training ausfallen oder in
+veraenderter Form stattfinden. Kurzfristige Aenderungen stehen unter
+[Aktuelles](../aktuelles.qmd).
+:::
+
+## Was mitbringen?
+
+- Sportkleidung und Hallenschuhe mit **heller** Sohle
+- Eigener Schlaeger, falls vorhanden - sonst Leihschlaeger vor Ort
+- Getraenk
+
+## Ort
+
+Gespielt wird in der Sporthalle in Niederdorfelden - Anfahrt und Adresse unter
+[Adresse & Halle](adresse.qmd).
+
+```{r}
+tsg_stand()
+```

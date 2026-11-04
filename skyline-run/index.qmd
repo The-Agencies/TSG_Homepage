@@ -1,0 +1,60 @@
+---
+title: "Dorfelder Skyline Run"
+description: "Der Volkslauf der TSG Niederdorfelden - Termin, Strecken, Ausschreibung und Anmeldung."
+listing:
+  id: run-news
+  contents: ../beitraege/*.qmd
+  type: grid
+  grid-columns: 3
+  max-items: 3
+  sort: "date desc"
+  include:
+    categories: "Skyline Run"
+  fields: [image, date, title, description]
+  image-placeholder: ../images/tsg-logo.png
+  date-format: "DD.MM.YYYY"
+  categories: false
+  sort-ui: false
+  filter-ui: false
+---
+
+```{r}
+source("R/tsg_content.R")
+```
+
+Der Dorfelder Skyline Run ist der Volkslauf der TSG Niederdorfelden: Laufen vor
+der Kulisse der Frankfurter Skyline - vom Bambinilauf bis zur Hauptstrecke.
+
+## Naechster Termin
+
+```{r}
+tsg_termine(anzahl = 3, abteilung = "skyline-run")
+```
+
+```{r}
+tsg_kacheln(list(
+  list(titel = "Ausschreibung", text = "Klassen, Startgeld, Anmeldung und Zeitplan.",
+       link = "ausschreibung.qmd"),
+  list(titel = "Strecken", text = "Streckenlaengen, Verlauf und Hoehenprofil.",
+       link = "strecken.qmd"),
+  list(titel = "TSG Laufkurs", text = "In zehn Wochen vorbereitet an den Start.",
+       link = "laufkurs.qmd"),
+  list(titel = "Archiv", text = "Ergebnisse und Berichte frueherer Laeufe.",
+       link = "archiv.qmd")
+))
+```
+
+## Aktuelles zum Lauf
+
+::: {#run-news}
+:::
+
+## Helfen & Unterstuetzen
+
+Ein Volkslauf lebt von Helferinnen und Helfern an Strecke, Verpflegung und
+Zielbereich. Wer mitmachen moechte, meldet sich beim Organisationsteam.
+
+```{r}
+tsg_ansprechpartner("skyline-run")
+tsg_stand()
+```

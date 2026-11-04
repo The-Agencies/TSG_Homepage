@@ -1,0 +1,24 @@
+# Vereinstermine. Vergangene Termine werden automatisch ausgeblendet -
+# sie koennen also stehen bleiben und dienen als Archiv.
+# Format Datum: JJJJ-MM-TT
+termine:
+  - datum: 2026-03-14
+    uhrzeit: "19:30"
+    titel: "Jahreshauptversammlung"
+    ort: "Vereinsheim"
+    abteilung: verein
+  - datum: 2026-05-01
+    uhrzeit: "11:00"
+    titel: "Maifest der TSG"
+    ort: "Sportgelaende"
+    abteilung: verein
+  - datum: 2026-06-20
+    uhrzeit: "10:00"
+    titel: "4. Dorfelder Skyline Run"
+    ort: "Sportgelaende"
+    abteilung: skyline-run
+  - datum: 2026-09-12
+    uhrzeit: "14:00"
+    titel: "Jugendfussball-Turnier"
+    ort: "Sportplatz"
+    abteilung: fussball

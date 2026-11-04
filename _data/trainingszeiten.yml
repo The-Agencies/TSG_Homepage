@@ -1,0 +1,93 @@
+# Zentrale Trainingszeiten-Tabelle.
+# Wird auf den Abteilungsseiten gefiltert ausgegeben.
+# TODO: Zeiten mit den Uebungsleitungen abgleichen.
+einheiten:
+  # --- Fussball ---
+  - abteilung: fussball
+    gruppe: "1. Mannschaft"
+    tag: "Dienstag"
+    uhrzeit: "19:30 - 21:00"
+    ort: "Sportplatz"
+    leitung: "N.N."
+  - abteilung: fussball
+    gruppe: "1. Mannschaft"
+    tag: "Donnerstag"
+    uhrzeit: "19:30 - 21:00"
+    ort: "Sportplatz"
+    leitung: "N.N."
+  - abteilung: fussball
+    gruppe: "2. Mannschaft"
+    tag: "Mittwoch"
+    uhrzeit: "19:30 - 21:00"
+    ort: "Sportplatz"
+    leitung: "N.N."
+  - abteilung: fussball
+    gruppe: "Alte Herren"
+    tag: "Freitag"
+    uhrzeit: "19:00 - 20:30"
+    ort: "Sportplatz"
+    leitung: "N.N."
+  - abteilung: fussball
+    gruppe: "F- / F2-Jugend"
+    tag: "Montag"
+    uhrzeit: "17:00 - 18:00"
+    ort: "Sportplatz"
+    leitung: "N.N."
+  - abteilung: fussball
+    gruppe: "G- / G2-Jugend"
+    tag: "Mittwoch"
+    uhrzeit: "16:30 - 17:30"
+    ort: "Sportplatz"
+    leitung: "N.N."
+  - abteilung: fussball
+    gruppe: "Inklusiver Eltern-Kind-Fussball"
+    tag: "Samstag"
+    uhrzeit: "10:00 - 11:00"
+    ort: "Sportplatz"
+    leitung: "N.N."
+
+  # --- Tischtennis ---
+  - abteilung: tischtennis
+    gruppe: "Herren / Erwachsene"
+    tag: "Dienstag"
+    uhrzeit: "20:00 - 22:00"
+    ort: "Sporthalle"
+    leitung: "N.N."
+  - abteilung: tischtennis
+    gruppe: "Herren / Erwachsene"
+    tag: "Freitag"
+    uhrzeit: "20:00 - 22:00"
+    ort: "Sporthalle"
+    leitung: "N.N."
+  - abteilung: tischtennis
+    gruppe: "Jugend"
+    tag: "Freitag"
+    uhrzeit: "18:00 - 20:00"
+    ort: "Sporthalle"
+    leitung: "N.N."
+
+  # --- Turnen & Sportsfun ---
+  - abteilung: turnen
+    gruppe: "Gymnastik"
+    tag: "Montag"
+    uhrzeit: "19:00 - 20:00"
+    ort: "Sporthalle"
+    leitung: "N.N."
+  - abteilung: turnen
+    gruppe: "Eltern-Kind-Turnen"
+    tag: "Dienstag"
+    uhrzeit: "16:00 - 17:00"
+    ort: "Sporthalle"
+    leitung: "N.N."
+  - abteilung: turnen
+    gruppe: "Kinderturnen 4 - 7 Jahre"
+    tag: "Dienstag"
+    uhrzeit: "17:00 - 18:00"
+    ort: "Sporthalle"
+    leitung: "N.N."
+  - abteilung: turnen
+    gruppe: "Leichtathletik"
+    tag: "Donnerstag"
+    uhrzeit: "17:00 - 18:30"
+    ort: "Sportplatz"
+    leitung: "N.N."

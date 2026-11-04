@@ -1,0 +1,69 @@
+---
+title: "TSG 1905 Niederdorfelden e.V."
+pagetitle: "TSG 1905 Niederdorfelden e.V. - Fussball, Tischtennis, Turnen"
+description: "Offizielle Internetseite der Turn- und Sportgemeinde 1905 Niederdorfelden e.V."
+toc: false
+anchor-sections: false
+listing:
+  id: aktuelles-teaser
+  contents: beitraege
+  type: grid
+  grid-columns: 3
+  max-items: 6
+  sort: "date desc"
+  fields: [image, date, title, description, categories]
+  image-placeholder: images/tsg-logo.png
+  date-format: "DD.MM.YYYY"
+  categories: false
+  sort-ui: false
+  filter-ui: false
+---
+
+```{r}
+source("R/tsg_content.R")
+tsg_karussell()
+```
+
+## Aktuelles aus dem Verein
+
+::: {#aktuelles-teaser}
+:::
+
+[Alle Meldungen ansehen](aktuelles.qmd){.btn .btn-primary}
+
+## Unsere Abteilungen
+
+```{r}
+tsg_abteilungskacheln()
+```
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-7}
+### Naechste Termine
+
+```{r}
+tsg_termine(anzahl = 5)
+```
+
+[Mitglied werden](verein/mitgliedschaft.qmd){.btn .btn-primary}
+[Vereinsheim mieten](verein/vereinsheim.qmd){.btn .btn-outline-secondary}
+:::
+
+::: {.g-col-12 .g-col-md-5}
+### Kontakt
+
+```{r}
+tsg_kontaktblock()
+```
+:::
+
+:::
+
+## Unsere Partner
+
+```{r}
+tsg_sponsoren()
+```
+
+[Sponsor werden](verein/sponsoring.qmd){.btn .btn-outline-primary}

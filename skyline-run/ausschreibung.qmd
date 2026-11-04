@@ -1,0 +1,53 @@
+---
+title: "Ausschreibung"
+description: "Ausschreibung zum Dorfelder Skyline Run - Wettbewerbe, Startgeld, Anmeldung und Zeitplan."
+---
+
+```{r}
+source("R/tsg_content.R")
+```
+
+<!-- Redaktion: Diese Seite jaehrlich aktualisieren. Alte Fassung vorher nach
+     skyline-run/archiv.qmd uebernehmen. -->
+
+::: {.tsg-infobox}
+**Veranstalter:** TSG 1905 Niederdorfelden e.V.<br>
+**Termin:** TODO<br>
+**Startort:** Sportgelaende Am Sportfeld, 61138 Niederdorfelden
+:::
+
+## Wettbewerbe
+
+| Wettbewerb | Distanz | Start | Startgeld |
+|------------|---------|-------|-----------|
+| Bambinilauf | TODO | TODO | TODO |
+| Schuelerlauf | TODO | TODO | TODO |
+| Jedermannlauf | TODO | TODO | TODO |
+| Hauptlauf | TODO | TODO | TODO |
+| Walking / Nordic Walking | TODO | TODO | TODO |
+
+: Wettbewerbe und Startzeiten {.tsg-table}
+
+## Anmeldung
+
+- **Online:** bis TODO ueber das Anmeldeportal (Link ergaenzen)
+- **Nachmeldung:** am Veranstaltungstag bis TODO Minuten vor dem jeweiligen
+  Start, gegen Aufpreis
+
+## Wertung und Siegerehrung
+
+Gewertet wird in Altersklassen gemaess den Regeln des Deutschen
+Leichtathletik-Verbandes. Die Siegerehrung findet im Anschluss an den
+Hauptlauf statt.
+
+## Weitere Hinweise
+
+- Zeitmessung: TODO
+- Umkleiden und Duschen stehen zur Verfuegung.
+- Die Teilnahme erfolgt auf eigene Gefahr.
+- Fuer Verpflegung an der Strecke und im Ziel ist gesorgt.
+
+```{r}
+tsg_ansprechpartner("skyline-run")
+tsg_stand()
+```

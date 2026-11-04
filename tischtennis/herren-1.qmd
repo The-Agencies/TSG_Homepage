@@ -1,0 +1,29 @@
+---
+title: "Herren 1"
+description: "Die erste Herrenmannschaft der Tischtennisabteilung der TSG Niederdorfelden."
+---
+
+```{r}
+source("R/tsg_content.R")
+tsg_mannschaft_steckbrief("tt-herren-1")
+```
+
+## Spielplan & Tabelle
+
+```{r}
+t <- Filter(function(x) identical(x$id, "tt-herren-1"),
+            tsg_data("mannschaften")$teams)[[1]]
+tsg_widget("click-tt", id = t$widget,
+           titel = "Spielplan & Tabelle Herren 1", hoehe = 700)
+```
+
+<!-- Redaktion: In click-TT (myTischtennis) laesst sich fuer Mannschaften ein
+     Einbettungslink erzeugen. Diesen vollstaendigen Link als "widget" in
+     _data/mannschaften.yml eintragen. -->
+
+## Kader
+
+```{r}
+tsg_kader("tt-herren-1")
+tsg_stand()
+```

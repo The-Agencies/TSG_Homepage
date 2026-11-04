@@ -1,0 +1,44 @@
+# Vorstand und Aeltestenrat.
+# ACHTUNG Datenschutz: Nur Daten veroeffentlichen, fuer die eine Einwilligung
+# der Person vorliegt. Private Rufnummern besser weglassen.
+vorstand:
+  - amt: "1. Vorsitzende/r"
+    name: "N.N."
+    mail: "vorsitz@tsg-niederdorfelden.de"
+  - amt: "2. Vorsitzende/r"
+    name: "N.N."
+    mail: "vorsitz2@tsg-niederdorfelden.de"
+  - amt: "Kassenwart/in"
+    name: "N.N."
+    mail: "kasse@tsg-niederdorfelden.de"
+  - amt: "Schriftfuehrer/in"
+    name: "N.N."
+    mail: "schriftfuehrung@tsg-niederdorfelden.de"
+  - amt: "Leitung Fussball"
+    name: "N.N."
+    mail: "fussball@tsg-niederdorfelden.de"
+  - amt: "Leitung Tischtennis"
+    name: "N.N."
+    mail: "tischtennis@tsg-niederdorfelden.de"
+  - amt: "Leitung Turnen & Sportsfun"
+    name: "N.N."
+    mail: "turnen@tsg-niederdorfelden.de"
+
+aeltestenrat:
+  - amt: "Vorsitz Aeltestenrat"
+    name: "N.N."
+    mail: "aeltestenrat@tsg-niederdorfelden.de"
+  - amt: "Mitglied"
+    name: "N.N."
+    mail: ""
+  - amt: "Mitglied"
+    name: "N.N."
+    mail: ""
+
+kassenpruefung:
+  - amt: "Kassenpruefer/in"
+    name: "N.N."
+    mail: ""
+  - amt: "Kassenpruefer/in"
+    name: "N.N."
+    mail: ""

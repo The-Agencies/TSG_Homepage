@@ -1,0 +1,35 @@
+---
+title: "Adresse & Halle"
+description: "Spielstaette der Tischtennisabteilung der TSG Niederdorfelden - Adresse und Anfahrt fuer Gastmannschaften."
+---
+
+## Spielstaette
+
+::: {.tsg-infobox}
+**Sporthalle Niederdorfelden**<br>
+TODO: Strasse und Hausnummer<br>
+61138 Niederdorfelden
+:::
+
+## Anfahrt
+
+- **Mit dem Auto:** Parkplaetze stehen am Sportgelaende zur Verfuegung.
+- **Mit dem Bus:** Haltestelle TODO, von dort wenige Gehminuten.
+
+<!-- Datenschutzhinweis: Eine direkte Einbindung von Google Maps setzt ohne
+     Einwilligung Cookies und uebertraegt IP-Adressen. Besser ist ein
+     einfacher Link oder eine OpenStreetMap-Einbindung mit Einwilligung. -->
+
+[Route in OpenStreetMap anzeigen](https://www.openstreetmap.org/search?query=Niederdorfelden){.btn .btn-outline-primary}
+
+## Hinweise fuer Gastmannschaften
+
+- Umkleiden und Duschen sind vorhanden.
+- Bitte nur mit Hallenschuhen mit heller Sohle betreten.
+- Ansprechperson am Spieltag ist die Mannschaftsfuehrung.
+
+```{r}
+source("R/tsg_content.R")
+tsg_ansprechpartner("tischtennis")
+tsg_stand()
+```

@@ -1,0 +1,18 @@
+# Stammdaten des Vereins - werden an vielen Stellen der Seite eingebunden.
+# Aenderungen hier wirken sich automatisch auf Kontakt, Footer und Impressum aus.
+name: "TSG 1905 Niederdorfelden e.V."
+kurzname: "TSG Niederdorfelden"
+gruendungsjahr: 1905
+strasse: "Am Sportfeld 1"
+plz: "61138"
+ort: "Niederdorfelden"
+telefon: "06101 / 00000"        # TODO: echte Nummer eintragen
+mail: "info@tsg-niederdorfelden.de"
+web: "https://www.tsg-niederdorfelden.de"
+registergericht: "Amtsgericht Hanau"
+registernummer: "VR 00000"       # TODO
+vertretungsberechtigt: "Der Vorstand gemaess Paragraf 26 BGB"
+bank:
+  institut: "Frankfurter Volksbank"
+  iban: "DE00 0000 0000 0000 0000 00"   # TODO
+  bic: "FFVBDEFF"
