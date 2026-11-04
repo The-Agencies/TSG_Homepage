@@ -35,7 +35,7 @@ website:
 
   # "Bearbeiten"-Link: Redakteure springen aus der Seite direkt in den
   # GitHub-Web-Editor - der Kern des Redaktionskonzepts.
-  repo-url: https://github.com/TSG-Niederdorfelden/TSG_Homepage
+  repo-url: https://github.com/The-Agencies/TSG_Homepage
   repo-branch: develop
   repo-actions: [edit, issue]
   repo-link-target: _blank

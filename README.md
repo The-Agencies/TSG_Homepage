@@ -123,10 +123,12 @@ anlegen; sie wird beim Rendern mit ausgeliefert.
 
 ## Offene Punkte
 
-In `_quarto.yml` steht unter `repo-url` noch der Platzhalter
-`TSG-Niederdorfelden/TSG_Homepage`. Sobald das Repository auf GitHub liegt,
-dort die tatsaechliche Adresse eintragen - sonst zeigt der "Bearbeiten"-Stift
-ins Leere.
+Das Repository liegt unter
+<https://github.com/The-Agencies/TSG_Homepage> und ist derzeit **privat**.
+Fuer die Veroeffentlichung ueber GitHub Pages muss es entweder oeffentlich
+geschaltet werden oder der Account einen Plan mit Pages fuer private
+Repositories haben. Alternativ die FTP-Variante in
+`.github/workflows/veroeffentlichen.yml` verwenden.
 
 Das Projekt enthaelt bewusst Platzhalter (`TODO`, `N.N.`), wo echte
 Vereinsdaten gebraucht werden - Namen, Beitragssaetze, Registernummer,
