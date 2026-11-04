@@ -2,22 +2,27 @@
 # sie koennen also stehen bleiben und dienen als Archiv.
 # Format Datum: JJJJ-MM-TT
 termine:
-  - datum: 2026-03-14
+  - datum: 2026-12-06
+    uhrzeit: "15:00"
+    titel: "Weihnachtsfeier der TSG"
+    ort: "Vereinsheim"
+    abteilung: verein
+  - datum: 2027-03-13
     uhrzeit: "19:30"
     titel: "Jahreshauptversammlung"
     ort: "Vereinsheim"
     abteilung: verein
-  - datum: 2026-05-01
+  - datum: 2027-05-01
     uhrzeit: "11:00"
     titel: "Maifest der TSG"
     ort: "Sportgelaende"
     abteilung: verein
-  - datum: 2026-06-20
+  - datum: 2027-06-19
     uhrzeit: "10:00"
     titel: "4. Dorfelder Skyline Run"
     ort: "Sportgelaende"
     abteilung: skyline-run
-  - datum: 2026-09-12
+  - datum: 2027-09-11
     uhrzeit: "14:00"
     titel: "Jugendfussball-Turnier"
     ort: "Sportplatz"
