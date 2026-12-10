@@ -4,7 +4,7 @@ name: Veroeffentlichen
 # von develop nach main dorthin - das ist die redaktionelle Freigabe.
 on:
   push:
-    branches: [main]
+    branches: [develop]
   workflow_dispatch:
 
 permissions:
