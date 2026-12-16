@@ -1,27 +1,81 @@
 ---
 title: "Vereinsheim"
-description: "Das Vereinsheim der TSG Niederdorfelden - Öffnungszeiten und Vermietung für private Feiern."
+description: "Das Vereinsheim der TSG Niederdorfelden - Vermietung für private Feiern, Preise und Mietbedingungen."
 ---
 
-Das Vereinsheim an der Berger Straße ist Treffpunkt des Vereins und kann für private
-Feiern gemietet werden.
+Das Vereinsheim an der Berger Straße ist Treffpunkt des Vereins und kann für
+private Feiern gemietet werden - von Mitgliedern wie von Nichtmitgliedern.
 
-## Vermietung
+## Was vermietet wird
+
+Zur Nutzung überlassen werden **Wirtschaftsraum, Küche, Damen- und
+Herrentoilette, Flur und Terrasse**. Geschirr und Gläser gehören dazu.
+
+Die angrenzenden **Sportplätze sind nicht Teil der Vermietung**; sie dürfen
+nicht betreten werden. Abweichungen sind nur nach schriftlicher Absprache
+möglich.
+
+## Preise
+
+| Leistung | Mitglieder | Nichtmitglieder |
+|---|---|---|
+| Vereinsheim pro Tag (inkl. Küche, Geschirr und Terrasse) | 150,00 Euro | 250,00 Euro |
+| Endreinigung | 50,00 Euro | 50,00 Euro |
+| Kaution (bei Vertragsunterzeichnung) | 200,00 Euro | 200,00 Euro |
+
+: Nutzungsentgelte pro Tag {.tsg-table tbl-colwidths="[52,24,24]"}
+
+**Im Preis enthalten** sind der übliche Verbrauch von Strom, Wasser und
+Heizung sowie die Nutzung von Geschirr und Gläsern.
+
+**Nicht enthalten** sind Hand- und Geschirrtücher - die bringen Sie bitte
+selbst mit oder geben sie gereinigt zurück. Auch sämtliche **Getränke stellt
+der Mieter selbst**.
+
+Der Gesamtbetrag aus Miete, Reinigung und Kaution wird bei der
+Schlüsselübergabe in bar bezahlt. Die Kaution erhalten Sie nach
+beanstandungsfreier Abnahme zurück.
+
+## Ablauf der Anmietung
+
+1. **Anfrage** mit Datum, Anlass und ungefährer Personenzahl an die unten
+   genannte Ansprechperson.
+2. **Mietvertrag** ausfüllen und unterschreiben.
+3. **Übergabe** nach Absprache mit einem vom Vorstand beauftragten Mitglied.
+   Dabei werden die Räume in sauberem Zustand übergeben und ein
+   Übergabeprotokoll geführt - bitte prüfen Sie Räume und Geräte und melden
+   Mängel sofort.
+4. **Schlüssel** der Schließanlage wird übergeben und nach der Nutzung
+   zurückgegeben.
+5. **Abnahme** ebenfalls mit dem beauftragten Mitglied.
+
+## Mietvertrag
+
+Der vollständige Miet- und Nutzungsvertrag enthält alle Bedingungen im
+Wortlaut. Bitte vor der Anfrage durchlesen.
+
+[Miet- und Nutzungsvertrag (PDF, 5 Seiten)](../dateien/Mietvertrag_Vereinsheim-vermietung.pdf){.btn .btn-primary}
+
+## Das Wichtigste aus den Mietbedingungen
 
 ::: {.tsg-infobox}
-**Anfragen** richten Sie bitte an die unten genannte Ansprechperson. Bitte
-geben Sie Datum, Anlass und die ungefähre Personenzahl an.
+- Das Vereinsheim ist einschließlich der Toiletten eine **rauchfreie Zone**.
+- **Ab 22:00 Uhr** keine Ruhestörung der Nachbarschaft - das gilt auch für
+  Gäste auf der Terrasse. Für die Einhaltung von Lärmschutzvorschriften und
+  Sperrzeiten ist der Mieter verantwortlich.
+- Anfallende **GEMA-Gebühren** meldet und bezahlt der Mieter.
+- Der **Müll** wird vollständig vom Mieter entsorgt, grobe Verschmutzungen
+  sofort beseitigt. Am Folgetag müssen die Räume **ab 8:00 Uhr** für die
+  Endreinigung frei sein.
+- Im Winter ist der Mieter für das rechtzeitige **Heizen** selbst
+  verantwortlich.
+- Beim Verlassen sind alle **Fenster, Rollläden und Türen** zu schließen.
+- Der Mieter haftet für Schäden an Räumen, Einrichtung, Geräten und Inventar.
+  Ein defektes Geschirrteil wird mit 3,00 Euro berechnet. Geht der Schlüssel
+  verloren, trägt der Mieter die Kosten für den Austausch der gesamten
+  Schließanlage.
+- **Untervermietung** oder Überlassung an Dritte ist nicht gestattet.
 :::
-
-| | |
-|---|---|
-| Plätze | TODO |
-| Küche | TODO |
-| Mietpreis Mitglieder | TODO |
-| Mietpreis Nichtmitglieder | TODO |
-| Kaution | TODO |
-
-: Eckdaten zur Vermietung {.tsg-table}
 
 ## Öffnungszeiten
 
@@ -35,3 +89,7 @@ source("R/tsg_content.R")
 tsg_ansprechpartner("verein")
 tsg_stand()
 ```
+
+<!-- Redaktion: Preise und Bedingungen stammen aus
+     dateien/Mietvertrag_Vereinsheim-vermietung.pdf (Stand 2018).
+     Aendert sich der Vertrag, bitte beide Stellen nachziehen. -->
