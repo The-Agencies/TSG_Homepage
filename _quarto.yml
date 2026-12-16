@@ -142,10 +142,10 @@ website:
         href: kontakt.qmd
     tools:
       - icon: facebook
-        href: https://www.facebook.com/
+        href: https://www.facebook.com/tsgniederdorfelden#
         text: Facebook
       - icon: instagram
-        href: https://www.instagram.com/
+        href: https://www.instagram.com/tsgniederdorfelden/
         text: Instagram
 
   # Je Abteilung eine eigene Sidebar: ersetzt die Subdomain-Trennung
