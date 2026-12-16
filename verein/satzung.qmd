@@ -4,15 +4,16 @@ description: "Satzung und Ordnungen der TSG Niederdorfelden 1921 e.V."
 ---
 
 Die Satzung regelt Zweck, Mitgliedschaft, Organe und Finanzen des Vereins. Sie
-wird von der Mitgliederversammlung beschlossen.
+wird von der Mitgliederversammlung beschlossen. Die geltende Fassung wurde am
+**4. Mai 2012** beschlossen.
 
-::: {.tsg-infobox}
-**Dokumente hinterlegen:** PDF-Dateien in den Ordner `dateien/` legen und hier
-verlinken. Der Ordner wird beim Rendern unverändert mit veröffentlicht.
-:::
+## Dokumente zum Download
 
-<!-- Nach dem Hinterlegen einkommentieren:
-- [Satzung der TSG Niederdorfelden 1921 e.V. (PDF)](../dateien/satzung.pdf)
+- [Satzung der TSG Niederdorfelden 1921 e.V. (PDF, 7 Seiten)](../dateien/Satzung.pdf)
+
+<!-- Weitere Ordnungen: PDF nach dateien/ legen und hier einkommentieren.
+     Auf exakte Gross- und Kleinschreibung des Dateinamens achten -
+     der Webserver unterscheidet sie.
 - [Jugendordnung (PDF)](../dateien/jugendordnung.pdf)
 - [Beitragsordnung (PDF)](../dateien/beitragsordnung.pdf)
 - [FAQ zur DS-GVO (PDF)](../dateien/faq-dsgvo.pdf)

@@ -1,54 +1,78 @@
 ---
 title: "Junioren"
-description: "Jugendfußball bei der TSG Niederdorfelden - von der G-Jugend bis zur A-Jugend."
+description: "Jugendfußball der TSG Niederdorfelden in der JSG Gronau-Dorfelden - alle Mannschaften von den Bambini bis zu den B-Junioren."
 ---
 
 ```{r}
 source("R/tsg_content.R")
+jsg <- tsg_data("jsg_mannschaften")$jsg
 ```
 
-Im Jugendfußball der TSG trainieren die jüngsten Jahrgänge auf der eigenen
-Sportanlage. Für die älteren Altersklassen (A bis E) besteht eine
-Jugendspielgemeinschaft mit Nachbarvereinen.
+Den Jugendfußball betreibt die TSG gemeinsam mit dem SV Gronau in der
+**JSG Gronau-Dorfelden**. Vom Bambini-Training bis zu den B-Junioren spielen
+die Kinder und Jugendlichen beider Vereine in gemeinsamen Mannschaften.
+Trainiert wird abwechselnd auf den Sportanlagen in Niederdorfelden und in
+Gronau.
+
+```{r}
+tsg_html(sprintf(
+  '<div class="tsg-infobox"><strong>%s</strong><br>
+   Spielgemeinschaft von %s<br><br>
+   Alle Mannschaften, Spielberichte und Termine stehen auf der Seite der JSG.
+   <br><br>
+   <a class="btn btn-primary btn-sm" href="%s" target="_blank" rel="noopener">Zur JSG Gronau-Dorfelden</a>
+   <a class="btn btn-outline-secondary btn-sm" href="%s" target="_blank" rel="noopener">Probetraining vereinbaren</a>
+   </div>',
+  tsg_escape(jsg$name),
+  paste(tsg_escape(unlist(jsg$vereine)), collapse = " und "),
+  jsg$web, jsg$probetraining))
+```
+
+## Mannschaften mit TSG-Beteiligung
+
+Aufgeführt sind alle Mannschaften der JSG, die in Niederdorfelden trainieren,
+von TSG-Trainern betreut werden oder reine TSG-Mannschaften sind. Jede Karte
+führt direkt zur Mannschaftsseite der JSG - dort stehen das Mannschaftsfoto,
+Spielberichte, Tabellen und die vollständigen Kontaktdaten des Trainerteams.
+
+```{r}
+tsg_jsg_mannschaften(basis = "../../")
+```
 
 ::: {.tsg-infobox}
-**A- bis E-Jugend:** Spielbetrieb und Trainingszeiten laufen über die
-Jugendspielgemeinschaft. Link bitte in dieser Datei eintragen:
-`fussball/junioren/index.qmd`.
+**Jüngste Jahrgänge und Mädchenfußball:** Die G-Junioren, der inklusive
+Eltern-Kind-Fußball und die D-Juniorinnen sind reine TSG-Mannschaften, laufen
+organisatorisch aber über die JSG mit. Ansprechpartner ist in allen Fällen die
+Jugendleitung der TSG.
 :::
-
-## Unsere Jugendmannschaften
-
-```{r}
-tsg_kacheln(list(
-  list(titel = "F-Jugend", text = "Spielbetrieb der F-Junioren.", link = "f-jugend.qmd"),
-  list(titel = "F2-Jugend", text = "Zweite Mannschaft der F-Junioren.", link = "f2-jugend.qmd"),
-  list(titel = "G-Jugend", text = "Bambini - der Einstieg ab vier Jahren.", link = "g-jugend.qmd"),
-  list(titel = "G2-Jugend", text = "Zweite Bambini-Gruppe.", link = "g2-jugend.qmd"),
-  list(titel = "Eltern-Kind-Fußball", text = "Inklusives Angebot für Kinder mit ihren Eltern.",
-       link = "eltern-kind-fussball.qmd")
-))
-```
-
-## Trainingszeiten der Junioren
-
-```{r}
-zeiten <- tsg_data("trainingszeiten")$einheiten
-zeiten <- Filter(function(z) identical(z$abteilung, "fussball") &&
-                   grepl("Jugend|Eltern-Kind", z$gruppe), zeiten)
-tsg_tabelle(zeiten, c("Gruppe" = "gruppe", "Tag" = "tag",
-                      "Uhrzeit" = "uhrzeit", "Ort" = "ort", "Leitung" = "leitung"))
-```
 
 ## Mitmachen
 
 Ein Schnuppertraining ist jederzeit möglich - einfach in Sportsachen zum
-Training kommen. Für die Anmeldung wird später der
+Training kommen. Die JSG bietet dafür ein eigenes Formular an; alternativ
+genügt eine Nachricht an die Jugendleitung. Für die Anmeldung wird später der
 [Spielerpassantrag](../spielerpassantrag.qmd) benötigt.
 
 ## Ansprechpartner
 
+Die Jugendleitung der JSG stellen beide Vereine gemeinsam - für die TSG sind
+das Christian Sander und Alexander Holhorst.
+
 ```{r}
 tsg_ansprechpartner("fussball")
+```
+
+<!-- Redaktion: Mannschaften, Trainingszeiten und Trainer stehen in
+     _data/jsg_mannschaften.yml. Führende Quelle ist jsg-gronau-dorfelden.de -
+     bei Änderungen dort bitte hier nachziehen.
+     Bewusst NICHT übernommen (Datenschutz): private Rufnummern und
+     Portraitfotos der Trainer sowie die Mannschaftsfotos der JSG. Die Fotos
+     bleiben auf der JSG-Seite, die Karten verlinken dorthin.
+     Eigene Mannschaftsfotos der TSG können über das Feld "bild" ergänzt
+     werden - dann bitte vorher die Einwilligung der abgebildeten Personen
+     bzw. der Erziehungsberechtigten einholen. -->
+
+```{r}
+tsg_html('<p class="tsg-hinweis">Mannschaftsfotos, Spielberichte und Tabellen stehen auf den verlinkten Seiten der JSG Gronau-Dorfelden.</p>')
 tsg_stand()
 ```

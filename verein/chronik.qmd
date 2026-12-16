@@ -1,36 +1,110 @@
 ---
 title: "Chronik"
-description: "Die Geschichte der TSG Niederdorfelden 1921 seit der Gründung."
+description: "Die Geschichte der TSG Niederdorfelden 1921 e.V. - von der Gründung bis heute."
 ---
 
 ```{r}
 source("R/tsg_content.R")
 ```
 
-Seit **1921** gibt es organisierten Sport in Niederdorfelden. Die folgende
-Zeitleiste ist ein Gerüst - die Redaktion ergänzt die Einträge aus den
-Festschriften und Protokollen des Vereins.
+Organisierter Sport hat in Niederdorfelden eine lange Tradition: Schon seit
+**1895** bestand ein Arbeiter-Turnverein. Aus ihm heraus entstand **1921** die
+selbstständige Fußballabteilung - der Ursprung der heutigen TSG.
 
 ## Zeitleiste
 
+**1921** - Gründung. Im Bereich des seit 1895 bestehenden Arbeiter-Turnvereins
+wird eine selbstständige Fußball-Abteilung gegründet. Gespielt wird zunächst
+auf den gemeindeeigenen Wiesen in der Gemarkung Rendel - wegen der Heuernte
+nur im Herbst und Winter.
+
+**1930** - Die Gemeinde stellt einen Platz am "Großen Wald" zur Verfügung. Er
+wird in Selbsthilfe gerodet, geebnet und hergerichtet und fast 40 Jahre lang
+genutzt.
+
+**1933** - Nach der Auflösung aller Arbeiter-Sportvereine durch die Regierung
+des Dritten Reiches wird der Nachfolgeverein "FC Sportfreunde Niederdorfelden"
+gegründet. Die Gründer sind Ph. Schott, H. Rauber und H. Vetter.
+
+**1945** - Der Verein nennt sich nun Sportgemeinschaft Nieder- und
+Oberdorfelden.
+
+**1952** - Die Oberdorfelder Aktiven ziehen sich zurück. Der Verein gibt sich
+einen neuen Namen und heißt seitdem Turn- und Sportgemeinde Niederdorfelden.
+Sportliche Begegnungen finden zunächst kaum statt.
+
+**1955** - Die Bereitschaft vieler Jugendlicher ermöglicht wieder einen
+regelmäßigen Spielbetrieb.
+
+**1957** - Die Tischtennis-Abteilung wird gebildet, zwei Jahre später aus
+Mangel an Übungsstätten jedoch wieder aufgelöst.
+
+**1961** - Die Gemeinde beschließt den Bau einer neuen Sportplatzanlage samt
+Vereinsheim an der Berger Straße. Im selben Jahr beginnen die Arbeiten.
+
+**1963** - Beschluss über eine Satzung und Eintragung in das Vereinsregister
+beim Amtsgericht Hanau.
+
+**1964** - Spatenstich für das Vereinsheim an der Berger Straße.
+
+**1966** - Bildung einer Turn- und Gymnastikabteilung.
+
+**1970** - Neubildung der Tischtennisabteilung. Zum Abteilungsleiter wird
+Klaus Leo gewählt.
+
+**1976** - Das Sportgelände wird um ein weiteres Spielfeld erweitert, der
+bisherige Platz neu hergerichtet. Nach zwei Jahren ist das Hauptfeld wieder
+bespielbar und wird mit einer Sportwerbewoche eingeweiht.
+
+**1985** - Die alte Weitsprung- und Kugelstoßanlage wird eingezäunt und als
+Volleyballplatz hergerichtet.
+
+**1988** - Eine neue Weitsprunganlage entsteht in Eigenleistung, finanziert
+auch über Spenden. Fast 35 Tonnen Schotter und Sand werden eingebracht; die
+Einweihung findet im Rahmen der Sportwerbewoche statt.
+
+**1994** - Der Vorbau wird in Eigenhilfe erstellt und das Vereinsheim innen
+renoviert. Die 100-m-Tartan-Laufbahn wird fertiggestellt und eingeweiht.
+
+**1997** - 120 m² Pflasterung des Vorplatzes, Innenanstrich und
+Renovierungsarbeiten in Eigenarbeit. Die Gemeinde saniert den Fußballplatz mit
+Unterstützung des Vereins.
+
+**1999 - 2003** - Diverse Renovierungsarbeiten und Anschaffungen.
+
+**2003** - Aufbau der ersten Internetseite des Vereins. Reparatur des
+Kugelstoßkreises, Umbau des Volleyballplatzes zum Beachvolleyballplatz in
+Eigenhilfe mit rund 90 Tonnen Sand.
+
+**2004** - Einbau einer neuen Heizungsanlage, Fußbodenheizung in den Duschen,
+Teilsanierung der Sanitärarmaturen, Neufliesung der Duschräume und Renovierung
+der Umkleideräume.
+
+**2005** - Totalsanierung des Hauptfußballplatzes durch die Gemeinde, die
+Außenterrasse wird vergrößert.
+
+**2008** - Grundsanierung der Schulsporthalle für Turnen, Tischtennis und
+Volleyball durch den Main-Kinzig-Kreis.
+
+**2011** - Die Küche im Vereinsheim wird komplett ersetzt und renoviert.
+
+**ab 2012** - Laufend kleinere und größere Renovierungsarbeiten.
+
+**2016** - Neugestaltung der sozialen Medien: neue Homepage unter der Domain
+www.tsg-niederdorfelden.de, Facebook-Auftritt, Einführung des TSG-Newsletters
+und ein neues Erscheinungsbild.
+
+**2017** - Umgestaltung und Optimierung der Fußball-Jugendabteilung.
+
 ::: {.tsg-infobox}
-**Redaktionshinweis:** Jahreszahlen und Ereignisse unten ergänzen. Historische
-Fotos nach `images/chronik/` legen und mit
+**Redaktionshinweis:** Die Chronik endet derzeit im Jahr 2017. Jüngere
+Ereignisse - etwa die Jugendspielgemeinschaft mit dem SV Gronau oder der
+Dorfelder Skyline Run - gehören noch ergänzt. Historische Fotos nach
+`images/chronik/` legen und mit
 `![Bildunterschrift](../images/chronik/datei.jpg)` einbinden.
 :::
 
-**1921** - Gründung der Turn- und Sportgemeinde Niederdorfelden.
-
-**TODO** - Aufbau der Fußballabteilung.
-
-**TODO** - Gründung der Tischtennisabteilung.
-
-**TODO** - Einweihung des Vereinsheims an der Berger Straße.
-
-**TODO** - Erster Dorfelder Skyline Run.
-
-**2005** - 100-jähriges Vereinsjubiläum.
-
 ```{r}
+tsg_html('<p class="tsg-hinweis">Quelle: Vereinschronik der TSG Niederdorfelden.</p>')
 tsg_stand()
 ```

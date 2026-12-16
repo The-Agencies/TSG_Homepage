@@ -245,6 +245,70 @@ tsg_mannschaft_widget <- function(id, titel = "Spielplan & Tabelle", hoehe = 600
   )
 }
 
+# --- Jugendspielgemeinschaft ----------------------------------------------
+
+#' Mannschaften der JSG Gronau-Dorfelden mit TSG-Beteiligung.
+#' Je Mannschaft eine Karte mit Jahrgängen, Trainingszeiten, Trainerteam
+#' und Link zur Mannschaftsseite der JSG - dort stehen auch die
+#' Mannschaftsfotos. Das Feld "bild" ist für eigene Fotos der TSG
+#' vorgesehen und bleibt leer, solange keine vorliegen.
+#' @param basis Pfad-Praefix, wenn die Seite in einem Unterordner liegt
+#' @param nur Namen der gewünschten Mannschaften (NULL = alle)
+tsg_jsg_mannschaften <- function(basis = "", nur = NULL) {
+  teams <- tsg_data("jsg_mannschaften")$mannschaften
+  if (!is.null(nur)) {
+    teams <- Filter(function(t) t$name %in% nur, teams)
+  }
+  if (length(teams) == 0) {
+    return(tsg_html('<p class="tsg-hinweis">Keine Mannschaften hinterlegt.</p>'))
+  }
+
+  karten <- vapply(teams, function(t) {
+    bild <- if (nzchar(t$bild %||% "")) {
+      sprintf('<img src="%s%s" alt="Mannschaftsfoto %s" loading="lazy">',
+              basis, t$bild, tsg_escape(t$name))
+    } else {
+      ""
+    }
+    zusatz <- if (nzchar(t$zusatz %||% "")) {
+      sprintf('<span class="tsg-jsg-zusatz">%s</span>', tsg_escape(t$zusatz))
+    } else {
+      ""
+    }
+    zeilen <- character()
+    if (nzchar(t$jahrgaenge %||% "")) {
+      zeilen <- c(zeilen, sprintf("<dt>Jahrgänge</dt><dd>%s</dd>", tsg_escape(t$jahrgaenge)))
+    }
+    if (length(t$training %||% character()) > 0) {
+      zeilen <- c(zeilen, sprintf("<dt>Training</dt><dd>%s</dd>",
+                                  paste(tsg_escape(unlist(t$training)), collapse = "<br>")))
+    }
+    if (length(t$trainer %||% character()) > 0) {
+      zeilen <- c(zeilen, sprintf("<dt>Trainerteam</dt><dd>%s</dd>",
+                                  paste(tsg_escape(unlist(t$trainer)), collapse = ", ")))
+    }
+    if (nzchar(t$mail %||% "")) {
+      zeilen <- c(zeilen, sprintf("<dt>Kontakt</dt><dd>%s</dd>",
+                                  gsub("@", "&#64;", t$mail, fixed = TRUE)))
+    }
+    hinweis <- if (nzchar(t$hinweis %||% "")) {
+      sprintf('<p class="tsg-jsg-hinweis">%s</p>', tsg_escape(t$hinweis))
+    } else {
+      ""
+    }
+    sprintf(
+      '<article class="tsg-jsg-karte">%s<div class="tsg-jsg-inhalt">
+         <h3>%s</h3>%s%s<dl>%s</dl>
+         <p><a class="btn btn-primary btn-sm" href="%s" target="_blank" rel="noopener">Mannschaftsseite der JSG</a></p>
+       </div></article>',
+      bild, tsg_escape(t$name), zusatz, hinweis,
+      paste(zeilen, collapse = ""), t$link
+    )
+  }, character(1))
+
+  tsg_html('<div class="tsg-jsg-liste">', paste(karten, collapse = "\n"), "</div>")
+}
+
 # --- Startseite ------------------------------------------------------------
 
 #' Freie Kachelnavigation (z.B. Mannschaften einer Abteilung)

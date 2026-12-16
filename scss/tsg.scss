@@ -194,6 +194,85 @@ h2, .h2 {
   }
 }
 
+// --- Mannschaften der Jugendspielgemeinschaft ------------------------------
+.tsg-jsg-liste {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.25rem;
+  margin: 1.5rem 0 2.5rem;
+}
+
+.tsg-jsg-karte {
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-top: 4px solid $tsg-red;
+  border-radius: $border-radius;
+  background: $white;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+
+  img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .tsg-jsg-inhalt {
+    padding: 1rem 1.1rem 1.25rem;
+  }
+
+  h3 {
+    font-size: 1.2rem;
+    color: $tsg-red;
+    border: 0;
+    margin: 0 0 0.2rem;
+  }
+
+  .tsg-jsg-zusatz {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: $tsg-grey;
+    margin-bottom: 0.5rem;
+  }
+
+  .tsg-jsg-hinweis {
+    font-size: 0.9rem;
+    color: $tsg-grey;
+    margin: 0.4rem 0 0;
+  }
+
+  dl {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.2rem 0.75rem;
+    margin: 0.75rem 0 1rem;
+    font-size: 0.92rem;
+  }
+
+  dt {
+    font-weight: 700;
+    color: $tsg-grey;
+    white-space: nowrap;
+  }
+
+  dd {
+    margin: 0;
+  }
+}
+
+@media (max-width: 420px) {
+  .tsg-jsg-karte dl {
+    grid-template-columns: 1fr;
+
+    dd {
+      margin-bottom: 0.35rem;
+    }
+  }
+}
+
 // --- News-Teaser (Quarto-Listing) ------------------------------------------
 .quarto-listing .card {
   border-top: 3px solid $tsg-red;
