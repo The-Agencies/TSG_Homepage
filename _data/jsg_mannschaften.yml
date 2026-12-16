@@ -1,0 +1,179 @@
+# Mannschaften der JSG Gronau-Dorfelden, an denen die TSG beteiligt ist -
+# entweder weil in Niederdorfelden trainiert wird, weil TSG-Trainer die
+# Mannschaft betreuen oder weil es eine reine TSG-Mannschaft ist.
+#
+# Quelle: jsg-gronau-dorfelden.de (Stand 12/2026).
+# Pflege: Die JSG-Seite ist die fuehrende Quelle. Aendert sich dort etwas,
+# hier nachziehen - oder einfach dem Link folgen lassen.
+#
+# Datenschutz: Private Rufnummern und Portraitfotos der Trainerinnen und
+# Trainer werden hier bewusst NICHT uebernommen. Wer Kontakt sucht,
+# erreicht die Jugendleitung ueber die angegebene E-Mail-Adresse.
+#
+# Mannschaftsfotos: Die Fotos der JSG werden NICHT kopiert, sondern bleiben
+# auf der JSG-Seite - die Karte verlinkt dorthin. Das Feld "bild" ist fuer
+# EIGENE Fotos der TSG gedacht, fuer die eine Einwilligung der abgebildeten
+# Personen bzw. der Erziehungsberechtigten vorliegt. Pfad dann z.B.
+# "images/jsg/d-junioren.jpg".
+
+jsg:
+  name: "JSG Gronau-Dorfelden"
+  web: "https://jsg-gronau-dorfelden.de/"
+  vereine: ["TSG Niederdorfelden 1921 e.V.", "SV Gronau e.V."]
+  mail: "jugendleitung@jsg-gronau-dorfelden.de"
+  probetraining: "https://jsg-gronau-dorfelden.de/probetraining/"
+  jugendleitung: "https://jsg-gronau-dorfelden.de/ueber-uns/"
+
+mannschaften:
+  - name: "B-Junioren"
+    jahrgaenge: "2010 / 2011"
+    training:
+      - "Montag 18:30 - 20:00 Uhr in Niederdorfelden"
+      - "Mittwoch 18:00 - 19:30 Uhr in Gronau"
+    trainer: ["Marcel Michel", "Andre Hermanies", "Jan Schwarzkopf"]
+    mail: "jugendleitung@jsg-gronau-dorfelden.de"
+    link: "https://jsg-gronau-dorfelden.de/b-jugend-2/"
+    bild: ""
+
+  - name: "C-Junioren"
+    jahrgaenge: "2012 / 2013"
+    training:
+      - "Dienstag 17:30 - 19:00 Uhr in Niederdorfelden"
+      - "Donnerstag 17:30 - 19:00 Uhr in Gronau"
+    trainer: ["Luca Erb", "Alexander Holhorst", "Adis Demiri"]
+    mail: "jugendleitung@jsg-gronau-dorfelden.de"
+    link: "https://jsg-gronau-dorfelden.de/c-jugend/"
+    bild: ""
+
+  - name: "D-Junioren"
+    jahrgaenge: "2014 / 2015"
+    training:
+      - "Montag 18:00 - 19:30 Uhr in Gronau"
+      - "Mittwoch 18:00 - 19:30 Uhr in Niederdorfelden"
+    trainer: ["Jochen Moll", "Christian Sander", "Raphael Stracke"]
+    mail: "jugendleitung@jsg-gronau-dorfelden.de"
+    link: "https://jsg-gronau-dorfelden.de/d1-jugend/"
+    bild: ""
+
+  - name: "D-Juniorinnen"
+    zusatz: "Mannschaft der TSG Niederdorfelden"
+    jahrgaenge: "2014 / 2015 - die Jahrgänge 2016 und 2017 sind ebenfalls willkommen"
+    training:
+      - "Donnerstag 17:30 - 18:30 Uhr in Niederdorfelden"
+    trainer: ["Jörg Bernardy", "Maik Eisold"]
+    mail: "jugendfussball@tsg-niederdorfelden.de"
+    link: "https://jsg-gronau-dorfelden.de/juniorinnen/"
+    bild: ""
+    hinweis: "Die Mannschaft startet gerade - neue Spielerinnen sind jederzeit willkommen."
+
+  - name: "E1-Junioren"
+    jahrgaenge: "2016 / 2017"
+    training:
+      - "Dienstag 17:00 - 18:30 Uhr in Gronau"
+      - "Mittwoch 17:00 - 18:30 Uhr in Niederdorfelden"
+    trainer: ["Sascha Hewig", "Dino Castagna"]
+    mail: "jugendleitung@jsg-gronau-dorfelden.de"
+    link: "https://jsg-gronau-dorfelden.de/e1-jugend/"
+    bild: ""
+
+  - name: "E2-Junioren"
+    jahrgaenge: "2016 / 2017"
+    training:
+      - "Dienstag 16:30 - 18:00 Uhr in Gronau"
+      - "Donnerstag 16:30 - 18:00 Uhr in Niederdorfelden"
+    trainer: ["Vito Raimondi", "Steffen Lüdeke"]
+    mail: "jugendleitung@jsg-gronau-dorfelden.de"
+    link: "https://jsg-gronau-dorfelden.de/e2-jugend/"
+    bild: ""
+
+  - name: "E3-Junioren"
+    jahrgaenge: "2016 / 2017"
+    training:
+      - "Dienstag 17:15 - 18:45 Uhr in Niederdorfelden"
+      - "Donnerstag 17:15 - 18:45 Uhr in Niederdorfelden"
+    trainer: ["Falk Stoffel", "Flo Sauer"]
+    mail: "jugendleitung@jsg-gronau-dorfelden.de"
+    link: "https://jsg-gronau-dorfelden.de/e3-junioren/"
+    bild: ""
+
+  - name: "E4-Junioren"
+    jahrgaenge: "2016 / 2017"
+    training:
+      - "Dienstag 17:15 - 18:45 Uhr in Niederdorfelden"
+      - "Donnerstag 17:15 - 18:45 Uhr in Niederdorfelden"
+    trainer: ["Alexander Koch", "Steffen Klein"]
+    mail: "jugendleitung@jsg-gronau-dorfelden.de"
+    link: "https://jsg-gronau-dorfelden.de/e4-junioren/"
+    bild: ""
+
+  - name: "F1-Junioren"
+    jahrgaenge: "2018 / 2019"
+    training:
+      - "Montag 17:00 - 18:30 Uhr in Niederdorfelden"
+      - "Donnerstag 17:00 - 18:30 Uhr in Gronau"
+    trainer: ["Christian Schmidtke", "Keanu Djakovic"]
+    mail: "jugendleitung@jsg-gronau-dorfelden.de"
+    link: "https://jsg-gronau-dorfelden.de/f1-junioren/"
+    bild: ""
+
+  - name: "F2-Junioren"
+    jahrgaenge: "2018 / 2019"
+    training:
+      - "Montag 17:00 - 18:00 Uhr in Niederdorfelden"
+      - "Mittwoch 17:00 - 18:00 Uhr in Niederdorfelden"
+    trainer: ["René Fröhlich", "Tim Umlauf"]
+    mail: "jugendleitung@jsg-gronau-dorfelden.de"
+    link: "https://jsg-gronau-dorfelden.de/f2-junioren/"
+    bild: ""
+
+  - name: "F3-Junioren"
+    jahrgaenge: "2018 / 2019"
+    training:
+      - "Montag 17:00 - 18:30 Uhr in Niederdorfelden"
+      - "Donnerstag 17:00 - 18:30 Uhr in Gronau"
+    trainer: ["Helmi Omrane Ben Sassi"]
+    mail: "jugendleitung@jsg-gronau-dorfelden.de"
+    link: "https://jsg-gronau-dorfelden.de/f3-junioren/"
+    bild: ""
+
+  - name: "G1-Junioren"
+    zusatz: "Mannschaft der TSG Niederdorfelden"
+    jahrgaenge: "2020"
+    training:
+      - "Dienstag 16:30 - 18:00 Uhr in Niederdorfelden"
+      - "Freitag 16:30 - 18:00 Uhr in Niederdorfelden"
+    trainer: ["Mike Döllinger"]
+    mail: "jugendfussball@tsg-niederdorfelden.de"
+    link: "https://jsg-gronau-dorfelden.de/youngsters-tsg/"
+    bild: ""
+
+  - name: "G2-Junioren"
+    zusatz: "Mannschaft der TSG Niederdorfelden"
+    jahrgaenge: "2021"
+    training:
+      - "Montag 16:30 - 17:15 Uhr in Niederdorfelden"
+    trainer: ["Martin Prusas"]
+    mail: "jugendfussball@tsg-niederdorfelden.de"
+    link: "https://jsg-gronau-dorfelden.de/youngsters-tsg/"
+    bild: ""
+
+  - name: "G3-Junioren"
+    zusatz: "Mannschaft der TSG Niederdorfelden"
+    jahrgaenge: "2022"
+    training:
+      - "Montag 17:15 - 18:00 Uhr in Niederdorfelden"
+    trainer: ["Andreas Weyel"]
+    mail: "jugendfussball@tsg-niederdorfelden.de"
+    link: "https://jsg-gronau-dorfelden.de/youngsters-tsg/"
+    bild: ""
+
+  - name: "Inklusiver Eltern-Kind-Fußball"
+    zusatz: "Angebot der TSG Niederdorfelden"
+    jahrgaenge: "ab 4 Jahren, ohne Altersbegrenzung"
+    training:
+      - "Donnerstag 16:00 - 17:00 Uhr in Niederdorfelden (Turnhalle)"
+    trainer: ["Anita Stracke"]
+    mail: "jugendfussball@tsg-niederdorfelden.de"
+    link: "https://jsg-gronau-dorfelden.de/youngsters-tsg/"
+    bild: ""
+    hinweis: "Ein Angebot für Kinder mit und ohne Beeinträchtigung. Kinder ab vier Jahren trainieren gemeinsam mit ihren Eltern."
