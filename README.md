@@ -10,8 +10,9 @@ nichts, was gehackt, vergessen oder teuer gewartet werden muss.
   `rot-weiss-walldorf.de` (Trennung nach Sparten, Teaser-Slider auf der
   Startseite, Beitragsarchiv, Verbands-Widgets).
 - Abteilungsgliederung und Seitenbaum folgen `tsg-niederdorfelden.de`.
-- Farben und Logo stammen aus dem Projekt `tsg-kassenpruefung`
-  (Rot `#b3121a`, Dunkelrot `#8a0e15`, Anthrazit `#4b5563`).
+- Als Vereinsrot wird ausschliesslich **CMYK 0 / 86 / 97 / 0** verwendet
+  (`#e31b22`); Abstufungen entstehen nur ueber Transparenz desselben Tons.
+  Ergaenzende Nichtfarben: Anthrazit `#1f2429`, Grau `#4b5563`.
 
 ---
 
