@@ -1,31 +1,31 @@
 ---
 title: "Vereinsheim"
-description: "Das Vereinsheim der TSG Niederdorfelden - Oeffnungszeiten und Vermietung fuer private Feiern."
+description: "Das Vereinsheim der TSG Niederdorfelden - Öffnungszeiten und Vermietung für private Feiern."
 ---
 
-Das Vereinsheim am Sportfeld ist Treffpunkt des Vereins und kann fuer private
+Das Vereinsheim an der Berger Straße ist Treffpunkt des Vereins und kann für private
 Feiern gemietet werden.
 
 ## Vermietung
 
 ::: {.tsg-infobox}
 **Anfragen** richten Sie bitte an die unten genannte Ansprechperson. Bitte
-geben Sie Datum, Anlass und die ungefaehre Personenzahl an.
+geben Sie Datum, Anlass und die ungefähre Personenzahl an.
 :::
 
 | | |
 |---|---|
-| Plaetze | TODO |
-| Kueche | TODO |
+| Plätze | TODO |
+| Küche | TODO |
 | Mietpreis Mitglieder | TODO |
 | Mietpreis Nichtmitglieder | TODO |
 | Kaution | TODO |
 
 : Eckdaten zur Vermietung {.tsg-table}
 
-## Oeffnungszeiten
+## Öffnungszeiten
 
-An Spiel- und Trainingstagen geoeffnet. Aktuelle Zeiten bitte beim Vorstand
+An Spiel- und Trainingstagen geöffnet. Aktuelle Zeiten bitte beim Vorstand
 erfragen.
 
 ## Ansprechpartner

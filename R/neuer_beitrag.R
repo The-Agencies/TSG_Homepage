@@ -5,17 +5,17 @@
 #   Rscript R/neuer_beitrag.R "Titel der Meldung" [Kategorie] [Autor]
 #
 # Beispiel:
-#   Rscript R/neuer_beitrag.R "Derbysieg der Ersten" Fussball "Abteilung Fussball"
+#   Rscript R/neuer_beitrag.R "Derbysieg der Ersten" Fußball "Abteilung Fußball"
 #
 # Erzeugt beitraege/JJJJ-MM-TT-titel-der-meldung.qmd mit draft: true.
-# Nach dem Schreiben: draft auf false setzen (oder Zeile loeschen).
+# Nach dem Schreiben: draft auf false setzen (oder Zeile löschen).
 # ===========================================================================
 
 args <- commandArgs(trailingOnly = TRUE)
 
 if (length(args) < 1) {
   cat("Verwendung: Rscript R/neuer_beitrag.R \"Titel\" [Kategorie] [Autor]\n")
-  cat("Kategorien: Fussball | Tischtennis | Turnen | Skyline Run | Verein\n")
+  cat("Kategorien: Fußball | Tischtennis | Turnen | Skyline Run | Verein\n")
   quit(status = 1)
 }
 
@@ -40,7 +40,7 @@ if (file.exists(pfad)) {
 
 inhalt <- sprintf('---
 title: "%s"
-description: "TODO: Ein bis zwei Saetze Anreisser fuer die Teaser-Kachel."
+description: "TODO: Ein bis zwei Sätze Anreißer für die Teaser-Kachel."
 author: "%s"
 date: %s
 categories: [%s]
@@ -51,12 +51,12 @@ draft: true
 
 TODO: Der erste Absatz beantwortet Wer, Was, Wann und Wo.
 
-## Zwischenueberschrift
+## Zwischenüberschrift
 
-TODO: Fliesstext.
+TODO: Fließtext.
 
 ::: {.tsg-infobox}
-TODO: Optionaler Hinweiskasten - oder diesen Block loeschen.
+TODO: Optionaler Hinweiskasten - oder diesen Block löschen.
 :::
 ', titel, autor, datum, kategorie)
 

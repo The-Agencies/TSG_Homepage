@@ -1,5 +1,5 @@
 # Vereinstermine. Vergangene Termine werden automatisch ausgeblendet -
-# sie koennen also stehen bleiben und dienen als Archiv.
+# sie können also stehen bleiben und dienen als Archiv.
 # Format Datum: JJJJ-MM-TT
 termine:
   - datum: 2026-12-06
@@ -15,15 +15,15 @@ termine:
   - datum: 2027-05-01
     uhrzeit: "11:00"
     titel: "Maifest der TSG"
-    ort: "Sportgelaende"
+    ort: "Sportgelände Berger Straße"
     abteilung: verein
-  - datum: 2027-06-19
+  - datum: 2027-05-08
     uhrzeit: "10:00"
-    titel: "4. Dorfelder Skyline Run"
-    ort: "Sportgelaende"
+    titel: "3. Dorfelder Skyline Run powered by EAM"
+    ort: "Sportgelände Berger Straße"
     abteilung: skyline-run
   - datum: 2027-09-11
     uhrzeit: "14:00"
-    titel: "Jugendfussball-Turnier"
-    ort: "Sportplatz"
+    titel: "Jugendfußball-Turnier"
+    ort: "Sportplatz Berger Straße"
     abteilung: fussball

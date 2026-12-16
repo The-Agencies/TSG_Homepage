@@ -1,5 +1,5 @@
 ---
-title: "Archiv frueherer Laeufe"
+title: "Archiv früherer Läufe"
 description: "Ergebnisse, Berichte und Bilder der vergangenen Auflagen des Dorfelder Skyline Run."
 ---
 
@@ -28,10 +28,10 @@ Die jeweils aktuelle Ausschreibung steht unter
 - Ergebnisliste: TODO
 
 ::: {.tsg-infobox}
-**Redaktion:** Nach jedem Lauf hier einen neuen Abschnitt oben einfuegen,
+**Redaktion:** Nach jedem Lauf hier einen neuen Abschnitt oben einfügen,
 Ergebnisliste nach `dateien/` legen und Bilder nach
 `images/skyline-run/`. Bilder nur mit Einwilligung der abgebildeten Personen
-veroeffentlichen.
+veröffentlichen.
 :::
 
 ```{r}

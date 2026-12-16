@@ -22,9 +22,9 @@ listing:
 source("R/tsg_content.R")
 ```
 
-Turnen & Sportsfun ist die Breitensportabteilung der TSG: Bewegung fuer die
-Kleinsten, Gymnastik fuer Erwachsene und Leichtathletik fuer alle, die es
-sportlich moegen. Es gibt keinen Leistungsdruck - Mitmachen zaehlt.
+Turnen & Sportsfun ist die Breitensportabteilung der TSG: Bewegung für die
+Kleinsten, Gymnastik für Erwachsene und Leichtathletik für alle, die es
+sportlich mögen. Es gibt keinen Leistungsdruck - Mitmachen zählt.
 
 ## Neues aus der Abteilung
 
@@ -35,7 +35,7 @@ sportlich moegen. Es gibt keinen Leistungsdruck - Mitmachen zaehlt.
 
 ```{r}
 tsg_kacheln(list(
-  list(titel = "Gymnastik", text = "Kraeftigung, Beweglichkeit und Ruecken fuer Erwachsene.",
+  list(titel = "Gymnastik", text = "Kräftigung, Beweglichkeit und Rücken für Erwachsene.",
        link = "gymnastik.qmd"),
   list(titel = "Kinderturnen", text = "Eltern-Kind-Turnen und Kinderturnen ab vier Jahren.",
        link = "kinderturnen.qmd"),

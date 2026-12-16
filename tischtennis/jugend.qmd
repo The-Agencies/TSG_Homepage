@@ -4,7 +4,7 @@ description: "Jugendtraining der Tischtennisabteilung der TSG Niederdorfelden."
 ---
 
 Im Jugendtraining lernen Kinder und Jugendliche die Grundtechniken des
-Tischtennis - Aufschlag, Schlagtechnik, Beinarbeit - und spielen anschliessend
+Tischtennis - Aufschlag, Schlagtechnik, Beinarbeit - und spielen anschließend
 in der Jugendrunde des Verbandes.
 
 ```{r}
@@ -15,7 +15,7 @@ tsg_mannschaft_steckbrief("tt-jugend")
 ## Einstieg
 
 - Empfohlen ab etwa acht Jahren
-- Schlaeger werden fuer die ersten Trainingseinheiten gestellt
+- Schläger werden für die ersten Trainingseinheiten gestellt
 - Hallenschuhe mit heller Sohle mitbringen
 - Zwei Schnuppertrainings sind kostenlos
 

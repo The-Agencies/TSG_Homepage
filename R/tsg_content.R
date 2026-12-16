@@ -1,5 +1,5 @@
 # ===========================================================================
-# tsg_content.R - Bausteine fuer die TSG-Homepage
+# tsg_content.R - Bausteine für die TSG-Homepage
 #
 # Idee: Wiederkehrende Inhalte (Mannschaften, Trainingszeiten,
 # Ansprechpartner, Sponsoren, Termine) stehen als YAML in _data/.
@@ -48,12 +48,12 @@ tsg_escape <- function(x) {
 
 # --- Tabellen --------------------------------------------------------------
 
-#' Beliebige Liste von Datensaetzen als TSG-Tabelle ausgeben
+#' Beliebige Liste von Datensätzen als TSG-Tabelle ausgeben
 #' @param eintraege Liste von Listen (aus YAML)
-#' @param spalten benannter Vektor: c("Spaltenueberschrift" = "yaml_feld")
+#' @param spalten benannter Vektor: c("Spaltenüberschrift" = "yaml_feld")
 tsg_tabelle <- function(eintraege, spalten) {
   if (length(eintraege) == 0) {
-    return(tsg_html('<p class="tsg-hinweis">Noch keine Eintraege hinterlegt.</p>'))
+    return(tsg_html('<p class="tsg-hinweis">Noch keine Einträge hinterlegt.</p>'))
   }
   kopf <- paste0("<th>", tsg_escape(names(spalten)), "</th>", collapse = "")
   zeilen <- vapply(eintraege, function(e) {
@@ -118,7 +118,7 @@ tsg_trainingszeiten <- function(abteilung = NULL, gruppe = NULL) {
 # --- Mannschaften ----------------------------------------------------------
 
 #' Steckbrief einer Mannschaft: Liga, Trainer, Training, Kontakt
-#' @param id Schluessel aus _data/mannschaften.yml
+#' @param id Schlüssel aus _data/mannschaften.yml
 tsg_mannschaft_steckbrief <- function(id) {
   teams <- tsg_data("mannschaften")$teams
   team <- Filter(function(t) identical(t$id, id), teams)
@@ -135,7 +135,7 @@ tsg_mannschaft_steckbrief <- function(id) {
     c("Trainer", paste(t$trainer %||% character(), collapse = ", ")),
     c("Betreuer", paste(t$betreuer %||% character(), collapse = ", ")),
     c("Training", paste(t$training %||% character(), collapse = "<br>")),
-    c("Spielstaette", t$spielstaette %||% NA),
+    c("Spielstätte", t$spielstaette %||% NA),
     c("Kontakt", gsub("@", "&#64;", t$kontakt %||% NA, fixed = TRUE))
   )
   zeilen <- Filter(function(z) !is.na(z[2]) && nzchar(z[2]), zeilen)
@@ -163,34 +163,86 @@ tsg_kader <- function(id) {
 
 # --- Externe Widgets (fussball.de / FuPa / click-TT) -----------------------
 
-#' Einbindung eines externen Verbands-Widgets als iFrame.
-#' Ohne hinterlegte ID erscheint ein neutraler Platzhalter -
-#' die Seite bleibt damit immer lauffaehig.
+#' Einbindung eines externen Verbands-Angebots.
+#'
+#' Drei Stufen, damit die Seite nie leer aussieht:
+#'   1. Widget-Schlüssel hinterlegt -> echtes fussball.de-Widget als iFrame.
+#'      Den Schlüssel erzeugt der Verein im Widgetcenter von fussball.de;
+#'      er ist fest an die dort eingetragene Domain gebunden.
+#'   2. Nur Team-Kennung hinterlegt -> Direktlinks zu Spielplan und Tabelle
+#'      der Mannschaft bei fussball.de. Funktioniert ohne Schlüssel.
+#'   3. Nichts hinterlegt -> neutraler Platzhalter.
 #' @param typ "fussball.de", "fupa" oder "click-tt"
-#' @param id Widget-/Team-Kennung
-#' @param hoehe Hoehe in Pixeln
+#' @param id Widget-Schlüssel (fussball.de) bzw. Team-/Widget-Kennung
+#' @param team_id Team-Kennung bei fussball.de (für den Direktlink)
+#' @param link Vollständige Verbands-URL (z.B. click-TT-Tabelle)
+#' @param hoehe Höhe in Pixeln
 #' @param titel Beschriftung
 tsg_widget <- function(typ = c("fussball.de", "fupa", "click-tt"),
-                       id = NULL, hoehe = 600,
+                       id = NULL, team_id = NULL, link = NULL, hoehe = 600,
                        titel = "Spielplan & Tabelle") {
   typ <- match.arg(typ)
-  if (is.null(id) || !nzchar(id)) {
+
+  # Stufe 1: echter Widget-Schlüssel -> iFrame des Verbands
+  if (!is.null(id) && nzchar(id)) {
+    url <- switch(typ,
+      "fussball.de" = sprintf("https://www.fussball.de/widget2/-/schluessel/%s", id),
+      "fupa"        = sprintf("https://widget.fupa.net/team/%s", id),
+      "click-tt"    = id
+    )
     return(tsg_html(sprintf(
-      '<div class="tsg-widget"><div class="tsg-widget-placeholder"><strong>%s</strong><br>
-       Hier wird das %s-Widget eingebunden, sobald die Widget-ID in
-       <code>_data/mannschaften.yml</code> hinterlegt ist.</div></div>',
-      tsg_escape(titel), tsg_escape(typ)
+      '<div class="tsg-widget"><iframe src="%s" height="%s" loading="lazy" title="%s"></iframe></div>',
+      url, hoehe, tsg_escape(titel)
     )))
   }
-  url <- switch(typ,
-    "fussball.de" = sprintf("https://www.fussball.de/widget2/-/schluessel/%s", id),
-    "fupa"        = sprintf("https://widget.fupa.net/team/%s", id),
-    "click-tt"    = id
-  )
+
+  # Stufe 2: Direktlink auf die amtliche Verbandsseite
+  if (identical(typ, "fussball.de") && !is.null(team_id) && nzchar(team_id)) {
+    link <- sprintf("https://www.fussball.de/mannschaft/-/-/-/team-id/%s", team_id)
+  }
+  if (!is.null(link) && nzchar(link)) {
+    quelle <- switch(typ,
+      "fussball.de" = c("fussball.de", "Spielplan, Ergebnisse und Tabelle führt der Hessische Fußball-Verband bei fussball.de."),
+      "click-tt"    = c("click-TT", "Spielplan, Ergebnisse und Tabelle führt der Hessische Tischtennis-Verband in click-TT."),
+      "fupa"        = c("FuPa", "Spielplan, Ergebnisse und Tabelle stehen bei FuPa.")
+    )
+    return(tsg_html(sprintf(
+      '<div class="tsg-widget"><div class="tsg-widget-links">
+         <strong>%s</strong>
+         <p>%s Dort stehen immer die amtlichen Daten.</p>
+         <p class="tsg-widget-buttons">
+           <a class="btn btn-primary btn-sm" href="%s" target="_blank" rel="noopener">Bei %s ansehen</a>
+         </p>
+       </div></div>',
+      tsg_escape(titel), tsg_escape(quelle[2]), link, tsg_escape(quelle[1])
+    )))
+  }
+
+  # Stufe 3: neutraler Platzhalter
   tsg_html(sprintf(
-    '<div class="tsg-widget"><iframe src="%s" height="%s" loading="lazy" title="%s"></iframe></div>',
-    url, hoehe, tsg_escape(titel)
+    '<div class="tsg-widget"><div class="tsg-widget-placeholder"><strong>%s</strong><br>
+     Hier wird das %s-Widget eingebunden, sobald der Widget-Schlüssel in
+     <code>_data/mannschaften.yml</code> hinterlegt ist.</div></div>',
+    tsg_escape(titel), tsg_escape(typ)
   ))
+}
+
+#' Widget einer Mannschaft direkt aus _data/mannschaften.yml aufrufen.
+#' Nimmt Typ, Schlüssel und Team-Kennung aus dem Datensatz.
+#' @param id Schlüssel aus _data/mannschaften.yml
+tsg_mannschaft_widget <- function(id, titel = "Spielplan & Tabelle", hoehe = 600) {
+  teams <- tsg_data("mannschaften")$teams
+  team <- Filter(function(t) identical(t$id, id), teams)
+  if (length(team) == 0) return(tsg_widget("fussball.de", titel = titel))
+  t <- team[[1]]
+  tsg_widget(
+    typ     = t$widget_typ %||% "fussball.de",
+    id      = t$widget %||% "",
+    team_id = t$fussball_de_team_id %||% "",
+    link    = t$verbandslink %||% "",
+    hoehe   = hoehe,
+    titel   = titel
+  )
 }
 
 # --- Startseite ------------------------------------------------------------
@@ -212,8 +264,8 @@ tsg_kacheln <- function(kacheln) {
 }
 
 #' Kachelnavigation der Abteilungen
-#' @param basis Pfad-Praefix, wenn die Seite in einem Unterordner liegt
-#'   (z.B. "../" fuer verein/index.qmd)
+#' @param basis Pfad-Präfix, wenn die Seite in einem Unterordner liegt
+#'   (z.B. "../" für verein/index.qmd)
 tsg_abteilungskacheln <- function(basis = "") {
   abt <- tsg_data("abteilungen")$abteilungen
   kacheln <- vapply(abt, function(a) {
@@ -225,7 +277,7 @@ tsg_abteilungskacheln <- function(basis = "") {
   tsg_html('<div class="tsg-abteilungen">', paste(kacheln, collapse = "\n"), "</div>")
 }
 
-#' Bootstrap-Karussell fuer die Startseite (Slider wie beim Vorbild)
+#' Bootstrap-Karussell für die Startseite (Slider wie beim Vorbild)
 tsg_karussell <- function() {
   slides <- tsg_data("slider")$slides
   if (length(slides) == 0) return(invisible(NULL))
@@ -254,14 +306,14 @@ tsg_karussell <- function() {
     '<div class="carousel-indicators">', paste(indikatoren, collapse = ""), "</div>",
     '<div class="carousel-inner">', paste(items, collapse = "\n"), "</div>",
     '<button class="carousel-control-prev" type="button" data-bs-target="#tsgCarousel" data-bs-slide="prev">',
-    '<span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Zurueck</span></button>',
+    '<span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Zurück</span></button>',
     '<button class="carousel-control-next" type="button" data-bs-target="#tsgCarousel" data-bs-slide="next">',
     '<span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Weiter</span></button>',
     "</div>"
   )
 }
 
-#' Naechste Termine (vergangene werden automatisch ausgeblendet)
+#' Nächste Termine (vergangene werden automatisch ausgeblendet)
 tsg_termine <- function(anzahl = 6, abteilung = NULL) {
   termine <- tsg_data("termine")$termine
   if (!is.null(abteilung)) {

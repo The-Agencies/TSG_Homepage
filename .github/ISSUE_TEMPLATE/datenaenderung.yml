@@ -1,4 +1,4 @@
-name: "Daten aendern"
+name: "Daten ändern"
 description: "Trainingszeit, Ansprechpartner, Mannschaft oder Termin aktualisieren"
 title: "[Daten] "
 labels: ["inhalt", "daten"]
@@ -6,11 +6,11 @@ body:
   - type: dropdown
     id: bereich
     attributes:
-      label: Was soll geaendert werden?
+      label: Was soll geändert werden?
       options:
         - "Trainingszeiten (_data/trainingszeiten.yml)"
         - "Ansprechpartner (_data/ansprechpartner.yml)"
-        - "Vorstand / Aeltestenrat (_data/vorstand.yml)"
+        - "Vorstand / Ältestenrat (_data/vorstand.yml)"
         - "Mannschaft / Liga / Trainer (_data/mannschaften.yml)"
         - "Termine (_data/termine.yml)"
         - "Sponsoren (_data/sponsoren.yml)"
@@ -28,12 +28,12 @@ body:
     id: neu
     attributes:
       label: Neuer Stand
-      description: "Bitte vollstaendig angeben - Tag, Uhrzeit, Ort, Name."
+      description: "Bitte vollständig angeben - Tag, Uhrzeit, Ort, Name."
     validations:
       required: true
 
   - type: input
     id: gueltig_ab
     attributes:
-      label: Gueltig ab
+      label: Gültig ab
       placeholder: "sofort / 01.03.2026"

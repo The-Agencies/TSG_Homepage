@@ -1,10 +1,10 @@
 ---
-title: "Aeltestenrat"
-description: "Der Aeltestenrat der TSG 1905 Niederdorfelden e.V."
+title: "Ältestenrat"
+description: "Der Ältestenrat der TSG Niederdorfelden 1921 e.V."
 ---
 
-Der Aeltestenrat beraet den Vorstand, vermittelt bei Meinungsverschiedenheiten
-innerhalb des Vereins und wacht ueber die Einhaltung der Satzung.
+Der Ältestenrat berät den Vorstand, vermittelt bei Meinungsverschiedenheiten
+innerhalb des Vereins und wacht über die Einhaltung der Satzung.
 
 ```{r}
 source("R/tsg_content.R")

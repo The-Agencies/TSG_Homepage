@@ -2,7 +2,7 @@
 # Reihenfolge hier = Reihenfolge auf der Startseite.
 abteilungen:
   - id: fussball
-    name: "Fussball"
+    name: "Fußball"
     kurz: "Senioren, Junioren, Alte Herren und Schiedsrichter."
     link: "fussball/index.qmd"
 

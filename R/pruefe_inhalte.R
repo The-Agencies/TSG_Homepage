@@ -1,18 +1,18 @@
 #!/usr/bin/env Rscript
 # ===========================================================================
-# Inhaltspruefung vor der Veroeffentlichung
+# Inhaltsprüfung vor der Veröffentlichung
 #
 #   Rscript R/pruefe_inhalte.R
 #
-# Prueft:
-#   1. Sind alle _data/*.yml syntaktisch gueltig?
-#   2. Verweisen alle Navigationseintraege aus _quarto.yml auf vorhandene
+# Prüft:
+#   1. Sind alle _data/*.yml syntaktisch gültig?
+#   2. Verweisen alle Navigationseinträge aus _quarto.yml auf vorhandene
 #      Dateien?
 #   3. Haben alle Mannschaftsseiten einen Datensatz in mannschaften.yml?
 #   4. Wo stehen noch TODO-Platzhalter?
-#   5. Haben alle Beitraege Titel, Datum und Kategorie?
+#   5. Haben alle Beiträge Titel, Datum und Kategorie?
 #
-# Rueckgabewert 1 = Fehler gefunden (bricht die GitHub-Action ab).
+# Rückgabewert 1 = Fehler gefunden (bricht die GitHub-Action ab).
 # ===========================================================================
 
 suppressPackageStartupMessages(library(yaml))
@@ -55,7 +55,7 @@ if (anyDuplicated(ids)) {
 }
 for (t in teams) {
   if (is.null(t$widget) || !nzchar(t$widget)) {
-    melde_warnung("Mannschaft '", t$id, "': kein Widget-Schluessel hinterlegt ",
+    melde_warnung("Mannschaft '", t$id, "': kein Widget-Schlüssel hinterlegt ",
                   "(Spielplan zeigt Platzhalter).")
   }
 }
@@ -74,7 +74,7 @@ for (q in quellen) {
   }
 }
 
-# --- 5. Beitraege ----------------------------------------------------------
+# --- 5. Beiträge ----------------------------------------------------------
 beitraege <- list.files("beitraege", pattern = "\\.qmd$", full.names = TRUE)
 beitraege <- beitraege[!grepl("/_", beitraege)]
 for (b in beitraege) {
@@ -98,11 +98,11 @@ for (b in beitraege) {
     bild <- normalizePath(bild, mustWork = FALSE)
     if (!file.exists(bild)) melde_fehler("Bild nicht gefunden: ", kopf$image, " (in ", b, ")")
   }
-  if (isTRUE(kopf$draft)) melde_warnung("Entwurf (nicht veroeffentlicht): ", b)
+  if (isTRUE(kopf$draft)) melde_warnung("Entwurf (nicht veröffentlicht): ", b)
 }
 
 # --- Ausgabe ---------------------------------------------------------------
-cat("\n=== Inhaltspruefung TSG-Homepage ===\n\n")
+cat("\n=== Inhaltsprüfung TSG-Homepage ===\n\n")
 if (length(warnung)) {
   cat("Hinweise (", length(warnung), "):\n", sep = "")
   cat(paste0("  - ", warnung, collapse = "\n"), "\n\n")
@@ -110,7 +110,7 @@ if (length(warnung)) {
 if (length(fehler)) {
   cat("FEHLER (", length(fehler), "):\n", sep = "")
   cat(paste0("  ! ", fehler, collapse = "\n"), "\n\n")
-  cat("Bitte beheben, bevor die Seite veroeffentlicht wird.\n")
+  cat("Bitte beheben, bevor die Seite veröffentlicht wird.\n")
   quit(status = 1)
 }
 cat("Keine Fehler gefunden.", offen, "offene Platzhalter (TODO / N.N.).\n")

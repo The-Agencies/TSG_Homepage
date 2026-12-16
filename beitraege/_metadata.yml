@@ -1,4 +1,4 @@
-# Gemeinsame Voreinstellungen fuer ALLE Beitraege.
+# Gemeinsame Voreinstellungen für ALLE Beiträge.
 # Was hier steht, muss nicht in jeder einzelnen Beitragsdatei wiederholt werden.
 title-block-banner: false
 toc: false
@@ -7,5 +7,5 @@ date-format: "DD.MM.YYYY"
 format:
   html:
     comments: false
-# Bildbreite in Beitraegen begrenzen
+# Bildbreite in Beiträgen begrenzen
 fig-align: left

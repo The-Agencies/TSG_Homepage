@@ -10,15 +10,15 @@ tsg_trainingszeiten("tischtennis")
 
 ::: {.tsg-infobox}
 In den hessischen Schulferien kann das Training ausfallen oder in
-veraenderter Form stattfinden. Kurzfristige Aenderungen stehen unter
+veränderter Form stattfinden. Kurzfristige Änderungen stehen unter
 [Aktuelles](../aktuelles.qmd).
 :::
 
 ## Was mitbringen?
 
 - Sportkleidung und Hallenschuhe mit **heller** Sohle
-- Eigener Schlaeger, falls vorhanden - sonst Leihschlaeger vor Ort
-- Getraenk
+- Eigener Schläger, falls vorhanden - sonst Leihschläger vor Ort
+- Getränk
 
 ## Ort
 

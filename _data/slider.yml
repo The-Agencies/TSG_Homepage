@@ -1,15 +1,15 @@
-# Startseiten-Karussell (max. 3 - 5 Slides, sonst wird die Startseite traege).
+# Startseiten-Karussell (max. 3 - 5 Slides, sonst wird die Startseite träge).
 # bild: Pfad relativ zum Projektstamm. Empfohlen 1600 x 700 px, JPG, < 300 KB.
 slides:
-  - titel: "Willkommen bei der TSG 1905 Niederdorfelden"
+  - titel: "Willkommen bei der TSG Niederdorfelden 1921"
     kicker: "Dein Verein"
-    text: "Fussball, Tischtennis, Turnen & Sportsfun - seit 1905 in Niederdorfelden."
+    text: "Fußball, Tischtennis, Turnen & Sportsfun - seit 1921 in Niederdorfelden."
     bild: "images/slider/platzhalter-1.svg"
     link: "verein/index.html"
 
   - titel: "Mitglied werden"
     kicker: "Mitmachen"
-    text: "Probetraining jederzeit moeglich - einfach vorbeikommen."
+    text: "Probetraining jederzeit möglich - einfach vorbeikommen."
     bild: "images/slider/platzhalter-2.svg"
     link: "verein/mitgliedschaft.html"
 

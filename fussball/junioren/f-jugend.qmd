@@ -13,14 +13,12 @@ Jahrgang: **2018 / 2019**
 ## Spielplan & Ergebnisse
 
 ```{r}
-teams <- tsg_data("mannschaften")$teams
-t <- Filter(function(x) identical(x$id, "f-jugend"), teams)[[1]]
-tsg_widget("fussball.de", id = t$widget, titel = "Spielplan F-Jugend", hoehe = 500)
+tsg_mannschaft_widget("f-jugend", titel = "Spielplan F-Jugend", hoehe = 500)
 ```
 
 ## Mitmachen
 
-Ein Schnuppertraining ist jederzeit moeglich. Bitte einfach in Sportsachen zum
+Ein Schnuppertraining ist jederzeit möglich. Bitte einfach in Sportsachen zum
 Training kommen - Fragen beantwortet die Jugendleitung.
 
 ```{r}

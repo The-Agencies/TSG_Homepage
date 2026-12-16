@@ -11,9 +11,8 @@ tsg_mannschaft_steckbrief("zweite-mannschaft")
 ## Spielplan & Tabelle
 
 ```{r}
-tsg_widget("fussball.de",
-           id = tsg_data("mannschaften")$teams[[2]]$widget,
-           titel = "Spielplan & Tabelle 2. Mannschaft")
+tsg_mannschaft_widget("zweite-mannschaft",
+                      titel = "Spielplan & Tabelle 2. Mannschaft")
 ```
 
 ## Kader

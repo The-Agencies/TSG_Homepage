@@ -8,19 +8,17 @@ source("R/tsg_content.R")
 tsg_mannschaft_steckbrief("g-jugend")
 ```
 
-Jahrgang: **2020 und juenger**
+Jahrgang: **2020 und jünger**
 
 ## Spielplan & Ergebnisse
 
 ```{r}
-teams <- tsg_data("mannschaften")$teams
-t <- Filter(function(x) identical(x$id, "g-jugend"), teams)[[1]]
-tsg_widget("fussball.de", id = t$widget, titel = "Spielplan G-Jugend (Bambini)", hoehe = 500)
+tsg_mannschaft_widget("g-jugend", titel = "Spielplan G-Jugend (Bambini)", hoehe = 500)
 ```
 
 ## Mitmachen
 
-Ein Schnuppertraining ist jederzeit moeglich. Bitte einfach in Sportsachen zum
+Ein Schnuppertraining ist jederzeit möglich. Bitte einfach in Sportsachen zum
 Training kommen - Fragen beantwortet die Jugendleitung.
 
 ```{r}

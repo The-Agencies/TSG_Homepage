@@ -3,10 +3,10 @@
 // ===========================================================================
 // TSG 1905 Niederdorfelden e.V. - Vereins-Stylesheet
 // Vereinsrot: CMYK 0 / 86 / 97 / 0  ->  #e31b22
-// Es wird ausschliesslich dieses eine Rot verwendet - keine zweite
-// Rot-Nuance. Abstufungen (Hover, Flaechen) entstehen nur ueber
+// Es wird ausschließlich dieses eine Rot verwendet - keine zweite
+// Rot-Nuance. Abstufungen (Hover, Flächen) entstehen nur über
 // Transparenz desselben Tons.
-// Aufbau analog zum Vorbild SV Rot-Weiss Walldorf: Bootstrap-Raster
+// Aufbau analog zum Vorbild SV Rot-Weiß Walldorf: Bootstrap-Raster
 // plus ein schlankes lokales Vereins-Stylesheet.
 // Redaktion: Hier NUR Farben/Schriften anpassen, keine Inhalte.
 // ===========================================================================
@@ -83,7 +83,7 @@ $card-border-color: rgba(0, 0, 0, 0.1);
   color: $tsg-red;
 }
 
-// --- Ueberschriften --------------------------------------------------------
+// --- Überschriften --------------------------------------------------------
 h1, .h1 {
   border-bottom: 3px solid $tsg-red;
   padding-bottom: 0.25rem;
@@ -99,29 +99,26 @@ h2, .h2 {
 .tsg-carousel {
   margin-bottom: 2rem;
 
+  // Ein Rot im ganzen Slider: kein Farbverlauf, keine zweite Farbe.
+  // Das Bild wird nicht abgedunkelt, die Bildunterschrift sitzt auf
+  // demselben Rot - so entsteht keine Zweiteilung rot/braun.
   .carousel-item {
     height: clamp(220px, 42vw, 430px);
-    background-color: $tsg-anthracite;
+    background-color: $tsg-red;
   }
 
   .carousel-item img {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    opacity: 0.85;
   }
 
   .carousel-caption {
-    background: linear-gradient(
-      to top,
-      rgba($tsg-anthracite, 0.9) 0%,
-      rgba($tsg-anthracite, 0.65) 60%,
-      rgba($tsg-anthracite, 0) 100%
-    );
+    background: $tsg-red;
     left: 0;
     right: 0;
     bottom: 0;
-    padding: 2.5rem 1.5rem 1.25rem;
+    padding: 1rem 1.5rem 1.25rem;
     text-align: left;
 
     h3 {
@@ -132,27 +129,29 @@ h2, .h2 {
     }
 
     p {
-      color: rgba($white, 0.9);
-      margin-bottom: 0.5rem;
+      color: $white;
+      margin-bottom: 0;
       font-size: 0.95rem;
     }
   }
 
+  // Auf rotem Grund braucht die Navigation Weiss statt Rot.
   .carousel-indicators [data-bs-target] {
-    background-color: $tsg-red;
+    background-color: $white;
   }
 }
 
 .tsg-kicker {
   display: inline-block;
-  background: $tsg-red;
-  color: $white;
+  background: $white;
+  color: $tsg-red;
   font-size: 0.72rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   padding: 0.15rem 0.55rem;
   border-radius: 2px;
+  margin-bottom: 0.4rem;
 }
 
 // --- Abteilungs-Kacheln ----------------------------------------------------
@@ -266,6 +265,31 @@ table.tsg-table {
   color: $tsg-grey;
   font-size: 0.9rem;
   text-align: center;
+}
+
+// Verbandsdaten ohne Widget-Schlüssel: Direktlink statt leerer Kasten.
+.tsg-widget-links {
+  padding: 1.25rem;
+  background: $tsg-grey-light;
+
+  strong {
+    font-family: $headings-font-family;
+    font-size: 1.1rem;
+    color: $tsg-red;
+  }
+
+  p {
+    margin: 0.5rem 0 0;
+    font-size: 0.92rem;
+    color: $tsg-grey;
+  }
+
+  .tsg-widget-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.9rem;
+  }
 }
 
 // --- Sponsoren -------------------------------------------------------------

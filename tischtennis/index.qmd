@@ -22,9 +22,9 @@ listing:
 source("R/tsg_content.R")
 ```
 
-Tischtennis bei der TSG heisst: Punktrunde fuer die Aktiven, Jugendtraining
-fuer den Nachwuchs und ein offenes Training fuer alle, die einfach spielen
-moechten. Schlaeger und Baelle sind in der Halle vorhanden.
+Tischtennis bei der TSG heißt: Punktrunde für die Aktiven, Jugendtraining
+für den Nachwuchs und ein offenes Training für alle, die einfach spielen
+möchten. Schläger und Bälle sind in der Halle vorhanden.
 
 ## Neues aus der Abteilung
 
@@ -36,7 +36,7 @@ moechten. Schlaeger und Baelle sind in der Halle vorhanden.
 ```{r}
 tsg_kacheln(list(
   list(titel = "Herren 1", text = "Unsere Mannschaft in der Punktrunde.", link = "herren-1.qmd"),
-  list(titel = "Jugend", text = "Training und Spielbetrieb fuer den Nachwuchs.", link = "jugend.qmd"),
+  list(titel = "Jugend", text = "Training und Spielbetrieb für den Nachwuchs.", link = "jugend.qmd"),
   list(titel = "Training", text = "Alle Trainingszeiten auf einen Blick.", link = "training.qmd"),
   list(titel = "Adresse & Halle", text = "So finden Gastmannschaften zu uns.", link = "adresse.qmd")
 ))

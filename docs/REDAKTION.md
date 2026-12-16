@@ -1,38 +1,38 @@
 # Redaktionshandbuch
 
-Fuer alle, die Inhalte auf der TSG-Homepage pflegen. Programmierkenntnisse
-sind nicht noetig.
+Für alle, die Inhalte auf der TSG-Homepage pflegen. Programmierkenntnisse
+sind nicht nötig.
 
 ---
 
 ## In einem Satz
 
-Jede Seite der Homepage ist eine Textdatei. Wer die Textdatei aendert, aendert
-die Seite - nach wenigen Minuten ist sie oeffentlich sichtbar.
+Jede Seite der Homepage ist eine Textdatei. Wer die Textdatei ändert, ändert
+die Seite - nach wenigen Minuten ist sie öffentlich sichtbar.
 
 ---
 
-## Weg 1: Aendern ueber den Browser (empfohlen)
+## Weg 1: Ändern über den Browser (empfohlen)
 
-1. Die Seite aufrufen, die geaendert werden soll.
+1. Die Seite aufrufen, die geändert werden soll.
 2. Rechts neben dem Text auf **"Edit this page"** (Stift) klicken.
-3. GitHub oeffnet den Text im Browser. Aendern.
-4. Unten einen kurzen Satz eintragen, was geaendert wurde
+3. GitHub öffnet den Text im Browser. Ändern.
+4. Unten einen kurzen Satz eintragen, was geändert wurde
    (z.B. "Trainingszeit F-Jugend korrigiert").
 5. **Commit changes** klicken.
 
-Die Aenderung landet im Redaktionsstand (`develop`), nicht sofort auf der
-oeffentlichen Seite. Die Veroeffentlichung gibt der Vorstand frei.
+Die Änderung landet im Redaktionsstand (`develop`), nicht sofort auf der
+öffentlichen Seite. Die Veröffentlichung gibt der Vorstand frei.
 
 ---
 
 ## Weg 2: Melden statt selbst schreiben
 
-Wer nichts bearbeiten moechte, nutzt im Repository unter **Issues ->
+Wer nichts bearbeiten möchte, nutzt im Repository unter **Issues ->
 New Issue** eines der Formulare:
 
-- **Meldung einreichen** - fuer Spielberichte und Ankuendigungen
-- **Daten aendern** - fuer Trainingszeiten, Ansprechpartner, Termine
+- **Meldung einreichen** - für Spielberichte und Ankündigungen
+- **Daten ändern** - für Trainingszeiten, Ansprechpartner, Termine
 
 Die Webredaktion setzt es um.
 
@@ -40,7 +40,7 @@ Die Webredaktion setzt es um.
 
 ## Weg 3: Lokal am eigenen Rechner
 
-Fuer groessere Arbeiten. Einmalig Quarto und R installieren, dann:
+Für größere Arbeiten. Einmalig Quarto und R installieren, dann:
 
 ```bash
 git clone <repo-url>
@@ -59,14 +59,14 @@ Der Browser zeigt die Seite und aktualisiert sich bei jeder Speicherung.
 Am Rechner:
 
 ```bash
-Rscript R/neuer_beitrag.R "Derbysieg der Ersten" Fussball
+Rscript R/neuer_beitrag.R "Derbysieg der Ersten" Fußball
 ```
 
-Das legt `beitraege/2026-11-04-derbysieg-der-ersten.qmd` an. Datei oeffnen,
-Text schreiben, dann die Zeile `draft: true` loeschen - erst dann erscheint
+Das legt `beitraege/2026-11-04-derbysieg-der-ersten.qmd` an. Datei öffnen,
+Text schreiben, dann die Zeile `draft: true` löschen - erst dann erscheint
 der Beitrag.
 
-Im Browser: Datei `_vorlagen/beitrag-vorlage.qmd` oeffnen, Inhalt kopieren,
+Im Browser: Datei `_vorlagen/beitrag-vorlage.qmd` öffnen, Inhalt kopieren,
 unter `beitraege/` eine neue Datei anlegen. Der Dateiname lautet immer
 `JJJJ-MM-TT-kurzer-titel.qmd`, also z.B.
 `2026-11-04-derbysieg-der-ersten.qmd`.
@@ -76,22 +76,22 @@ Der Kopf jeder Meldung:
 ```yaml
 ---
 title: "Derbysieg der Ersten"
-description: "Mit 3:1 gewinnt die TSG das Nachbarschaftsduell."
-author: "Abteilung Fussball"
+description: "Mit 3:1 gewinnt die TSG das Nachbarschaftsdüll."
+author: "Abteilung Fußball"
 date: 2026-11-04
-categories: [Fussball]
+categories: [Fußball]
 image: ../images/beitraege/derby.jpg
 image-alt: "Mannschaftsfoto nach dem Spiel"
 ---
 ```
 
-Moegliche Kategorien: `Fussball`, `Tischtennis`, `Turnen`, `Skyline Run`,
-`Verein`. Die Kategorie sorgt dafuer, dass die Meldung automatisch auch auf
+Mögliche Kategorien: `Fußball`, `Tischtennis`, `Turnen`, `Skyline Run`,
+`Verein`. Die Kategorie sorgt dafür, dass die Meldung automatisch auch auf
 der Seite der Abteilung erscheint.
 
-### Eine Trainingszeit aendern
+### Eine Trainingszeit ändern
 
-Datei `_data/trainingszeiten.yml` oeffnen und den Eintrag aendern:
+Datei `_data/trainingszeiten.yml` öffnen und den Eintrag ändern:
 
 ```yaml
   - abteilung: fussball
@@ -102,23 +102,23 @@ Datei `_data/trainingszeiten.yml` oeffnen und den Eintrag aendern:
     leitung: "N.N."
 ```
 
-Die Zeit erscheint danach ueberall automatisch: auf der Abteilungsseite, der
-Mannschaftsseite und in der Gesamtuebersicht.
+Die Zeit erscheint danach überall automatisch: auf der Abteilungsseite, der
+Mannschaftsseite und in der Gesamtübersicht.
 
-**Wichtig bei YAML-Dateien:** Die Einrueckung mit Leerzeichen muss stimmen -
+**Wichtig bei YAML-Dateien:** Die Einrückung mit Leerzeichen muss stimmen -
 niemals Tabulatoren verwenden. Der Bindestrich beginnt einen neuen Eintrag.
 
-### Einen Ansprechpartner aendern
+### Einen Ansprechpartner ändern
 
 Datei `_data/ansprechpartner.yml`. Eine Person kann mehreren Abteilungen
 zugeordnet sein:
 
 ```yaml
-  - funktion: "Jugendleitung Fussball"
+  - funktion: "Jugendleitung Fußball"
     name: "Vorname Nachname"
     mail: "jugend@tsg-niederdorfelden.de"
     telefon: ""
-    abteilung: [fussball]
+    abteilung: [fußball]
 ```
 
 Bitte Funktionsadressen des Vereins verwenden, keine privaten
@@ -127,11 +127,11 @@ E-Mail-Adressen oder Rufnummern.
 ### Eine Mannschaft nach dem Saisonwechsel aktualisieren
 
 Datei `_data/mannschaften.yml`: Liga, Trainer, Trainingszeiten und
-Widget-Schluessel anpassen. Die zugehoerige Seite muss nicht angefasst werden.
+Widget-Schlüssel anpassen. Die zugehörige Seite muss nicht angefasst werden.
 
 ### Einen Spielplan einbinden
 
-1. Auf fussball.de die Mannschaft suchen, unter *Widget* den Schluessel
+1. Auf fussball.de die Mannschaft suchen, unter *Widget* den Schlüssel
    kopieren.
 2. In `_data/mannschaften.yml` beim passenden Team eintragen:
    `widget: "02ABCDEF..."`.
@@ -146,15 +146,15 @@ Datei `_data/termine.yml`:
   - datum: 2026-06-20
     uhrzeit: "10:00"
     titel: "4. Dorfelder Skyline Run"
-    ort: "Sportgelaende"
+    ort: "Sportgelände"
     abteilung: skyline-run
 ```
 
-Vergangene Termine verschwinden von selbst - sie koennen stehen bleiben.
+Vergangene Termine verschwinden von selbst - sie können stehen bleiben.
 
-### Ein Bild einfuegen
+### Ein Bild einfügen
 
-1. Bild verkleinern: Beitragsbilder 1200 x 675 Pixel, moeglichst unter 300 KB.
+1. Bild verkleinern: Beitragsbilder 1200 x 675 Pixel, möglichst unter 300 KB.
 2. Nach `images/beitraege/` legen, Dateiname klein und ohne Umlaute.
 3. Im Text einbinden:
 
@@ -165,14 +165,14 @@ Vergangene Termine verschwinden von selbst - sie koennen stehen bleiben.
 Die Bildunterschrift in den eckigen Klammern dient auch blinden Nutzern als
 Beschreibung - bitte nicht leer lassen.
 
-**Vor dem Hochladen:** Liegt fuer alle erkennbaren Personen eine Einwilligung
+**Vor dem Hochladen:** Liegt für alle erkennbaren Personen eine Einwilligung
 vor? Bei Kindern von den Erziehungsberechtigten? Ohne Einwilligung kein Foto.
 
 ### Eine neue Seite anlegen
 
 1. `.qmd`-Datei im passenden Ordner anlegen, z.B.
    `turnen/sportabzeichen.qmd`.
-2. Kopf einfuegen:
+2. Kopf einfügen:
 
 ```yaml
 ---
@@ -181,7 +181,7 @@ description: "Abnahme des Deutschen Sportabzeichens bei der TSG."
 ---
 ```
 
-3. In `_quarto.yml` die Seite an zwei Stellen eintragen: im `navbar`-Menue der
+3. In `_quarto.yml` die Seite an zwei Stellen eintragen: im `navbar`-Menü der
    Abteilung und in der passenden `sidebar`.
 
 ---
@@ -189,12 +189,12 @@ description: "Abnahme des Deutschen Sportabzeichens bei der TSG."
 ## Formatierung (Markdown)
 
 ```markdown
-## Ueberschrift der zweiten Ebene
-### Ueberschrift der dritten Ebene
+## Überschrift der zweiten Ebene
+### Überschrift der dritten Ebene
 
 **fett**, *kursiv*
 
-- Aufzaehlung
+- Aufzählung
 - zweiter Punkt
 
 1. Nummerierte Liste
@@ -209,18 +209,18 @@ description: "Abnahme des Deutschen Sportabzeichens bei der TSG."
 |----------|----------|
 | Wert     | Wert     |
 
-: Tabellenueberschrift {.tsg-table}
+: Tabellenüberschrift {.tsg-table}
 ```
 
 Hinweiskasten in Vereinsfarben:
 
 ```markdown
 ::: {.tsg-infobox}
-**Achtung:** Das Training faellt in den Ferien aus.
+**Achtung:** Das Training fällt in den Ferien aus.
 :::
 ```
 
-Schaltflaeche:
+Schaltfläche:
 
 ```markdown
 [Mitglied werden](../verein/mitgliedschaft.qmd){.btn .btn-primary}
@@ -228,41 +228,60 @@ Schaltflaeche:
 
 ---
 
-## Vor der Veroeffentlichung pruefen
+## Vor der Veröffentlichung prüfen
 
 ```bash
 Rscript R/pruefe_inhalte.R
 ```
 
 Das Skript meldet fehlerhafte YAML-Dateien, fehlende Seiten, fehlende Bilder,
-Beitraege ohne Datum sowie alle noch offenen Platzhalter (`TODO`, `N.N.`).
-Dieselbe Pruefung laeuft automatisch bei jedem Push.
+Beiträge ohne Datum sowie alle noch offenen Platzhalter (`TODO`, `N.N.`).
+Dieselbe Prüfung läuft automatisch bei jedem Push.
 
 ---
 
-## Haeufige Fehler
+## Häufige Fehler
 
-| Problem | Ursache | Loesung |
+| Problem | Ursache | Lösung |
 |---|---|---|
-| Beitrag erscheint nicht | `draft: true` steht noch im Kopf | Zeile loeschen |
+| Beitrag erscheint nicht | `draft: true` steht noch im Kopf | Zeile löschen |
 | Beitrag steht an falscher Stelle | Datum im Dateinamen oder im Kopf falsch | beides angleichen |
-| Beitrag fehlt auf der Abteilungsseite | Kategorie fehlt oder ist falsch geschrieben | `categories: [Fussball]` pruefen |
-| Bild wird nicht angezeigt | Pfad oder Gross-/Kleinschreibung falsch | Pfad beginnt mit `../images/` |
-| Seite baut nicht mehr | Einrueckung in einer YAML-Datei | Leerzeichen statt Tabulator, Doppelpunkte pruefen |
-| Aenderung nicht sichtbar | noch nicht nach `main` freigegeben | Pull Request stellen |
+| Beitrag fehlt auf der Abteilungsseite | Kategorie fehlt oder ist falsch geschrieben | `categories: [Fußball]` prüfen |
+| Bild wird nicht angezeigt | Pfad oder Groß-/Kleinschreibung falsch | Pfad beginnt mit `../images/` |
+| Seite baut nicht mehr | Einrückung in einer YAML-Datei | Leerzeichen statt Tabulator, Doppelpunkte prüfen |
+| Änderung nicht sichtbar | noch nicht nach `main` freigegeben | Pull Request stellen |
 
 ---
 
 ## Umlaute
 
-In Dateinamen und in `_data/`-Dateien werden Umlaute umschrieben
-(`ae`, `oe`, `ue`, `ss`). Im Fliesstext der Beitraege koennen Umlaute normal
-geschrieben werden.
+Im gesamten sichtbaren Text - Überschriften, Fließtext, Navigation,
+Tabellen und allen Werten in `_data/` - werden **echte Umlaute** geschrieben:
+ä, ö, ü, ß.
+
+Umschrieben (`ae`, `oe`, `ue`, `ss`) bleiben nur die technischen Namen, die
+nie auf der Seite erscheinen:
+
+- **Dateinamen und Ordner**, z.B. `beitraege/`, `verein/aeltestenrat.qmd` -
+  Umlaute in Pfaden führen in Browsern und Servern zu Problemen.
+- **Schlüssel und IDs in `_data/`**, z.B. `id: f-jugend`,
+  `spielstaette:`, `abteilung: fussball`. Darauf greift der R-Code zu.
+
+Merksatz: links vom Doppelpunkt technisch, rechts vom Doppelpunkt deutsch.
+
+```yaml
+  - id: erste-mannschaft              # technisch, ohne Umlaut
+    name: "1. Mannschaft"
+    spielstaette: "Sportanlage Berger Straße"   # Schlüssel technisch, Wert mit Umlaut
+```
+
+`R/neuer_beitrag.R` wandelt Umlaute im Titel automatisch in den Dateinamen
+um - der Titel selbst behält seine Umlaute.
 
 ---
 
 ## Wenn etwas schiefgeht
 
-Jede Aenderung ist in GitHub gespeichert und laesst sich rueckgaengig machen:
-Im Repository unter **Commits** die fehlerhafte Aenderung oeffnen und
-**Revert** waehlen. Es kann nichts dauerhaft kaputtgehen.
+Jede Änderung ist in GitHub gespeichert und lässt sich rückgängig machen:
+Im Repository unter **Commits** die fehlerhafte Änderung öffnen und
+**Revert** wählen. Es kann nichts dauerhaft kaputtgehen.

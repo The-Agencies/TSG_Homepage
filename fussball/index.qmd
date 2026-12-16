@@ -1,6 +1,6 @@
 ---
-title: "Fussball"
-description: "Die Fussballabteilung der TSG Niederdorfelden - Senioren, Junioren, Alte Herren und Schiedsrichter."
+title: "Fußball"
+description: "Die Fußballabteilung der TSG Niederdorfelden - Senioren, Junioren, Alte Herren und Schiedsrichter."
 listing:
   id: fussball-news
   contents: ../beitraege/*.qmd
@@ -9,7 +9,7 @@ listing:
   max-items: 3
   sort: "date desc"
   include:
-    categories: "Fussball"
+    categories: "Fußball"
   fields: [image, date, title, description]
   image-placeholder: ../images/tsg-logo.png
   date-format: "DD.MM.YYYY"
@@ -22,8 +22,8 @@ listing:
 source("R/tsg_content.R")
 ```
 
-Die Fussballabteilung ist die mitgliederstaerkste Abteilung der TSG. Vom
-Bambini-Training bis zur Freizeitrunde der Alten Herren ist fuer jedes Alter
+Die Fußballabteilung ist die mitgliederstärkste Abteilung der TSG. Vom
+Bambini-Training bis zur Freizeitrunde der Alten Herren ist für jedes Alter
 etwas dabei.
 
 ## Neues aus der Abteilung
@@ -39,14 +39,14 @@ tsg_kacheln(list(
        link = "senioren/erste-mannschaft.qmd"),
   list(titel = "2. Mannschaft", text = "Reserve und Unterbau der Ersten.",
        link = "senioren/zweite-mannschaft.qmd"),
-  list(titel = "Junioren", text = "F-, F2-, G- und G2-Jugend sowie Eltern-Kind-Fussball.",
+  list(titel = "Junioren", text = "F-, F2-, G- und G2-Jugend sowie Eltern-Kind-Fußball.",
        link = "junioren/index.qmd"),
-  list(titel = "Alte Herren", text = "Fussball mit Freude - ohne Punktspieldruck.",
+  list(titel = "Alte Herren", text = "Fußball mit Freude - ohne Punktspieldruck.",
        link = "alte-herren.qmd")
 ))
 ```
 
-Fuer die Altersklassen A bis E besteht eine Jugendspielgemeinschaft; die
+Für die Altersklassen A bis E besteht eine Jugendspielgemeinschaft; die
 Trainingsgruppen und Ansprechpartner stehen auf der Seite
 [Junioren](junioren/index.qmd).
 
@@ -64,7 +64,7 @@ tsg_ansprechpartner("fussball")
 
 ## Spielerpass
 
-Ein Vereinswechsel oder eine Neuanmeldung laeuft ueber den
+Ein Vereinswechsel oder eine Neuanmeldung läuft über den
 [Spielerpassantrag](spielerpassantrag.qmd).
 
 ```{r}

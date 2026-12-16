@@ -1,37 +1,37 @@
 ---
 # ---------------------------------------------------------------------------
-# VORLAGE fuer einen neuen Beitrag.
-# Ordner mit "_" am Anfang werden NICHT veroeffentlicht - diese Datei
+# VORLAGE für einen neuen Beitrag.
+# Ordner mit "_" am Anfang werden NICHT veröffentlicht - diese Datei
 # erscheint also nie auf der Seite.
 # Neue Meldung anlegen:
-#   Rscript R/neuer_beitrag.R "Titel der Meldung" Fussball
+#   Rscript R/neuer_beitrag.R "Titel der Meldung" Fußball
 # oder diese Datei kopieren nach:  beitraege/JJJJ-MM-TT-titel.qmd
 # ---------------------------------------------------------------------------
 title: "Titel der Meldung"
-description: "Ein bis zwei Saetze Anreisser - erscheint in der Teaser-Kachel."
+description: "Ein bis zwei Sätze Anreißer - erscheint in der Teaser-Kachel."
 author: "Name der Redakteurin / des Redakteurs"
 date: 2026-01-01
-categories: [Fussball]        # Fussball | Tischtennis | Turnen | Skyline Run | Verein
+categories: [Fußball]        # Fußball | Tischtennis | Turnen | Skyline Run | Verein
 image: ../images/beitraege/platzhalter.jpg   # optional, 1200 x 675 px
 image-alt: "Kurze Bildbeschreibung"
-draft: true                   # true = noch nicht veroeffentlicht
+draft: true                   # true = noch nicht veröffentlicht
 ---
 
 Der erste Absatz ist der Einstieg in die Meldung. Er sollte das Wichtigste
-in zwei bis drei Saetzen beantworten: Wer, was, wann, wo.
+in zwei bis drei Sätzen beantworten: Wer, was, wann, wo.
 
-## Zwischenueberschrift
+## Zwischenüberschrift
 
-Fliesstext. **Fett** und *kursiv* sind moeglich, ebenso
+Fließtext. **Fett** und *kursiv* sind möglich, ebenso
 [Links](https://www.tsg-niederdorfelden.de).
 
-- Aufzaehlungen
+- Aufzählungen
 - funktionieren so
 
-> Zitate werden mit einem groesser-als-Zeichen eingeleitet.
+> Zitate werden mit einem größer-als-Zeichen eingeleitet.
 
 ![Bildunterschrift](../images/beitraege/platzhalter.jpg){width=700}
 
 ::: {.tsg-infobox}
-**Infokasten** fuer Termine, Anmeldehinweise oder Kontaktdaten.
+**Infokasten** für Termine, Anmeldehinweise oder Kontaktdaten.
 :::

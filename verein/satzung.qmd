@@ -1,6 +1,6 @@
 ---
 title: "Satzung"
-description: "Satzung und Ordnungen der TSG 1905 Niederdorfelden e.V."
+description: "Satzung und Ordnungen der TSG Niederdorfelden 1921 e.V."
 ---
 
 Die Satzung regelt Zweck, Mitgliedschaft, Organe und Finanzen des Vereins. Sie
@@ -8,11 +8,11 @@ wird von der Mitgliederversammlung beschlossen.
 
 ::: {.tsg-infobox}
 **Dokumente hinterlegen:** PDF-Dateien in den Ordner `dateien/` legen und hier
-verlinken. Der Ordner wird beim Rendern unveraendert mit veroeffentlicht.
+verlinken. Der Ordner wird beim Rendern unverändert mit veröffentlicht.
 :::
 
 <!-- Nach dem Hinterlegen einkommentieren:
-- [Satzung der TSG 1905 Niederdorfelden e.V. (PDF)](../dateien/satzung.pdf)
+- [Satzung der TSG Niederdorfelden 1921 e.V. (PDF)](../dateien/satzung.pdf)
 - [Jugendordnung (PDF)](../dateien/jugendordnung.pdf)
 - [Beitragsordnung (PDF)](../dateien/beitragsordnung.pdf)
 - [FAQ zur DS-GVO (PDF)](../dateien/faq-dsgvo.pdf)
@@ -22,7 +22,7 @@ verlinken. Der Ordner wird beim Rendern unveraendert mit veroeffentlicht.
 
 - Mitgliederversammlung
 - [Vorstand](vorstand.qmd)
-- [Aeltestenrat](aeltestenrat.qmd)
+- [Ältestenrat](aeltestenrat.qmd)
 - Abteilungsversammlungen der [Abteilungen](index.qmd)
 
 ```{r}

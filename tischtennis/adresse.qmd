@@ -1,32 +1,33 @@
 ---
 title: "Adresse & Halle"
-description: "Spielstaette der Tischtennisabteilung der TSG Niederdorfelden - Adresse und Anfahrt fuer Gastmannschaften."
+description: "Spielstätte der Tischtennisabteilung der TSG Niederdorfelden - Adresse und Anfahrt für Gastmannschaften."
 ---
 
-## Spielstaette
+## Spielstätte
 
 ::: {.tsg-infobox}
-**Sporthalle Niederdorfelden**<br>
-TODO: Strasse und Hausnummer<br>
+**Schulturnhalle der Struwwelpeter-Schule**<br>
+Oberdorfelder Straße, zwischen Hausnummer 21 und 21A (Zugang über den
+Spazierweg, Hintereingang der Schule)<br>
 61138 Niederdorfelden
 :::
 
 ## Anfahrt
 
-- **Mit dem Auto:** Parkplaetze stehen am Sportgelaende zur Verfuegung.
-- **Mit dem Bus:** Haltestelle TODO, von dort wenige Gehminuten.
+- **Mit dem Auto:** Parkplätze stehen am Sportgelände zur Verfügung.
+- **Zu Fuß:** Der Hallenzugang liegt am Spazierweg hinter der Schule.
 
 <!-- Datenschutzhinweis: Eine direkte Einbindung von Google Maps setzt ohne
-     Einwilligung Cookies und uebertraegt IP-Adressen. Besser ist ein
+     Einwilligung Cookies und überträgt IP-Adressen. Besser ist ein
      einfacher Link oder eine OpenStreetMap-Einbindung mit Einwilligung. -->
 
-[Route in OpenStreetMap anzeigen](https://www.openstreetmap.org/search?query=Niederdorfelden){.btn .btn-outline-primary}
+[Route in OpenStreetMap anzeigen](https://www.openstreetmap.org/?mlat=50.193593&mlon=8.802725#map=18/50.193593/8.802725){.btn .btn-outline-primary}
 
-## Hinweise fuer Gastmannschaften
+## Hinweise für Gastmannschaften
 
 - Umkleiden und Duschen sind vorhanden.
 - Bitte nur mit Hallenschuhen mit heller Sohle betreten.
-- Ansprechperson am Spieltag ist die Mannschaftsfuehrung.
+- Ansprechperson am Spieltag ist die Mannschaftsführung.
 
 ```{r}
 source("R/tsg_content.R")

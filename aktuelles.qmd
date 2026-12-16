@@ -1,6 +1,6 @@
 ---
 title: "Aktuelles"
-description: "Berichte, Ankuendigungen und Meldungen aus allen Abteilungen der TSG Niederdorfelden."
+description: "Berichte, Ankündigungen und Meldungen aus allen Abteilungen der TSG Niederdorfelden."
 toc: false
 listing:
   id: alle-beitraege
@@ -15,11 +15,11 @@ listing:
   sort-ui: [date, title]
   filter-ui: true
   feed:
-    title: "TSG 1905 Niederdorfelden - Aktuelles"
+    title: "TSG Niederdorfelden 1921 - Aktuelles"
     items: 20
 ---
 
-Alle Meldungen des Vereins - ueber die Kategorien rechts laesst sich nach
+Alle Meldungen des Vereins - über die Kategorien rechts lässt sich nach
 Abteilungen filtern. Den Nachrichtenstrom gibt es auch als
 [RSS-Feed](aktuelles.xml).
 

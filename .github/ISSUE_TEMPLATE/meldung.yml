@@ -1,12 +1,12 @@
 name: "Meldung einreichen"
-description: "Spielbericht, Ankuendigung oder Terminhinweis an die Webredaktion"
+description: "Spielbericht, Ankündigung oder Terminhinweis an die Webredaktion"
 title: "[Meldung] "
 labels: ["inhalt", "meldung"]
 body:
   - type: markdown
     attributes:
       value: |
-        Mit diesem Formular koennen Abteilungen Meldungen einreichen, ohne
+        Mit diesem Formular können Abteilungen Meldungen einreichen, ohne
         selbst Dateien zu bearbeiten. Die Webredaktion erstellt daraus den
         Beitrag.
 
@@ -14,14 +14,14 @@ body:
     id: abteilung
     attributes:
       label: Abteilung
-      options: [Fussball, Tischtennis, Turnen, Skyline Run, Verein]
+      options: [Fußball, Tischtennis, Turnen, Skyline Run, Verein]
     validations:
       required: true
 
   - type: input
     id: titel
     attributes:
-      label: Ueberschrift
+      label: Überschrift
       placeholder: "Derbysieg der Ersten"
     validations:
       required: true
@@ -30,20 +30,20 @@ body:
     id: text
     attributes:
       label: Text der Meldung
-      description: "Wer, was, wann, wo - gerne in ganzen Saetzen."
+      description: "Wer, was, wann, wo - gerne in ganzen Sätzen."
     validations:
       required: true
 
   - type: input
     id: termin
     attributes:
-      label: Zugehoeriger Termin (optional)
-      placeholder: "2026-06-20, 10:00 Uhr, Sportgelaende"
+      label: Zugehöriger Termin (optional)
+      placeholder: "2026-06-20, 10:00 Uhr, Sportgelände"
 
   - type: checkboxes
     id: bilder
     attributes:
       label: Bilder
       options:
-        - label: "Ich haenge Bilder an dieses Formular an."
-        - label: "Fuer alle erkennbaren Personen liegt eine Einwilligung zur Veroeffentlichung vor."
+        - label: "Ich hänge Bilder an dieses Formular an."
+        - label: "Für alle erkennbaren Personen liegt eine Einwilligung zur Veröffentlichung vor."

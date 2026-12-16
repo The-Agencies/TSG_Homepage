@@ -1,6 +1,6 @@
 ---
 title: "Spielausschuss"
-description: "Der Spielausschuss der Fussballabteilung der TSG Niederdorfelden."
+description: "Der Spielausschuss der Fußballabteilung der TSG Niederdorfelden."
 ---
 
 Der Spielausschuss organisiert den Spielbetrieb der Seniorenmannschaften:
@@ -9,7 +9,7 @@ Zusammenarbeit mit Verband und Gastvereinen.
 
 ## Aufgaben
 
-- Abstimmung der Spieltermine mit dem Kreisfussballausschuss
+- Abstimmung der Spieltermine mit dem Kreisfußballausschuss
 - Platz- und Hallenbelegung
 - Organisation von Freundschaftsspielen und Turnieren
 - Betreuung der Gastmannschaften und Schiedsrichter
@@ -24,4 +24,4 @@ tsg_stand()
 ```
 
 <!-- Redaktion: Mitglieder des Spielausschusses in _data/ansprechpartner.yml
-     mit abteilung: [fussball] eintragen. -->
+     mit abteilung: [fußball] eintragen. -->
