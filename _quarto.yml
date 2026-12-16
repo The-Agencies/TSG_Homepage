@@ -11,6 +11,7 @@ project:
   resources:
     - "images/**"
     - "dateien/**"
+    - "fonts/**"
     - "CNAME"
 
 # ---------------------------------------------------------------------------
@@ -239,6 +240,10 @@ website:
 
 format:
   html:
+    # Kein MathJax: die Seite enthaelt keine Formeln. Sonst laedt Quarto
+    # MathJax von jsdelivr und ein Polyfill von cdnjs nach - beides
+    # unnoetige Verbindungen zu Dritt-Servern.
+    html-math-method: plain
     theme:
       - cosmo
       - scss/tsg.scss

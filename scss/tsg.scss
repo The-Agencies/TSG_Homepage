@@ -11,7 +11,13 @@
 // Redaktion: Hier NUR Farben/Schriften anpassen, keine Inhalte.
 // ===========================================================================
 
-@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400&family=News+Cycle:wght@400;700&display=swap");
+// Die Schriften (Lato, News Cycle) werden lokal ausgeliefert - die
+// @font-face-Regeln stehen in scss/extra.css, weil Quarto relative
+// Pfade in SCSS umschreibt.
+//
+// Unterdrueckt zusaetzlich den Google-Fonts-Import des Bootswatch-Themes
+// "cosmo" (Source Sans Pro). Ohne diese Zeile laedt das Theme selbst nach.
+$web-font-path: false;
 
 // --- Vereinsfarben ---------------------------------------------------------
 // Einziges Rot der Seite (CMYK 0/86/97/0).
