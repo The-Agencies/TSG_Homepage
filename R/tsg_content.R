@@ -348,7 +348,12 @@ tsg_sponsoren <- function(stufe = NULL) {
     } else {
       sprintf('<span class="tsg-tile-title">%s</span>', tsg_escape(x$name))
     }
-    if (!is.null(x$web)) sprintf('<a href="%s" title="%s">%s</a>', x$web, tsg_escape(x$name), img) else img
+    if (nzchar(x$web %||% "")) {
+      sprintf('<a href="%s" title="%s" target="_blank" rel="noopener">%s</a>',
+              x$web, tsg_escape(x$name), img)
+    } else {
+      img
+    }
   }, character(1))
   tsg_html('<div class="tsg-sponsoren">', paste(logos, collapse = "\n"), "</div>")
 }

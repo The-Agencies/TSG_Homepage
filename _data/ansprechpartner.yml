@@ -80,6 +80,12 @@ personen:
     telefon: ""
     abteilung: [skyline-run]
 
+  - funktion: "Teamshop"
+    name: "N.N."
+    mail: "teamshop@tsg-niederdorfelden.de"
+    telefon: ""
+    abteilung: [verein]
+
   - funktion: "Vermietung Vereinsheim"
     name: "N.N."
     mail: "info@tsg-niederdorfelden.de"
