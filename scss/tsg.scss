@@ -2,8 +2,10 @@
 
 // ===========================================================================
 // TSG 1905 Niederdorfelden e.V. - Vereins-Stylesheet
-// Farben uebernommen aus dem Kassenpruefungs-Theme (tsg-theme.scss):
-//   Rot  #b3121a | Dunkelrot #8a0e15 | Anthrazit #4b5563
+// Vereinsrot: CMYK 0 / 86 / 97 / 0  ->  #e31b22
+// Es wird ausschliesslich dieses eine Rot verwendet - keine zweite
+// Rot-Nuance. Abstufungen (Hover, Flaechen) entstehen nur ueber
+// Transparenz desselben Tons.
 // Aufbau analog zum Vorbild SV Rot-Weiss Walldorf: Bootstrap-Raster
 // plus ein schlankes lokales Vereins-Stylesheet.
 // Redaktion: Hier NUR Farben/Schriften anpassen, keine Inhalte.
@@ -12,9 +14,8 @@
 @import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400&family=News+Cycle:wght@400;700&display=swap");
 
 // --- Vereinsfarben ---------------------------------------------------------
-$tsg-red:        #b3121a;
-$tsg-red-dark:   #8a0e15;
-$tsg-red-light:  #e8343c;
+// Einziges Rot der Seite (CMYK 0/86/97/0).
+$tsg-red:        #e31b22;
 $tsg-grey:       #4b5563;
 $tsg-grey-light: #f1f3f5;
 $tsg-anthracite: #1f2429;
@@ -28,7 +29,7 @@ $light:     $tsg-grey-light;
 $body-color: #1a1a1a;
 $body-bg:    $white;
 $link-color: $tsg-red;
-$link-hover-color: $tsg-red-dark;
+$link-hover-color: $tsg-red;
 
 $font-family-sans-serif: "Lato", "Segoe UI", Arial, Roboto, sans-serif;
 $headings-font-family:   "News Cycle", "Lato", Arial, sans-serif;
@@ -48,14 +49,13 @@ $card-border-color: rgba(0, 0, 0, 0.1);
 
 :root {
   --tsg-red: #{$tsg-red};
-  --tsg-red-dark: #{$tsg-red-dark};
   --tsg-grey: #{$tsg-grey};
   --tsg-grey-light: #{$tsg-grey-light};
 }
 
 // --- Navigation ------------------------------------------------------------
 .navbar {
-  border-bottom: 4px solid $tsg-red-dark;
+  border-bottom: 4px solid $tsg-anthracite;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
 }
 
@@ -80,7 +80,7 @@ $card-border-color: rgba(0, 0, 0, 0.1);
 .navbar .dropdown-item:hover,
 .navbar .dropdown-item:focus {
   background-color: rgba($tsg-red, 0.1);
-  color: $tsg-red-dark;
+  color: $tsg-red;
 }
 
 // --- Ueberschriften --------------------------------------------------------
@@ -91,7 +91,7 @@ h1, .h1 {
 }
 
 h2, .h2 {
-  color: $tsg-red-dark;
+  color: $tsg-red;
   margin-top: 2rem;
 }
 
@@ -177,14 +177,14 @@ h2, .h2 {
   &:hover {
     transform: translateY(-3px);
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
-    border-top-color: $tsg-red-dark;
+    border-top-width: 6px;
   }
 
   .tsg-tile-title {
     font-family: $headings-font-family;
     font-weight: 700;
     font-size: 1.25rem;
-    color: $tsg-red-dark;
+    color: $tsg-red;
     margin-bottom: 0.3rem;
   }
 
@@ -293,8 +293,11 @@ table.tsg-table {
 .btn-primary {
   --bs-btn-bg: #{$tsg-red};
   --bs-btn-border-color: #{$tsg-red};
-  --bs-btn-hover-bg: #{$tsg-red-dark};
-  --bs-btn-hover-border-color: #{$tsg-red-dark};
+  // Hover: derselbe Ton, nur leicht transparent - kein zweites Rot.
+  --bs-btn-hover-bg: #{rgba($tsg-red, 0.85)};
+  --bs-btn-hover-border-color: #{rgba($tsg-red, 0.85)};
+  --bs-btn-active-bg: #{$tsg-red};
+  --bs-btn-active-border-color: #{$tsg-red};
   font-weight: 700;
 }
 
@@ -320,7 +323,7 @@ table.tsg-table {
 .sidebar nav[role="doc-toc"] ul > li > a.active,
 .sidebar-navigation li a.active {
   border-left-color: $tsg-red !important;
-  color: $tsg-red-dark !important;
+  color: $tsg-red !important;
   font-weight: 700;
 }
 
