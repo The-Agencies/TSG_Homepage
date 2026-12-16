@@ -1,7 +1,7 @@
 ---
-title: "TSG 1905 Niederdorfelden e.V."
-pagetitle: "TSG 1905 Niederdorfelden e.V. - Fussball, Tischtennis, Turnen"
-description: "Offizielle Internetseite der Turn- und Sportgemeinde 1905 Niederdorfelden e.V."
+title: "TSG Niederdorfelden 1921 e.V."
+pagetitle: "TSG Niederdorfelden 1921 e.V. - Fußball, Tischtennis, Turnen"
+description: "Offizielle Internetseite der Turn- und Sportgemeinde (TSG) Niederdorfelden 1921 e.V."
 toc: false
 anchor-sections: false
 listing:
@@ -40,7 +40,7 @@ tsg_abteilungskacheln()
 ::: {.grid}
 
 ::: {.g-col-12 .g-col-md-7}
-### Naechste Termine
+### Nächste Termine
 
 ```{r}
 tsg_termine(anzahl = 5)

@@ -1,18 +1,21 @@
 # Stammdaten des Vereins - werden an vielen Stellen der Seite eingebunden.
-# Aenderungen hier wirken sich automatisch auf Kontakt, Footer und Impressum aus.
-name: "TSG 1905 Niederdorfelden e.V."
+# Änderungen hier wirken sich automatisch auf Kontakt, Footer und Impressum aus.
+# Quelle: Impressum auf www.tsg-niederdorfelden.de (Stand 12/2026).
+name: "TSG Niederdorfelden 1921 e.V."
+langname: "Turn- und Sportgemeinde (TSG) Niederdorfelden 1921 e.V."
 kurzname: "TSG Niederdorfelden"
-gruendungsjahr: 1905
-strasse: "Am Sportfeld 1"
+gruendungsjahr: 1921
+strasse: "Berger Straße 20"
 plz: "61138"
 ort: "Niederdorfelden"
-telefon: "06101 / 00000"        # TODO: echte Nummer eintragen
+telefon: "06101 / 32525"
+fax: "06101 / 304881"
 mail: "info@tsg-niederdorfelden.de"
 web: "https://www.tsg-niederdorfelden.de"
 registergericht: "Amtsgericht Hanau"
-registernummer: "VR 00000"       # TODO
-vertretungsberechtigt: "Der Vorstand gemaess Paragraf 26 BGB"
+registernummer: "41 VR 309"
+vertretungsberechtigt: "Wolfgang Kurz (1. Vorsitzender)"
 bank:
   institut: "Frankfurter Volksbank"
-  iban: "DE00 0000 0000 0000 0000 00"   # TODO
+  iban: "DE00 0000 0000 0000 0000 00"   # TODO: Bankverbindung ergänzen
   bic: "FFVBDEFF"

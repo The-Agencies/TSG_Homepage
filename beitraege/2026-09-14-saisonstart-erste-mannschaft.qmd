@@ -1,15 +1,15 @@
 ---
 title: "Saisonstart der 1. Mannschaft"
-description: "Mit einem Heimspiel startet unsere Erste in die neue Runde. Anpfiff ist um 15:00 Uhr am Sportfeld."
-author: "Abteilung Fussball"
+description: "Mit einem Heimspiel startet unsere Erste in die neue Runde. Anpfiff ist um 15:00 Uhr an der Berger Straße."
+author: "Abteilung Fußball"
 date: 2026-09-14
-categories: [Fussball]
+categories: [Fußball]
 image: ../images/slider/platzhalter-1.svg
 image-alt: "Platzhalterbild Saisonstart"
 ---
 
-Die neue Saison beginnt fuer unsere 1. Mannschaft mit einem Heimspiel auf der
-Sportanlage Am Sportfeld. Anpfiff ist um 15:00 Uhr, der Eintritt ist frei.
+Die neue Saison beginnt für unsere 1. Mannschaft mit einem Heimspiel auf der
+Sportanlage Berger Straße. Anpfiff ist um 15:00 Uhr, der Eintritt ist frei.
 
 ## Vorbereitung
 
@@ -18,8 +18,8 @@ Trainingswoche auf dem Programm.
 
 ::: {.tsg-infobox}
 **Hinweis an die Redaktion:** Dies ist ein Beispielbeitrag zur Veranschaulichung
-der Struktur. Er kann geloescht oder ueberschrieben werden.
+der Struktur. Er kann gelöscht oder überschrieben werden.
 :::
 
-Aktuelle Spielplaene und Tabellen stehen auf der Seite der
+Aktuelle Spielpläne und Tabellen stehen auf der Seite der
 [1. Mannschaft](../fussball/senioren/erste-mannschaft.qmd).

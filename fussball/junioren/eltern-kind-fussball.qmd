@@ -1,11 +1,11 @@
 ---
-title: "Inklusiver Eltern-Kind-Fussball"
-description: "Inklusives Fussballangebot der TSG Niederdorfelden fuer Kinder gemeinsam mit ihren Eltern."
+title: "Inklusiver Eltern-Kind-Fußball"
+description: "Inklusives Fußballangebot der TSG Niederdorfelden für Kinder gemeinsam mit ihren Eltern."
 ---
 
-Beim inklusiven Eltern-Kind-Fussball spielen Kinder gemeinsam mit einem
-Elternteil. Das Angebot richtet sich ausdruecklich an **alle** Kinder - mit und
-ohne Beeintraechtigung. Im Mittelpunkt stehen Bewegung, Spiel und Spass, nicht
+Beim inklusiven Eltern-Kind-Fußball spielen Kinder gemeinsam mit einem
+Elternteil. Das Angebot richtet sich ausdrücklich an **alle** Kinder - mit und
+ohne Beeinträchtigung. Im Mittelpunkt stehen Bewegung, Spiel und Spaß, nicht
 Leistung oder Wettbewerb.
 
 ```{r}
@@ -16,14 +16,14 @@ tsg_mannschaft_steckbrief("eltern-kind-fussball")
 ## Gut zu wissen
 
 - Es gibt **keinen Spielbetrieb** und keine Leistungsanforderung.
-- Mitmachen koennen Kinder ab etwa drei Jahren mit einer erwachsenen
+- Mitmachen können Kinder ab etwa drei Jahren mit einer erwachsenen
   Begleitperson.
-- Sportsachen und Hallen- bzw. Sportschuhe genuegen, Baelle stellt der Verein.
+- Sportsachen und Hallen- bzw. Sportschuhe genügen, Bälle stellt der Verein.
 - Eine Anmeldung ist nicht erforderlich - einfach vorbeikommen.
 
 ::: {.tsg-infobox}
 Fragen zur Barrierefreiheit vor Ort? Bitte vorab Kontakt aufnehmen, dann
-klaeren wir gemeinsam, was gebraucht wird.
+klären wir gemeinsam, was gebraucht wird.
 :::
 
 ## Ansprechpartner

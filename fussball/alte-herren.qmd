@@ -1,9 +1,9 @@
 ---
 title: "Alte Herren"
-description: "Die Alten Herren der TSG Niederdorfelden - Freizeitfussball ohne Punktspieldruck."
+description: "Die Alten Herren der TSG Niederdorfelden - Freizeitfußball ohne Punktspieldruck."
 ---
 
-Die Alten Herren spielen Fussball aus Freude an der Bewegung und an der
+Die Alten Herren spielen Fußball aus Freude an der Bewegung und an der
 Geselligkeit: Training, Freundschaftsspiele und Turniere, aber kein
 Punktspieldruck.
 
@@ -14,8 +14,8 @@ tsg_mannschaft_steckbrief("alte-herren")
 
 ## Mitspielen
 
-Neue Mitspieler sind jederzeit willkommen - unabhaengig von der eigenen
-Fussballvergangenheit. Einfach zum Training kommen oder vorab melden.
+Neue Mitspieler sind jederzeit willkommen - unabhängig von der eigenen
+Fußballvergangenheit. Einfach zum Training kommen oder vorab melden.
 
 ```{r}
 tsg_ansprechpartner("fussball")

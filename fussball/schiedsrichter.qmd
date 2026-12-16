@@ -4,17 +4,17 @@ description: "Schiedsrichter der TSG Niederdorfelden - Soll-Zahl, Ausbildung und
 ---
 
 Jeder Verein muss eine vom Verband vorgegebene Zahl an Schiedsrichtern
-stellen. Wer diese Soll-Zahl nicht erfuellt, zahlt Ausgleichsbetraege, die der
+stellen. Wer diese Soll-Zahl nicht erfüllt, zahlt Ausgleichsbeträge, die der
 Jugendarbeit fehlen. Unsere Schiedsrichter leisten damit einen direkten
 Beitrag zum Spielbetrieb des Vereins.
 
 ## Schiedsrichter werden
 
 - Mindestalter in der Regel 12 Jahre
-- Ausbildung ueber den Kreisschiedsrichterausschuss (Lehrgang an mehreren
+- Ausbildung über den Kreisschiedsrichterausschuss (Lehrgang an mehreren
   Abenden oder Wochenenden)
-- Lehrgangskosten und Ausruestung uebernimmt die TSG
-- Aufwandsentschaedigung je geleitetem Spiel
+- Lehrgangskosten und Ausrüstung übernimmt die TSG
+- Aufwandsentschädigung je geleitetem Spiel
 
 ::: {.tsg-infobox}
 **Interesse?** Melde dich beim Schiedsrichterobmann - er begleitet dich von der
@@ -23,7 +23,7 @@ Anmeldung bis zum ersten eigenen Spiel.
 
 ## Unsere Schiedsrichter
 
-<!-- Redaktion: Namen nur mit Einwilligung der Betroffenen veroeffentlichen. -->
+<!-- Redaktion: Namen nur mit Einwilligung der Betroffenen veröffentlichen. -->
 
 | Name | Seit | Einsatzbereich |
 |------|------|----------------|

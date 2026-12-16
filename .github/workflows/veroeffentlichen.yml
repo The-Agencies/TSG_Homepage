@@ -1,6 +1,6 @@
-name: Veroeffentlichen
+name: Veröffentlichen
 
-# Nur der Branch "main" geht live. Inhalte kommen ueber einen Pull Request
+# Nur der Branch "main" geht live. Inhalte kommen über einen Pull Request
 # von develop nach main dorthin - das ist die redaktionelle Freigabe.
 on:
   push:
@@ -39,13 +39,13 @@ jobs:
       - name: Quarto einrichten
         uses: quarto-dev/quarto-actions/setup@v2
 
-      - name: Inhalte pruefen
+      - name: Inhalte prüfen
         run: Rscript R/pruefe_inhalte.R
 
       - name: Seite rendern
         run: quarto render
 
-      - name: Artefakt fuer GitHub Pages hochladen
+      - name: Artefakt für GitHub Pages hochladen
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
@@ -63,7 +63,7 @@ jobs:
 
 # ---------------------------------------------------------------------------
 # Alternative: Auslieferung per FTP auf einen Webspace statt GitHub Pages.
-# Dann den Job "veroeffentlichen" durch folgenden Schritt im Job "bauen"
+# Dann den Job "veröffentlichen" durch folgenden Schritt im Job "bauen"
 # ersetzen und die Zugangsdaten als Repository-Secrets hinterlegen:
 #
 #      - name: Per FTP hochladen

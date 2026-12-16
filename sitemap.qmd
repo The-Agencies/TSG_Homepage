@@ -1,6 +1,6 @@
 ---
 title: "Sitemap"
-description: "Alle Seiten der Internetpraesenz der TSG 1905 Niederdorfelden e.V. im Ueberblick."
+description: "Alle Seiten der Internetpräsenz der TSG Niederdorfelden 1921 e.V. im Überblick."
 toc: false
 ---
 
@@ -36,4 +36,4 @@ tsg_html("<ul>", paste(teile, collapse = "\n"), "</ul>")
 
 - [Aktuelles](aktuelles.qmd) - alle Meldungen des Vereins
 - [Impressum](impressum.qmd)
-- [Datenschutzerklaerung](datenschutz.qmd)
+- [Datenschutzerklärung](datenschutz.qmd)

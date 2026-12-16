@@ -1,22 +1,36 @@
 ---
 title: "Vorstand"
-description: "Der geschaeftsfuehrende Vorstand der TSG 1905 Niederdorfelden e.V."
+description: "Der geschäftsführende Vorstand der TSG Niederdorfelden 1921 e.V."
 ---
+
+## Geschäftsführender Vorstand
 
 ```{r}
 source("R/tsg_content.R")
 tsg_vorstand("vorstand")
 ```
 
+## Erweiterter Vorstand
+
+```{r}
+tsg_vorstand("erweiterter_vorstand")
+```
+
+## Abteilungsleitungen
+
+```{r}
+tsg_vorstand("abteilungsleitung")
+```
+
 ::: {.tsg-infobox}
-Die Vorstandsmitglieder sind ueber die oben genannten Vereinsadressen
-erreichbar. Post an den Verein richten Sie bitte an die Geschaeftsadresse
+Die Vorstandsmitglieder sind über die oben genannten Vereinsadressen
+erreichbar. Post an den Verein richten Sie bitte an die Geschäftsadresse
 unter [Kontakt](../kontakt.qmd).
 :::
 
-## Kassenpruefung
+## Kassenprüfung
 
-Die Kassenpruefung wird von der Mitgliederversammlung gewaehlt und prueft die
+Die Kassenprüfung wird von der Mitgliederversammlung gewählt und prüft die
 Jahresrechnung des Vereins.
 
 ```{r}
@@ -24,4 +38,4 @@ tsg_tabelle(tsg_data("vorstand")$kassenpruefung, c("Amt" = "amt", "Name" = "name
 tsg_stand()
 ```
 
-<!-- Redaktion: Namen und Aemter ausschliesslich in _data/vorstand.yml pflegen. -->
+<!-- Redaktion: Namen und Ämter ausschließlich in _data/vorstand.yml pflegen. -->

@@ -1,14 +1,14 @@
 ---
 title: "Strecken"
-description: "Die Strecken des Dorfelder Skyline Run - Laengen, Verlauf und Untergrund."
+description: "Die Strecken des Dorfelder Skyline Run - Längen, Verlauf und Untergrund."
 ---
 
-## Streckenuebersicht
+## Streckenübersicht
 
-| Strecke | Laenge | Runden | Untergrund |
+| Strecke | Länge | Runden | Untergrund |
 |---------|--------|--------|------------|
 | Bambinilauf | TODO | 1 | Sportplatz |
-| Schuelerlauf | TODO | TODO | Asphalt / Feldweg |
+| Schülerlauf | TODO | TODO | Asphalt / Feldweg |
 | Hauptlauf | TODO | TODO | Asphalt / Feldweg |
 | Walking | TODO | TODO | Feldweg |
 
@@ -16,7 +16,7 @@ description: "Die Strecken des Dorfelder Skyline Run - Laengen, Verlauf und Unte
 
 ## Streckenverlauf
 
-Start und Ziel liegen am Sportgelaende. Die Strecke fuehrt durch die Feldlage
+Start und Ziel liegen am Sportgelände. Die Strecke führt durch die Feldlage
 rund um Niederdorfelden - bei klarer Sicht mit Blick auf die Frankfurter
 Skyline, die dem Lauf seinen Namen gibt.
 
@@ -24,15 +24,15 @@ Skyline, die dem Lauf seinen Namen gibt.
 **Kartenmaterial einbinden:** Streckenplan als Bild nach
 `images/skyline-run/strecke.png` legen und hier mit
 `![Streckenplan](../images/skyline-run/strecke.png)` einbinden. GPX-Dateien
-koennen unter `dateien/` abgelegt und verlinkt werden.
+können unter `dateien/` abgelegt und verlinkt werden.
 :::
 
 ## Hinweise
 
 - Die Strecke ist markiert und an den Kreuzungspunkten durch Helfer gesichert.
 - Verpflegungsstellen: TODO
-- Die Laufstrecke ist auch ausserhalb der Veranstaltung frei zugaenglich und
-  eignet sich fuer das Training im [TSG Laufkurs](laufkurs.qmd).
+- Die Laufstrecke ist auch außerhalb der Veranstaltung frei zugänglich und
+  eignet sich für das Training im [TSG Laufkurs](laufkurs.qmd).
 
 ```{r}
 source("R/tsg_content.R")

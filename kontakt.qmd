@@ -1,6 +1,6 @@
 ---
 title: "Kontakt"
-description: "Kontakt zur TSG 1905 Niederdorfelden e.V. - Anschrift, E-Mail und Ansprechpartner."
+description: "Kontakt zur TSG Niederdorfelden 1921 e.V. - Anschrift, E-Mail und Ansprechpartner."
 toc: false
 ---
 
@@ -17,18 +17,18 @@ tsg_ansprechpartner()
 
 ## Anfahrt
 
-Das Sportgelaende liegt am Ortsrand von Niederdorfelden. Parkplaetze sind
+Das Sportgelände liegt am Ortsrand von Niederdorfelden. Parkplätze sind
 vorhanden.
 
 [Route in OpenStreetMap anzeigen](https://www.openstreetmap.org/search?query=Niederdorfelden){.btn .btn-outline-primary}
 
 <!-- Hinweis: Kein Kontaktformular ohne Serverlogik - diese Seite ist statisch.
-     Falls ein Formular gewuenscht ist, eignet sich ein datenschutzkonformer
+     Falls ein Formular gewünscht ist, eignet sich ein datenschutzkonformer
      Dienst (z.B. selbst gehostet) oder schlicht ein mailto-Link. -->
 
 ## Presse und Webredaktion
 
-Hinweise auf Fehler, Terminaenderungen oder Beitraege fuer diese Seite nimmt
+Hinweise auf Fehler, Terminänderungen oder Beiträge für diese Seite nimmt
 die Webredaktion entgegen - siehe Tabelle oben.
 
 ```{r}

@@ -1,93 +1,118 @@
 # Zentrale Trainingszeiten-Tabelle.
 # Wird auf den Abteilungsseiten gefiltert ausgegeben.
-# TODO: Zeiten mit den Uebungsleitungen abgleichen.
+# Tischtennis, Turnen und Leichtathletik: Quelle www.tsg-niederdorfelden.de
+# (Stand 12/2026). Fußball: TODO - Zeiten mit den Übungsleitungen abgleichen.
 einheiten:
-  # --- Fussball ---
+  # --- Fußball ---
   - abteilung: fussball
     gruppe: "1. Mannschaft"
     tag: "Dienstag"
     uhrzeit: "19:30 - 21:00"
-    ort: "Sportplatz"
+    ort: "Sportplatz Berger Straße"
     leitung: "N.N."
   - abteilung: fussball
     gruppe: "1. Mannschaft"
     tag: "Donnerstag"
     uhrzeit: "19:30 - 21:00"
-    ort: "Sportplatz"
+    ort: "Sportplatz Berger Straße"
     leitung: "N.N."
   - abteilung: fussball
     gruppe: "2. Mannschaft"
     tag: "Mittwoch"
     uhrzeit: "19:30 - 21:00"
-    ort: "Sportplatz"
-    leitung: "N.N."
-  - abteilung: fussball
-    gruppe: "Alte Herren"
-    tag: "Freitag"
-    uhrzeit: "19:00 - 20:30"
-    ort: "Sportplatz"
+    ort: "Sportplatz Berger Straße"
     leitung: "N.N."
   - abteilung: fussball
     gruppe: "F- / F2-Jugend"
     tag: "Montag"
     uhrzeit: "17:00 - 18:00"
-    ort: "Sportplatz"
+    ort: "Sportplatz Berger Straße"
     leitung: "N.N."
   - abteilung: fussball
     gruppe: "G- / G2-Jugend"
     tag: "Mittwoch"
     uhrzeit: "16:30 - 17:30"
-    ort: "Sportplatz"
+    ort: "Sportplatz Berger Straße"
     leitung: "N.N."
   - abteilung: fussball
-    gruppe: "Inklusiver Eltern-Kind-Fussball"
+    gruppe: "Inklusiver Eltern-Kind-Fußball"
     tag: "Samstag"
     uhrzeit: "10:00 - 11:00"
-    ort: "Sportplatz"
+    ort: "Sportplatz Berger Straße"
     leitung: "N.N."
 
-  # --- Tischtennis ---
+  # --- Tischtennis (Schulturnhalle der Struwwelpeter-Schule) ---
   - abteilung: tischtennis
-    gruppe: "Herren / Erwachsene"
-    tag: "Dienstag"
-    uhrzeit: "20:00 - 22:00"
-    ort: "Sporthalle"
+    gruppe: "Anfänger und Jugend"
+    tag: "Mittwoch"
+    uhrzeit: "18:00 - 19:30"
+    ort: "Schulturnhalle"
     leitung: "N.N."
   - abteilung: tischtennis
-    gruppe: "Herren / Erwachsene"
-    tag: "Freitag"
-    uhrzeit: "20:00 - 22:00"
-    ort: "Sporthalle"
+    gruppe: "Jugend und Erwachsene"
+    tag: "Mittwoch"
+    uhrzeit: "18:30 - 22:00"
+    ort: "Schulturnhalle"
     leitung: "N.N."
   - abteilung: tischtennis
-    gruppe: "Jugend"
+    gruppe: "Alle Altersklassen"
     tag: "Freitag"
-    uhrzeit: "18:00 - 20:00"
-    ort: "Sporthalle"
+    uhrzeit: "18:00 - 22:00"
+    ort: "Schulturnhalle"
     leitung: "N.N."
 
-  # --- Turnen & Sportsfun ---
+  # --- Turnen & Sportsfun (Schulturnhalle der Struwwelpeter-Schule) ---
   - abteilung: turnen
     gruppe: "Gymnastik"
     tag: "Montag"
     uhrzeit: "19:00 - 20:00"
-    ort: "Sporthalle"
-    leitung: "N.N."
+    ort: "Schulturnhalle"
+    leitung: "Karin Braun"
   - abteilung: turnen
-    gruppe: "Eltern-Kind-Turnen"
+    gruppe: "Fitness-Gymnastik"
     tag: "Dienstag"
+    uhrzeit: "19:30 - 20:30"
+    ort: "Schulturnhalle"
+    leitung: "Karin Braun"
+  - abteilung: turnen
+    gruppe: "Kinderturnen 1 - 2 Jahre"
+    tag: "Dienstag"
+    uhrzeit: "15:30 - 16:30"
+    ort: "Schulturnhalle"
+    leitung: "Heidi Nickolaus, Theresa Lottbrajn"
+  - abteilung: turnen
+    gruppe: "Kinderturnen 2 - 4 Jahre (Gruppe 1)"
+    tag: "Montag"
+    uhrzeit: "15:00 - 16:00"
+    ort: "Schulturnhalle"
+    leitung: "Vesselina Eneva"
+  - abteilung: turnen
+    gruppe: "Kinderturnen 2 - 4 Jahre (Gruppe 2)"
+    tag: "Montag"
     uhrzeit: "16:00 - 17:00"
-    ort: "Sporthalle"
-    leitung: "N.N."
+    ort: "Schulturnhalle"
+    leitung: "Celine Grün, Vanessa Reuter, Marleen Borriello"
   - abteilung: turnen
-    gruppe: "Kinderturnen 4 - 7 Jahre"
-    tag: "Dienstag"
+    gruppe: "Kinderturnen 5 - 6 Jahre"
+    tag: "Freitag"
+    uhrzeit: "14:45 - 15:30"
+    ort: "Schulturnhalle"
+    leitung: "Angie Prinz"
+  - abteilung: turnen
+    gruppe: "Kinderturnen 3 - 4 Jahre"
+    tag: "Freitag"
+    uhrzeit: "15:30 - 16:15"
+    ort: "Schulturnhalle"
+    leitung: "Angie Prinz"
+  - abteilung: turnen
+    gruppe: "Kinderturnen 6 - 10 Jahre"
+    tag: "Montag"
     uhrzeit: "17:00 - 18:00"
-    ort: "Sporthalle"
-    leitung: "N.N."
+    ort: "Schulturnhalle"
+    leitung: "Stephan Hoßfeld"
   - abteilung: turnen
     gruppe: "Leichtathletik"
     tag: "Donnerstag"
-    uhrzeit: "17:00 - 18:30"
-    ort: "Sportplatz"
-    leitung: "N.N."
+    uhrzeit: "17:00 - 18:00"
+    ort: "Sportplatz Berger Straße, im Winter Schulturnhalle"
+    leitung: "Dalibor Odadzic"

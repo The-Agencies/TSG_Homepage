@@ -85,12 +85,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 <section id="tsg_homepage" class="level1">
 <h1>TSG_Homepage</h1>
-<p>Vereinshomepage der <strong>TSG 1905 Niederdorfelden e.V.</strong> als Quarto-Website.</p>
+<p>Vereinshomepage der <strong>TSG Niederdorfelden 1921 e.V.</strong> als Quarto-Website.</p>
 <p>Die Seite ist statisch: Quarto erzeugt aus Markdown-Dateien und YAML-Daten fertiges HTML. Es gibt keine Datenbank, kein PHP und keinen Login - und damit nichts, was gehackt, vergessen oder teuer gewartet werden muss.</p>
 <ul>
 <li>Struktur und Navigation orientieren sich am Aufbau von <code>rot-weiss-walldorf.de</code> (Trennung nach Sparten, Teaser-Slider auf der Startseite, Beitragsarchiv, Verbands-Widgets).</li>
 <li>Abteilungsgliederung und Seitenbaum folgen <code>tsg-niederdorfelden.de</code>.</li>
-<li>Farben und Logo stammen aus dem Projekt <code>tsg-kassenpruefung</code> (Rot <code>#b3121a</code>, Dunkelrot <code>#8a0e15</code>, Anthrazit <code>#4b5563</code>).</li>
+<li>Als Vereinsrot wird ausschließlich <strong>CMYK 0 / 86 / 97 / 0</strong> verwendet (<code>#e31b22</code>); Abstufungen entstehen nur über Transparenz desselben Tons. Ergänzende Nichtfarben: Anthrazit <code>#1f2429</code>, Grau <code>#4b5563</code>.</li>
 </ul>
 <hr>
 <section id="schnellstart" class="level2">
@@ -101,14 +101,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>Voraussetzungen: <a href="https://quarto.org">Quarto</a> ab 1.4 und R mit den Paketen <code>yaml</code>, <code>knitr</code>, <code>rmarkdown</code>.</p>
 <p>Weitere Befehle:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">quarto</span> render                       <span class="co"># komplette Seite nach _site/ bauen</span></span>
-<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="ex">Rscript</span> R/pruefe_inhalte.R          <span class="co"># Inhalte und Links pruefen</span></span>
-<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="ex">Rscript</span> R/neuer_beitrag.R <span class="st">"Titel"</span> Fussball   <span class="co"># neue Meldung anlegen</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="ex">Rscript</span> R/pruefe_inhalte.R          <span class="co"># Inhalte und Links prüfen</span></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="ex">Rscript</span> R/neuer_beitrag.R <span class="st">"Titel"</span> Fußball   <span class="co"># neue Meldung anlegen</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <hr>
 </section>
 <section id="verzeichnisstruktur" class="level2">
 <h2 class="anchored" data-anchor-id="verzeichnisstruktur">Verzeichnisstruktur</h2>
 <pre><code>TSG_Homepage/
-├── _quarto.yml              # Navigation, Theme, Fuss- und Kopfzeile
+├── _quarto.yml              # Navigation, Theme, Fuß- und Kopfzeile
 ├── index.qmd                # Startseite (Slider, News-Teaser, Kacheln)
 ├── aktuelles.qmd            # Beitragsarchiv mit Filter und RSS-Feed
 ├── beitraege/               # eine .qmd-Datei je Meldung
@@ -118,12 +118,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 ├── turnen/
 ├── skyline-run/
 ├── _data/                   # YAML-Daten: Mannschaften, Zeiten, Kontakte, Termine
-├── _vorlagen/               # Vorlagen (wird nicht veroeffentlicht)
+├── _vorlagen/               # Vorlagen (wird nicht veröffentlicht)
 ├── _includes/               # gemeinsame HTML-Schnipsel (wie PHP-include)
 ├── R/                       # Bausteine und Redaktionswerkzeuge
 ├── scss/tsg.scss            # Vereins-Stylesheet (Farben, Komponenten)
 ├── images/                  # Logo, Slider, Beitrags- und Sponsorenbilder
-├── dateien/                 # PDFs: Satzung, Antraege, Ergebnislisten
+├── dateien/                 # PDFs: Satzung, Anträge, Ergebnislisten
 └── docs/                    # Konzept und Redaktionshandbuch</code></pre>
 <p>Die URL-Struktur spiegelt diese Ordner eins zu eins wider: <code>fussball/senioren/erste-mannschaft.qmd</code> wird zu <code>/fussball/senioren/erste-mannschaft.html</code>.</p>
 <hr>
@@ -162,11 +162,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </tr>
 </tbody>
 </table>
-<p><strong>Wichtigster Grundsatz:</strong> Wiederkehrende Angaben stehen <strong>einmal</strong> in <code>_data/*.yml</code> und werden auf allen Seiten automatisch eingesetzt. Eine geaenderte Trainingszeit wird an einer Stelle gepflegt, nicht an fuenf.</p>
-<p>Ausfuehrlich beschrieben in:</p>
+<p><strong>Wichtigster Grundsatz:</strong> Wiederkehrende Angaben stehen <strong>einmal</strong> in <code>_data/*.yml</code> und werden auf allen Seiten automatisch eingesetzt. Eine geänderte Trainingszeit wird an einer Stelle gepflegt, nicht an fünf.</p>
+<p>Ausführlich beschrieben in:</p>
 <ul>
-<li><a href="docs/REDAKTION.md">docs/REDAKTION.md</a> - Handbuch fuer die Webredaktion</li>
-<li><a href="docs/KONZEPT.md">docs/KONZEPT.md</a> - Architektur, Rollen, Veroeffentlichung</li>
+<li><a href="docs/REDAKTION.md">docs/REDAKTION.md</a> - Handbuch für die Webredaktion</li>
+<li><a href="docs/KONZEPT.md">docs/KONZEPT.md</a> - Architektur, Rollen, Veröffentlichung</li>
 </ul>
 <hr>
 </section>
@@ -186,38 +186,38 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <tbody>
 <tr class="odd">
 <td><code>main</code></td>
-<td>Produktivstand. Jeder Push loest die Veroeffentlichung aus.</td>
+<td>Produktivstand. Jeder Push löst die Veröffentlichung aus.</td>
 </tr>
 <tr class="even">
 <td><code>develop</code></td>
-<td>Redaktionsstand. Hier sammeln sich Aenderungen bis zur Freigabe.</td>
+<td>Redaktionsstand. Hier sammeln sich Änderungen bis zur Freigabe.</td>
 </tr>
 <tr class="odd">
 <td><code>feature</code></td>
-<td>Ausgangspunkt fuer groessere Umbauten; einzelne Arbeiten in <code>feature/&lt;thema&gt;</code>.</td>
+<td>Ausgangspunkt für größere Umbauten; einzelne Arbeiten in <code>feature/&lt;thema&gt;</code>.</td>
 </tr>
 </tbody>
 </table>
 <p>Arbeitsweise:</p>
 <pre><code>feature/&lt;thema&gt;  -&gt;  develop  -&gt;  main  -&gt;  live</code></pre>
-<p>Der “Bearbeiten”-Stift auf der Website schreibt bewusst nach <code>develop</code> (eingestellt in <code>_quarto.yml</code> unter <code>repo-branch</code>) - so kann niemand versehentlich direkt die oeffentliche Seite aendern.</p>
+<p>Der “Bearbeiten”-Stift auf der Website schreibt bewusst nach <code>develop</code> (eingestellt in <code>_quarto.yml</code> unter <code>repo-branch</code>) - so kann niemand versehentlich direkt die öffentliche Seite ändern.</p>
 <hr>
 </section>
-<section id="veroeffentlichung" class="level2">
-<h2 class="anchored" data-anchor-id="veroeffentlichung">Veroeffentlichung</h2>
-<p>GitHub Actions uebernimmt beides automatisch:</p>
+<section id="veröffentlichung" class="level2">
+<h2 class="anchored" data-anchor-id="veröffentlichung">Veröffentlichung</h2>
+<p>GitHub Actions übernimmt beides automatisch:</p>
 <ul>
-<li><code>.github/workflows/pruefung.yml</code> - prueft jeden Push auf <code>develop</code> und jeden Pull Request (Inhaltspruefung + Testrendern, Vorschau als Artefakt).</li>
-<li><code>.github/workflows/veroeffentlichen.yml</code> - baut <code>main</code> und liefert nach GitHub Pages aus. Eine Variante fuer FTP-Webspace ist in der Datei als Kommentar hinterlegt.</li>
+<li><code>.github/workflows/pruefung.yml</code> - prüft jeden Push auf <code>develop</code> und jeden Pull Request (Inhaltsprüfung + Testrendern, Vorschau als Artefakt).</li>
+<li><code>.github/workflows/veroeffentlichen.yml</code> - baut <code>main</code> und liefert nach GitHub Pages aus. Eine Variante für FTP-Webspace ist in der Datei als Kommentar hinterlegt.</li>
 </ul>
-<p>Fuer eine eigene Domain die Datei <code>CNAME</code> mit dem Domainnamen im Projektstamm anlegen; sie wird beim Rendern mit ausgeliefert.</p>
+<p>Für eine eigene Domain die Datei <code>CNAME</code> mit dem Domainnamen im Projektstamm anlegen; sie wird beim Rendern mit ausgeliefert.</p>
 <hr>
 </section>
 <section id="offene-punkte" class="level2">
 <h2 class="anchored" data-anchor-id="offene-punkte">Offene Punkte</h2>
-<p>In <code>_quarto.yml</code> steht unter <code>repo-url</code> noch der Platzhalter <code>TSG-Niederdorfelden/TSG_Homepage</code>. Sobald das Repository auf GitHub liegt, dort die tatsaechliche Adresse eintragen - sonst zeigt der “Bearbeiten”-Stift ins Leere.</p>
-<p>Das Projekt enthaelt bewusst Platzhalter (<code>TODO</code>, <code>N.N.</code>), wo echte Vereinsdaten gebraucht werden - Namen, Beitragssaetze, Registernummer, Widget-Schluessel. <code>Rscript R/pruefe_inhalte.R</code> listet sie auf.</p>
-<p>Vor dem oeffentlichen Start muessen <strong>Impressum und Datenschutzerklaerung</strong> vom Vorstand geprueft und vervollstaendigt werden.</p>
+<p>Das Repository liegt unter <a href="https://github.com/The-Agencies/TSG_Homepage" class="uri">https://github.com/The-Agencies/TSG_Homepage</a> und ist derzeit <strong>privat</strong>. Für die Veröffentlichung über GitHub Pages muss es entweder öffentlich geschaltet werden oder der Account einen Plan mit Pages für private Repositories haben. Alternativ die FTP-Variante in <code>.github/workflows/veroeffentlichen.yml</code> verwenden.</p>
+<p>Das Projekt enthält bewusst Platzhalter (<code>TODO</code>, <code>N.N.</code>), wo echte Vereinsdaten gebraucht werden - Namen, Beitragssätze, Registernummer, Widget-Schlüssel. <code>Rscript R/pruefe_inhalte.R</code> listet sie auf.</p>
+<p>Vor dem öffentlichen Start müssen <strong>Impressum und Datenschutzerklärung</strong> vom Vorstand geprüft und vervollständigt werden.</p>
 </section>
 </section>
 

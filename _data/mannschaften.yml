@@ -1,82 +1,97 @@
 # Alle Mannschaften des Vereins an einer Stelle.
-# "id" verknuepft den Datensatz mit der zugehoerigen .qmd-Seite.
-# "widget" -> Schluessel des fussball.de-Widgets (leer lassen = Platzhalter).
+# "id" verknüpft den Datensatz mit der zugehörigen .qmd-Seite.
+#
+# Verbandsdaten (Spielplan, Tabelle) - drei Stufen:
+#   widget:                Widget-Schlüssel aus dem Widgetcenter von
+#                          fussball.de. Nur der Verein kann ihn erzeugen,
+#                          er ist an die eingetragene Domain gebunden.
+#                          Ist er gesetzt, erscheint das echte Widget.
+#   fussball_de_team_id:   Team-Kennung bei fussball.de. Ohne Schlüssel
+#                          erscheint damit ein Direktlink auf Spielplan
+#                          und Tabelle der Mannschaft.
+#   verbandslink:          vollständige URL für andere Verbände (click-TT).
 teams:
   - id: erste-mannschaft
     name: "1. Mannschaft"
     abteilung: fussball
-    liga: "Kreisliga"            # TODO: aktuelle Liga eintragen
+    liga: "Kreisliga B Hanau"
     staffel: ""
     trainer: ["N.N."]
-    betreuer: ["N.N."]
+    betreuer: []
     training: ["Dienstag 19:30 - 21:00 Uhr", "Donnerstag 19:30 - 21:00 Uhr"]
-    spielstaette: "Sportanlage Am Sportfeld, Niederdorfelden"
-    kontakt: "fussball@tsg-niederdorfelden.de"
+    spielstaette: "Sportanlage Berger Straße, Niederdorfelden"
+    kontakt: "senioren@tsg-niederdorfelden.de"
     widget_typ: "fussball.de"
     widget: ""
+    fussball_de_team_id: "011MIBTCSG000000VTVG0001VTR8C1K7"
     kader: []
 
   - id: zweite-mannschaft
     name: "2. Mannschaft"
     abteilung: fussball
-    liga: "Kreisliga C"          # TODO
+    liga: "Kreisliga C Hanau"
     staffel: ""
     trainer: ["N.N."]
     betreuer: []
     training: ["Mittwoch 19:30 - 21:00 Uhr"]
-    spielstaette: "Sportanlage Am Sportfeld, Niederdorfelden"
-    kontakt: "fussball@tsg-niederdorfelden.de"
+    spielstaette: "Sportanlage Berger Straße, Niederdorfelden"
+    kontakt: "senioren@tsg-niederdorfelden.de"
     widget_typ: "fussball.de"
     widget: ""
+    fussball_de_team_id: "027AIG87JC000000VS5489B1VU8ROJMK"
     kader: []
 
   - id: alte-herren
     name: "Alte Herren"
     abteilung: fussball
-    liga: "Freizeitrunde"
+    liga: "aktuell kein Spielbetrieb"
     trainer: []
-    betreuer: ["N.N."]
-    training: ["Freitag 19:00 Uhr"]
-    spielstaette: "Sportanlage Am Sportfeld, Niederdorfelden"
-    kontakt: "fussball@tsg-niederdorfelden.de"
+    betreuer: ["Markus Schichor"]
+    training: []
+    spielstaette: "Sportanlage Berger Straße, Niederdorfelden"
+    kontakt: "senioren@tsg-niederdorfelden.de"
     widget_typ: "fussball.de"
     widget: ""
+    fussball_de_team_id: ""
 
   - id: f-jugend
     name: "F-Jugend"
     abteilung: fussball
-    liga: "F-Junioren"
+    liga: "F-Junioren (JSG Gronau-Dorfelden)"
     jahrgang: "2018/2019"
     trainer: ["N.N."]
     training: ["Montag 17:00 - 18:00 Uhr"]
-    spielstaette: "Sportanlage Am Sportfeld, Niederdorfelden"
-    kontakt: "jugend@tsg-niederdorfelden.de"
+    spielstaette: "Sportanlage Berger Straße, Niederdorfelden"
+    kontakt: "jugendfussball@tsg-niederdorfelden.de"
     widget_typ: "fussball.de"
     widget: ""
+    fussball_de_team_id: "02IF2EGG7O000000VS5489B2VU2I8R4H"
 
   - id: f2-jugend
     name: "F2-Jugend"
     abteilung: fussball
-    liga: "F-Junioren"
+    liga: "F-Junioren (JSG Gronau-Dorfelden)"
     jahrgang: "2019"
     trainer: ["N.N."]
     training: ["Montag 17:00 - 18:00 Uhr"]
-    spielstaette: "Sportanlage Am Sportfeld, Niederdorfelden"
-    kontakt: "jugend@tsg-niederdorfelden.de"
+    spielstaette: "Sportanlage Berger Straße, Niederdorfelden"
+    kontakt: "jugendfussball@tsg-niederdorfelden.de"
     widget_typ: "fussball.de"
     widget: ""
+    fussball_de_team_id: ""          # TODO: Kennung der zweiten F-Jugend prüfen
 
   - id: g-jugend
     name: "G-Jugend (Bambini)"
     abteilung: fussball
     liga: "G-Junioren"
-    jahrgang: "2020 und juenger"
+    jahrgang: "2020 und jünger"
     trainer: ["N.N."]
     training: ["Mittwoch 16:30 - 17:30 Uhr"]
-    spielstaette: "Sportanlage Am Sportfeld, Niederdorfelden"
-    kontakt: "jugend@tsg-niederdorfelden.de"
+    spielstaette: "Sportanlage Berger Straße, Niederdorfelden"
+    kontakt: "jugendfussball@tsg-niederdorfelden.de"
     widget_typ: "fussball.de"
     widget: ""
+    fussball_de_team_id: "02JEVOO63O000000VS5489B1VV6OGCVO"
 
   - id: g2-jugend
     name: "G2-Jugend (Bambini)"
@@ -85,40 +100,42 @@ teams:
     jahrgang: "2021"
     trainer: ["N.N."]
     training: ["Mittwoch 16:30 - 17:30 Uhr"]
-    spielstaette: "Sportanlage Am Sportfeld, Niederdorfelden"
-    kontakt: "jugend@tsg-niederdorfelden.de"
+    spielstaette: "Sportanlage Berger Straße, Niederdorfelden"
+    kontakt: "jugendfussball@tsg-niederdorfelden.de"
     widget_typ: "fussball.de"
     widget: ""
+    fussball_de_team_id: ""          # TODO: eigene Kennung, sobald gemeldet
 
   - id: eltern-kind-fussball
-    name: "Inklusiver Eltern-Kind-Fussball"
+    name: "Inklusiver Eltern-Kind-Fußball"
     abteilung: fussball
     liga: "kein Spielbetrieb"
     trainer: ["N.N."]
     training: ["Samstag 10:00 - 11:00 Uhr"]
-    spielstaette: "Sportanlage Am Sportfeld, Niederdorfelden"
-    kontakt: "jugend@tsg-niederdorfelden.de"
+    spielstaette: "Sportanlage Berger Straße, Niederdorfelden"
+    kontakt: "jugendfussball@tsg-niederdorfelden.de"
     widget: ""
 
   - id: tt-herren-1
     name: "Tischtennis Herren 1"
     abteilung: tischtennis
-    liga: "Kreisliga"            # TODO
-    trainer: ["N.N."]
+    liga: "Kreisliga 2 (HeTTV)"
+    trainer: []
     betreuer: []
-    training: ["Dienstag 20:00 - 22:00 Uhr", "Freitag 20:00 - 22:00 Uhr"]
-    spielstaette: "Sporthalle Niederdorfelden"
-    kontakt: "tischtennis@tsg-niederdorfelden.de"
+    training: ["Mittwoch 18:30 - 22:00 Uhr", "Freitag 18:00 - 22:00 Uhr"]
+    spielstaette: "Schulturnhalle der Struwwelpeter-Schule, Niederdorfelden"
+    kontakt: "info@tsg-niederdorfelden.de"
     widget_typ: "click-tt"
     widget: ""
+    verbandslink: "https://www.mytischtennis.de/click-tt/HeTTV/25--26/ligen/Kreisliga_2/gruppe/496284/tabelle/gesamt"
     kader: []
 
   - id: tt-jugend
     name: "Tischtennis Jugend"
     abteilung: tischtennis
-    liga: "Jugendrunde"
-    trainer: ["N.N."]
-    training: ["Freitag 18:00 - 20:00 Uhr"]
-    spielstaette: "Sporthalle Niederdorfelden"
-    kontakt: "tischtennis@tsg-niederdorfelden.de"
+    liga: "aktuell kein Jugendtraining"
+    trainer: []
+    training: ["Mittwoch 18:00 - 19:30 Uhr (Anfänger und Jugend)"]
+    spielstaette: "Schulturnhalle der Struwwelpeter-Schule, Niederdorfelden"
+    kontakt: "info@tsg-niederdorfelden.de"
     widget: ""

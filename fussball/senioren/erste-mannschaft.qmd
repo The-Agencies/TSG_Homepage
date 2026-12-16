@@ -11,11 +11,10 @@ tsg_mannschaft_steckbrief("erste-mannschaft")
 ## Spielplan & Tabelle
 
 ```{r}
-# Widget-Schluessel in _data/mannschaften.yml eintragen, dann erscheint
-# hier automatisch der Spielplan von fussball.de.
-tsg_widget("fussball.de",
-           id = tsg_data("mannschaften")$teams[[1]]$widget,
-           titel = "Spielplan & Tabelle 1. Mannschaft")
+# Solange kein Widget-Schlüssel hinterlegt ist, erscheint hier der
+# Direktlink auf Spielplan und Tabelle bei fussball.de.
+tsg_mannschaft_widget("erste-mannschaft",
+                      titel = "Spielplan & Tabelle 1. Mannschaft")
 ```
 
 ## Kader
@@ -27,7 +26,7 @@ tsg_kader("erste-mannschaft")
 ## Berichte
 
 Spielberichte der Ersten stehen unter
-[Aktuelles](../../aktuelles.qmd) in der Kategorie *Fussball*.
+[Aktuelles](../../aktuelles.qmd) in der Kategorie *Fußball*.
 
 ```{r}
 tsg_stand()

@@ -1,49 +1,93 @@
 # Ansprechpartner je Abteilung. Das Feld "abteilung" kann mehrere Werte haben.
+# Quelle: www.tsg-niederdorfelden.de (Stand 12/2026).
+# Datenschutz: private Rufnummern werden hier bewusst nicht veröffentlicht.
 personen:
-  - funktion: "Abteilungsleitung Fussball"
-    name: "N.N."
-    mail: "fussball@tsg-niederdorfelden.de"
+  - funktion: "Abteilungsleiter Fußball"
+    name: "Giuseppe Forciniti"
+    mail: "senioren@tsg-niederdorfelden.de"
     telefon: ""
     abteilung: [fussball]
 
-  - funktion: "Jugendleitung Fussball"
-    name: "N.N."
-    mail: "jugend@tsg-niederdorfelden.de"
+  - funktion: "stellv. Abteilungsleiter Fußball"
+    name: "Marcel Eisenhauer"
+    mail: "senioren@tsg-niederdorfelden.de"
     telefon: ""
     abteilung: [fussball]
 
-  - funktion: "Schiedsrichterobmann/-frau"
-    name: "N.N."
-    mail: "schiedsrichter@tsg-niederdorfelden.de"
+  - funktion: "Abteilung Senioren"
+    name: "Markus Daleiden"
+    mail: "senioren@tsg-niederdorfelden.de"
     telefon: ""
     abteilung: [fussball]
 
-  - funktion: "Abteilungsleitung Tischtennis"
-    name: "N.N."
-    mail: "tischtennis@tsg-niederdorfelden.de"
+  - funktion: "Jugendleiter Fußball"
+    name: "Christian Sander"
+    mail: "jugendfussball@tsg-niederdorfelden.de"
+    telefon: ""
+    abteilung: [fussball]
+
+  - funktion: "stellv. Jugendleiter Fußball"
+    name: "Alexander Holhorst"
+    mail: "jugendfussball@tsg-niederdorfelden.de"
+    telefon: ""
+    abteilung: [fussball]
+
+  - funktion: "Ansprechpartner Alte Herren"
+    name: "Markus Schichor"
+    mail: "senioren@tsg-niederdorfelden.de"
+    telefon: ""
+    abteilung: [fussball]
+
+  - funktion: "Abteilungsleiter Tischtennis"
+    name: "Ralph Emmel"
+    mail: "info@tsg-niederdorfelden.de"
     telefon: ""
     abteilung: [tischtennis]
 
-  - funktion: "Abteilungsleitung Turnen & Sportsfun"
-    name: "N.N."
+  - funktion: "stellv. Abteilungsleiter Tischtennis"
+    name: "Thomas Kuttig"
+    mail: "info@tsg-niederdorfelden.de"
+    telefon: ""
+    abteilung: [tischtennis]
+
+  - funktion: "Abteilungsleiterin Turnen & Sportsfun"
+    name: "Anne Schrimpf-Alt"
     mail: "turnen@tsg-niederdorfelden.de"
     telefon: ""
     abteilung: [turnen]
 
+  - funktion: "stellv. Abteilungsleiterin Turnen & Sportsfun"
+    name: "Viviane Serio"
+    mail: "turnen@tsg-niederdorfelden.de"
+    telefon: ""
+    abteilung: [turnen]
+
+  - funktion: "Übungsleitung Gymnastik"
+    name: "Karin Braun"
+    mail: "turnen@tsg-niederdorfelden.de"
+    telefon: ""
+    abteilung: [turnen]
+
+  - funktion: "Übungsleitung Leichtathletik"
+    name: "Dalibor Odadzic"
+    mail: "d.odadzic@gmx.de"
+    telefon: ""
+    abteilung: [turnen]
+
   - funktion: "Organisation Skyline Run"
-    name: "N.N."
+    name: "Carsten Frey"
     mail: "skylinerun@tsg-niederdorfelden.de"
     telefon: ""
     abteilung: [skyline-run]
 
   - funktion: "Vermietung Vereinsheim"
     name: "N.N."
-    mail: "vereinsheim@tsg-niederdorfelden.de"
+    mail: "info@tsg-niederdorfelden.de"
     telefon: ""
     abteilung: [verein]
 
   - funktion: "Webredaktion"
     name: "N.N."
-    mail: "web@tsg-niederdorfelden.de"
+    mail: "info@tsg-niederdorfelden.de"
     telefon: ""
     abteilung: [verein]

@@ -1,18 +1,18 @@
 ---
 title: "Junioren"
-description: "Jugendfussball bei der TSG Niederdorfelden - von der G-Jugend bis zur A-Jugend."
+description: "Jugendfußball bei der TSG Niederdorfelden - von der G-Jugend bis zur A-Jugend."
 ---
 
 ```{r}
 source("R/tsg_content.R")
 ```
 
-Im Jugendfussball der TSG trainieren die juengsten Jahrgaenge auf der eigenen
-Sportanlage. Fuer die aelteren Altersklassen (A bis E) besteht eine
+Im Jugendfußball der TSG trainieren die jüngsten Jahrgänge auf der eigenen
+Sportanlage. Für die älteren Altersklassen (A bis E) besteht eine
 Jugendspielgemeinschaft mit Nachbarvereinen.
 
 ::: {.tsg-infobox}
-**A- bis E-Jugend:** Spielbetrieb und Trainingszeiten laufen ueber die
+**A- bis E-Jugend:** Spielbetrieb und Trainingszeiten laufen über die
 Jugendspielgemeinschaft. Link bitte in dieser Datei eintragen:
 `fussball/junioren/index.qmd`.
 :::
@@ -25,7 +25,7 @@ tsg_kacheln(list(
   list(titel = "F2-Jugend", text = "Zweite Mannschaft der F-Junioren.", link = "f2-jugend.qmd"),
   list(titel = "G-Jugend", text = "Bambini - der Einstieg ab vier Jahren.", link = "g-jugend.qmd"),
   list(titel = "G2-Jugend", text = "Zweite Bambini-Gruppe.", link = "g2-jugend.qmd"),
-  list(titel = "Eltern-Kind-Fussball", text = "Inklusives Angebot fuer Kinder mit ihren Eltern.",
+  list(titel = "Eltern-Kind-Fußball", text = "Inklusives Angebot für Kinder mit ihren Eltern.",
        link = "eltern-kind-fussball.qmd")
 ))
 ```
@@ -42,9 +42,9 @@ tsg_tabelle(zeiten, c("Gruppe" = "gruppe", "Tag" = "tag",
 
 ## Mitmachen
 
-Ein Schnuppertraining ist jederzeit moeglich - einfach in Sportsachen zum
-Training kommen. Fuer die Anmeldung wird spaeter der
-[Spielerpassantrag](../spielerpassantrag.qmd) benoetigt.
+Ein Schnuppertraining ist jederzeit möglich - einfach in Sportsachen zum
+Training kommen. Für die Anmeldung wird später der
+[Spielerpassantrag](../spielerpassantrag.qmd) benötigt.
 
 ## Ansprechpartner
 

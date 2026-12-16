@@ -1,7 +1,7 @@
 project:
   type: website
   output-dir: _site
-  # Alle R-Code-Bloecke laufen im Projektstamm -> "R/tsg_content.R" und
+  # Alle R-Code-Blöcke laufen im Projektstamm -> "R/tsg_content.R" und
   # "_data/..." funktionieren aus jeder Unterseite heraus gleich.
   execute-dir: project
   render:
@@ -15,12 +15,12 @@ project:
 
 # ---------------------------------------------------------------------------
 # Website-Konfiguration
-# Redaktion: Menuestruktur wird ausschliesslich hier gepflegt.
+# Redaktion: Menüstruktur wird ausschließlich hier gepflegt.
 # Neue Seite = neue .qmd-Datei + ein Eintrag in der passenden Navigation.
 # ---------------------------------------------------------------------------
 website:
-  title: "TSG 1905 Niederdorfelden e.V."
-  description: "Turn- und Sportgemeinde 1905 Niederdorfelden e.V. - Fussball, Tischtennis, Turnen & Sportsfun"
+  title: "TSG Niederdorfelden 1921 e.V."
+  description: "Turn- und Sportgemeinde (TSG) Niederdorfelden 1921 e.V. - Fußball, Tischtennis, Turnen & Sportsfun"
   site-url: https://www.tsg-niederdorfelden.de
   favicon: images/tsg-logo.png
   search:
@@ -44,7 +44,7 @@ website:
     background: primary
     foreground: light
     logo: images/tsg-logo.png
-    logo-alt: "Logo TSG 1905 Niederdorfelden e.V."
+    logo-alt: "Logo TSG Niederdorfelden 1921 e.V."
     logo-href: "/"
     title: false
     collapse-below: lg
@@ -61,7 +61,7 @@ website:
             href: verein/vereinsheim.qmd
           - text: "Vorstand"
             href: verein/vorstand.qmd
-          - text: "Aeltestenrat"
+          - text: "Ältestenrat"
             href: verein/aeltestenrat.qmd
           - text: "Mitgliedschaft & Abmeldungen"
             href: verein/mitgliedschaft.qmd
@@ -71,9 +71,9 @@ website:
             href: verein/chronik.qmd
           - text: "Sponsoring"
             href: verein/sponsoring.qmd
-      - text: "Fussball"
+      - text: "Fußball"
         menu:
-          - text: "Abteilung Fussball"
+          - text: "Abteilung Fußball"
             href: fussball/index.qmd
           - text: "---"
           - text: "1. Mannschaft"
@@ -83,7 +83,7 @@ website:
           - text: "Spielausschuss"
             href: fussball/senioren/spielausschuss.qmd
           - text: "---"
-          - text: "Junioren (Uebersicht)"
+          - text: "Junioren (Übersicht)"
             href: fussball/junioren/index.qmd
           - text: "F-Jugend"
             href: fussball/junioren/f-jugend.qmd
@@ -93,7 +93,7 @@ website:
             href: fussball/junioren/g-jugend.qmd
           - text: "G2-Jugend"
             href: fussball/junioren/g2-jugend.qmd
-          - text: "Inklusiver Eltern-Kind-Fussball"
+          - text: "Inklusiver Eltern-Kind-Fußball"
             href: fussball/junioren/eltern-kind-fussball.qmd
           - text: "---"
           - text: "Alte Herren"
@@ -134,7 +134,7 @@ website:
             href: skyline-run/strecken.qmd
           - text: "TSG Laufkurs"
             href: skyline-run/laufkurs.qmd
-          - text: "Archiv frueherer Laeufe"
+          - text: "Archiv früherer Läufe"
             href: skyline-run/archiv.qmd
       - text: "Teamshop"
         href: teamshop.qmd
@@ -149,7 +149,7 @@ website:
         text: Instagram
 
   # Je Abteilung eine eigene Sidebar: ersetzt die Subdomain-Trennung
-  # (fussball.* / jugendfussball.*) des Walldorfer Vorbilds.
+  # (fußball.* / jugendfußball.*) des Walldorfer Vorbilds.
   sidebar:
     - id: verein
       title: "Die TSG"
@@ -165,7 +165,7 @@ website:
         - verein/chronik.qmd
         - verein/sponsoring.qmd
     - id: fussball
-      title: "Fussball"
+      title: "Fußball"
       style: floating
       background: light
       contents:
@@ -220,8 +220,8 @@ website:
     background: dark
     foreground: light
     left: |
-      **TSG 1905 Niederdorfelden e.V.**<br>
-      Am Sportfeld 1 - 61138 Niederdorfelden
+      **TSG Niederdorfelden 1921 e.V.**<br>
+      Berger Straße 20 - 61138 Niederdorfelden
     center:
       - text: "Kontakt"
         href: kontakt.qmd

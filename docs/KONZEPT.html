@@ -85,15 +85,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 <section id="konzept-wie-diese-homepage-betrieben-und-gepflegt-wird" class="level1">
 <h1>Konzept: Wie diese Homepage betrieben und gepflegt wird</h1>
-<p>Dieses Dokument beschreibt, <strong>warum</strong> die Seite so gebaut ist und <strong>wer</strong> welche Aufgabe hat. Das Handbuch fuer die taegliche Arbeit steht in <a href="REDAKTION.md">REDAKTION.md</a>.</p>
+<p>Dieses Dokument beschreibt, <strong>warum</strong> die Seite so gebaut ist und <strong>wer</strong> welche Aufgabe hat. Das Handbuch für die tägliche Arbeit steht in <a href="REDAKTION.md">REDAKTION.md</a>.</p>
 <hr>
 <section id="ausgangslage" class="level2">
 <h2 class="anchored" data-anchor-id="ausgangslage">1. Ausgangslage</h2>
-<p>Vereinsseiten scheitern selten an der Technik, sondern daran, dass nach zwei Jahren niemand mehr weiss, wie man sie aendert, und die eine Person mit dem Passwort nicht mehr im Verein ist. Das Konzept zielt deshalb auf drei Dinge:</p>
+<p>Vereinsseiten scheitern selten an der Technik, sondern daran, dass nach zwei Jahren niemand mehr weiß, wie man sie ändert, und die eine Person mit dem Passwort nicht mehr im Verein ist. Das Konzept zielt deshalb auf drei Dinge:</p>
 <ol type="1">
-<li><strong>Keine Abhaengigkeit von einer Person.</strong> Alles liegt im Git-Repository, jedes Vorstandsmitglied kann Zugriff bekommen.</li>
-<li><strong>Kein Wartungsaufwand.</strong> Statische Dateien - kein CMS-Update, keine Datenbank, keine Sicherheitsluecken durch veraltete Plugins.</li>
-<li><strong>Aenderungen an einer Stelle.</strong> Trainingszeiten, Ansprechpartner und Mannschaften stehen genau einmal im Projekt.</li>
+<li><strong>Keine Abhängigkeit von einer Person.</strong> Alles liegt im Git-Repository, jedes Vorstandsmitglied kann Zugriff bekommen.</li>
+<li><strong>Kein Wartungsaufwand.</strong> Statische Dateien - kein CMS-Update, keine Datenbank, keine Sicherheitslücken durch veraltete Plugins.</li>
+<li><strong>Änderungen an einer Stelle.</strong> Trainingszeiten, Ansprechpartner und Mannschaften stehen genau einmal im Projekt.</li>
 </ol>
 <hr>
 </section>
@@ -105,7 +105,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
  _data/*.yml  Daten          ├──&gt;  Quarto + R  ──&gt;  _site/  ──&gt;  Webserver
  images/      Bilder         │     (GitHub Action)        (GitHub Pages
  scss/        Gestaltung     ┘                             oder FTP)</code></pre>
-<p><strong>Vergleich zum Vorbild SV Rot-Weiss Walldorf:</strong> Dort erzeugt PHP die Seiten bei jedem Aufruf neu und bindet wiederkehrende Bausteine per <code>include</code> ein. Hier passiert dasselbe - nur einmalig beim Bauen statt bei jedem Besuch:</p>
+<p><strong>Vergleich zum Vorbild SV Rot-Weiß Walldorf:</strong> Dort erzeugt PHP die Seiten bei jedem Aufruf neu und bindet wiederkehrende Bausteine per <code>include</code> ein. Hier passiert dasselbe - nur einmalig beim Bauen statt bei jedem Besuch:</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 50%">
@@ -113,7 +113,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </colgroup>
 <thead>
 <tr class="header">
-<th>Rot-Weiss Walldorf</th>
+<th>Rot-Weiß Walldorf</th>
 <th>TSG_Homepage</th>
 </tr>
 </thead>
@@ -131,7 +131,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <td><code>beitraege/2026-09-14-titel.qmd</code></td>
 </tr>
 <tr class="even">
-<td>PHP-<code>include</code> fuer Header/Footer</td>
+<td>PHP-<code>include</code> für Header/Footer</td>
 <td><code>_quarto.yml</code> + <code>_includes/</code></td>
 </tr>
 <tr class="odd">
@@ -139,7 +139,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <td><code>scss/tsg.scss</code> mit denselben Farben</td>
 </tr>
 <tr class="even">
-<td>Bootstrap-Raster, Hamburger-Menue</td>
+<td>Bootstrap-Raster, Hamburger-Menü</td>
 <td>Bootstrap 5 (in Quarto enthalten)</td>
 </tr>
 <tr class="odd">
@@ -148,12 +148,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </tr>
 </tbody>
 </table>
-<p>Der entscheidende Unterschied: Beitraege und Mannschaften sind hier <strong>Daten</strong>, keine handgeschriebenen Seiten. Eine neue Mannschaft heisst: sechs Zeilen in <code>_data/mannschaften.yml</code> und eine zehnzeilige <code>.qmd</code>-Datei.</p>
+<p>Der entscheidende Unterschied: Beiträge und Mannschaften sind hier <strong>Daten</strong>, keine handgeschriebenen Seiten. Eine neue Mannschaft heißt: sechs Zeilen in <code>_data/mannschaften.yml</code> und eine zehnzeilige <code>.qmd</code>-Datei.</p>
 <hr>
 </section>
 <section id="die-datenschicht" class="level2">
 <h2 class="anchored" data-anchor-id="die-datenschicht">3. Die Datenschicht</h2>
-<p>Alles, was auf mehreren Seiten auftaucht oder sich regelmaessig aendert, liegt in <code>_data/</code>:</p>
+<p>Alles, was auf mehreren Seiten auftaucht oder sich regelmäßig ändert, liegt in <code>_data/</code>:</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 20%">
@@ -171,7 +171,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <tr class="odd">
 <td><code>verein.yml</code></td>
 <td>Name, Anschrift, Register, Bank</td>
-<td>Kontakt, Impressum, Datenschutz, Fusszeile</td>
+<td>Kontakt, Impressum, Datenschutz, Fußzeile</td>
 </tr>
 <tr class="even">
 <td><code>abteilungen.yml</code></td>
@@ -180,8 +180,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </tr>
 <tr class="odd">
 <td><code>vorstand.yml</code></td>
-<td>Vorstand, Aeltestenrat, Kassenpruefung</td>
-<td>Vorstandsseite, Aeltestenrat</td>
+<td>Vorstand, Ältestenrat, Kassenprüfung</td>
+<td>Vorstandsseite, Ältestenrat</td>
 </tr>
 <tr class="even">
 <td><code>ansprechpartner.yml</code></td>
@@ -216,12 +216,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </tbody>
 </table>
 <p>Gerendert werden diese Daten von den Funktionen in <code>R/tsg_content.R</code>. Sie sind die Entsprechung der PHP-<code>include</code>-Bausteine des Vorbilds:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">tsg_trainingszeiten</span>(<span class="st">"fussball"</span>)        <span class="co"># Tabelle aller Fussball-Einheiten</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">tsg_trainingszeiten</span>(<span class="st">"fussball"</span>)        <span class="co"># Tabelle aller Fußball-Einheiten</span></span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="fu">tsg_mannschaft_steckbrief</span>(<span class="st">"f-jugend"</span>)  <span class="co"># Liga, Trainer, Training, Kontakt</span></span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="fu">tsg_widget</span>(<span class="st">"fussball.de"</span>, <span class="at">id =</span> <span class="st">"..."</span>)  <span class="co"># Spielplan-iFrame oder Platzhalter</span></span>
-<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="fu">tsg_termine</span>(<span class="at">anzahl =</span> <span class="dv">5</span>)                <span class="co"># naechste Termine, alte fallen weg</span></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="fu">tsg_termine</span>(<span class="at">anzahl =</span> <span class="dv">5</span>)                <span class="co"># nächste Termine, alte fallen weg</span></span>
 <span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="fu">tsg_ansprechpartner</span>(<span class="st">"turnen"</span>)          <span class="co"># Kontakttabelle der Abteilung</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Ist ein Widget-Schluessel noch nicht hinterlegt, erscheint ein neutraler Platzhalter statt einer Fehlermeldung. Die Seite bleibt damit immer veroeffentlichungsfaehig.</p>
+<p>Ist ein Widget-Schlüssel noch nicht hinterlegt, erscheint ein neutraler Platzhalter statt einer Fehlermeldung. Die Seite bleibt damit immer veröffentlichungsfähig.</p>
 <hr>
 </section>
 <section id="rollen" class="level2">
@@ -258,7 +258,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <td><strong>Freigabe</strong></td>
 <td>Vorstand</td>
 <td>Merge nach <code>main</code></td>
-<td>Pruefung vor Veroffentlichung, Impressum und Datenschutz</td>
+<td>Prüfung vor Veroffentlichung, Impressum und Datenschutz</td>
 </tr>
 <tr class="even">
 <td><strong>Technische Betreuung</strong></td>
@@ -271,22 +271,22 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>Entscheidend ist die Vertretungsregel: <strong>mindestens zwei Personen</strong> haben Administratorrechte am Repository und kennen die Domain-Zugangsdaten.</p>
 <hr>
 </section>
-<section id="ablauf-einer-aenderung" class="level2">
-<h2 class="anchored" data-anchor-id="ablauf-einer-aenderung">5. Ablauf einer Aenderung</h2>
+<section id="ablauf-einer-änderung" class="level2">
+<h2 class="anchored" data-anchor-id="ablauf-einer-änderung">5. Ablauf einer Änderung</h2>
 <pre><code> Abteilung                Redaktion                 Vorstand              Live
  ---------                ---------                 --------              ----
  Issue-Formular   ──&gt;     Bearbeiten-Stift   ──&gt;    Pull Request   ──&gt;    main
  "Meldung                 oder lokal               develop -&gt; main      GitHub
-  einreichen"             quarto preview           pruefen &amp; mergen     Action
+  einreichen"             quarto preview           prüfen &amp; mergen     Action
                                │                                           │
                                └── Push auf develop ──&gt; automatische ───────┘
-                                                        Pruefung</code></pre>
+                                                        Prüfung</code></pre>
 <ol type="1">
-<li><strong>Melden:</strong> Wer keine Dateien bearbeiten will, nutzt auf GitHub das Formular <em>Meldung einreichen</em> oder <em>Daten aendern</em>. Daraus entsteht eine Aufgabe fuer die Redaktion.</li>
-<li><strong>Schreiben:</strong> Die Redaktion aendert die Datei - entweder ueber den “Bearbeiten”-Stift auf der Website (fuehrt direkt in den GitHub-Editor) oder lokal mit <code>quarto preview</code>.</li>
-<li><strong>Pruefen:</strong> Jeder Push auf <code>develop</code> loest die Pruefung aus: YAML-Syntax, fehlende Navigationsziele, fehlende Bilder, Beitraege ohne Datum. Das Ergebnis haengt als Vorschau-Artefakt am Lauf.</li>
+<li><strong>Melden:</strong> Wer keine Dateien bearbeiten will, nutzt auf GitHub das Formular <em>Meldung einreichen</em> oder <em>Daten ändern</em>. Daraus entsteht eine Aufgabe für die Redaktion.</li>
+<li><strong>Schreiben:</strong> Die Redaktion ändert die Datei - entweder über den “Bearbeiten”-Stift auf der Website (führt direkt in den GitHub-Editor) oder lokal mit <code>quarto preview</code>.</li>
+<li><strong>Prüfen:</strong> Jeder Push auf <code>develop</code> löst die Prüfung aus: YAML-Syntax, fehlende Navigationsziele, fehlende Bilder, Beiträge ohne Datum. Das Ergebnis hängt als Vorschau-Artefakt am Lauf.</li>
 <li><strong>Freigeben:</strong> Pull Request von <code>develop</code> nach <code>main</code>. Die Checkliste im Pull-Request-Formular erinnert an Bildrechte und Datenschutz.</li>
-<li><strong>Veroeffentlichen:</strong> Merge nach <code>main</code> - die Action baut und liefert aus. Von der Freigabe bis zur sichtbaren Aenderung vergehen wenige Minuten.</li>
+<li><strong>Veröffentlichen:</strong> Merge nach <code>main</code> - die Action baut und liefert aus. Von der Freigabe bis zur sichtbaren Änderung vergehen wenige Minuten.</li>
 </ol>
 <hr>
 </section>
@@ -322,18 +322,18 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <td>Webredaktion</td>
 </tr>
 <tr class="even">
-<td>jaehrlich vor dem Lauf</td>
+<td>jährlich vor dem Lauf</td>
 <td>Ausschreibung Skyline Run, alte Fassung ins Archiv</td>
 <td>Organisationsteam</td>
 </tr>
 <tr class="odd">
-<td>jaehrlich</td>
-<td>Impressum, Datenschutz, Sponsorenliste pruefen</td>
+<td>jährlich</td>
+<td>Impressum, Datenschutz, Sponsorenliste prüfen</td>
 <td>Vorstand</td>
 </tr>
 <tr class="even">
 <td>bei Bedarf</td>
-<td><code>Rscript R/pruefe_inhalte.R</code> fuer offene Platzhalter</td>
+<td><code>Rscript R/pruefe_inhalte.R</code> für offene Platzhalter</td>
 <td>Webredaktion</td>
 </tr>
 </tbody>
@@ -348,10 +348,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <li><strong>Kein Kontaktformular.</strong> Eine statische Seite kann keine Daten entgegennehmen; es gibt E-Mail-Adressen statt eines Formulars.</li>
 <li><strong>Keine Karteneinbindung</strong> ohne Einwilligung - stattdessen ein Link.</li>
 <li><strong>E-Mail-Adressen</strong> werden beim Rendern leicht verschleiert.</li>
-<li><strong>Personenbezogene Daten</strong> nur mit Einwilligung: keine privaten Rufnummern, Funktionspostfaecher statt privater Adressen.</li>
+<li><strong>Personenbezogene Daten</strong> nur mit Einwilligung: keine privaten Rufnummern, Funktionspostfächer statt privater Adressen.</li>
 <li><strong>Fotos</strong> nur mit Einwilligung der abgebildeten Personen; bei Kindern der Erziehungsberechtigten. Die Checkliste im Pull Request fragt das ab.</li>
 </ul>
-<p>Noch offen: Die Schriftarten werden derzeit von Google Fonts geladen. Fuer den Produktivbetrieb sollten sie lokal eingebunden werden - dann entfaellt die Uebertragung der IP-Adresse an Dritte und der entsprechende Abschnitt in der Datenschutzerklaerung.</p>
+<p>Noch offen: Die Schriftarten werden derzeit von Google Fonts geladen. Für den Produktivbetrieb sollten sie lokal eingebunden werden - dann entfällt die Übertragung der IP-Adresse an Dritte und der entsprechende Abschnitt in der Datenschutzerklärung.</p>
 <hr>
 </section>
 <section id="warum-quarto-und-nicht-wordpress" class="level2">
@@ -377,32 +377,32 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </tr>
 <tr class="even">
 <td>Wartung</td>
-<td>keine Updates noetig</td>
-<td>regelmaessige Sicherheitsupdates</td>
+<td>keine Updates nötig</td>
+<td>regelmäßige Sicherheitsupdates</td>
 </tr>
 <tr class="odd">
-<td>Angriffsflaeche</td>
+<td>Angriffsfläche</td>
 <td>kein Login, keine Datenbank</td>
-<td>haeufiges Angriffsziel</td>
+<td>häufiges Angriffsziel</td>
 </tr>
 <tr class="even">
 <td>Versionsgeschichte</td>
-<td>jede Aenderung nachvollziehbar, Ruecknahme jederzeit</td>
-<td>nur eingeschraenkt</td>
+<td>jede Änderung nachvollziehbar, Rücknahme jederzeit</td>
+<td>nur eingeschränkt</td>
 </tr>
 <tr class="odd">
-<td>Einstieg fuer Redaktion</td>
+<td>Einstieg für Redaktion</td>
 <td>Markdown lernen (ca. 30 Minuten)</td>
 <td>vertrauter Editor</td>
 </tr>
 <tr class="even">
 <td>Auswertungen und Grafiken</td>
-<td>direkt aus R heraus moeglich</td>
+<td>direkt aus R heraus möglich</td>
 <td>nur mit Zusatzmodulen</td>
 </tr>
 </tbody>
 </table>
-<p>Der eine Nachteil - Redakteure muessen Markdown und GitHub kennenlernen - wird abgefedert durch den “Bearbeiten”-Stift, die Issue-Formulare und das Redaktionshandbuch.</p>
+<p>Der eine Nachteil - Redakteure müssen Markdown und GitHub kennenlernen - wird abgefedert durch den “Bearbeiten”-Stift, die Issue-Formulare und das Redaktionshandbuch.</p>
 </section>
 </section>
 

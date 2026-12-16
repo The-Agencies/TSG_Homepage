@@ -1,10 +1,10 @@
 ---
 title: "Sponsoring"
-description: "Partner und Sponsoren der TSG Niederdorfelden - Moeglichkeiten der Unterstuetzung."
+description: "Partner und Sponsoren der TSG Niederdorfelden - Möglichkeiten der Unterstützung."
 ---
 
-Ohne die Unterstuetzung von Unternehmen aus Niederdorfelden und der Region
-waere der Sportbetrieb in diesem Umfang nicht moeglich. Dafuer sagen wir Danke.
+Ohne die Unterstützung von Unternehmen aus Niederdorfelden und der Region
+wäre der Sportbetrieb in diesem Umfang nicht möglich. Dafür sagen wir Danke.
 
 ## Unsere Partner
 
@@ -13,13 +13,13 @@ source("R/tsg_content.R")
 tsg_sponsoren()
 ```
 
-## Moeglichkeiten der Unterstuetzung
+## Möglichkeiten der Unterstützung
 
-- **Trikot- und Ausruestungssponsoring** fuer eine Mannschaft
-- **Bandenwerbung** auf der Sportanlage Am Sportfeld
+- **Trikot- und Ausrüstungssponsoring** für eine Mannschaft
+- **Bandenwerbung** auf der Sportanlage Berger Straße
 - **Logo-Platzierung** auf dieser Internetseite
 - **Partner des Dorfelder Skyline Run**
-- **Sachspenden** fuer Jugendarbeit und Vereinsfeste
+- **Sachspenden** für Jugendarbeit und Vereinsfeste
 
 ::: {.tsg-infobox}
 Interesse? Wir stellen gerne ein Angebot zusammen. Ansprechpartner ist der

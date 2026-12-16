@@ -1,6 +1,6 @@
 # TSG_Homepage
 
-Vereinshomepage der **TSG 1905 Niederdorfelden e.V.** als Quarto-Website.
+Vereinshomepage der **TSG Niederdorfelden 1921 e.V.** als Quarto-Website.
 
 Die Seite ist statisch: Quarto erzeugt aus Markdown-Dateien und YAML-Daten
 fertiges HTML. Es gibt keine Datenbank, kein PHP und keinen Login - und damit
@@ -10,9 +10,9 @@ nichts, was gehackt, vergessen oder teuer gewartet werden muss.
   `rot-weiss-walldorf.de` (Trennung nach Sparten, Teaser-Slider auf der
   Startseite, Beitragsarchiv, Verbands-Widgets).
 - Abteilungsgliederung und Seitenbaum folgen `tsg-niederdorfelden.de`.
-- Als Vereinsrot wird ausschliesslich **CMYK 0 / 86 / 97 / 0** verwendet
-  (`#e31b22`); Abstufungen entstehen nur ueber Transparenz desselben Tons.
-  Ergaenzende Nichtfarben: Anthrazit `#1f2429`, Grau `#4b5563`.
+- Als Vereinsrot wird ausschließlich **CMYK 0 / 86 / 97 / 0** verwendet
+  (`#e31b22`); Abstufungen entstehen nur über Transparenz desselben Tons.
+  Ergänzende Nichtfarben: Anthrazit `#1f2429`, Grau `#4b5563`.
 
 ---
 
@@ -31,8 +31,8 @@ Weitere Befehle:
 
 ```bash
 quarto render                       # komplette Seite nach _site/ bauen
-Rscript R/pruefe_inhalte.R          # Inhalte und Links pruefen
-Rscript R/neuer_beitrag.R "Titel" Fussball   # neue Meldung anlegen
+Rscript R/pruefe_inhalte.R          # Inhalte und Links prüfen
+Rscript R/neuer_beitrag.R "Titel" Fußball   # neue Meldung anlegen
 ```
 
 ---
@@ -41,7 +41,7 @@ Rscript R/neuer_beitrag.R "Titel" Fussball   # neue Meldung anlegen
 
 ```
 TSG_Homepage/
-├── _quarto.yml              # Navigation, Theme, Fuss- und Kopfzeile
+├── _quarto.yml              # Navigation, Theme, Fuß- und Kopfzeile
 ├── index.qmd                # Startseite (Slider, News-Teaser, Kacheln)
 ├── aktuelles.qmd            # Beitragsarchiv mit Filter und RSS-Feed
 ├── beitraege/               # eine .qmd-Datei je Meldung
@@ -51,12 +51,12 @@ TSG_Homepage/
 ├── turnen/
 ├── skyline-run/
 ├── _data/                   # YAML-Daten: Mannschaften, Zeiten, Kontakte, Termine
-├── _vorlagen/               # Vorlagen (wird nicht veroeffentlicht)
+├── _vorlagen/               # Vorlagen (wird nicht veröffentlicht)
 ├── _includes/               # gemeinsame HTML-Schnipsel (wie PHP-include)
 ├── R/                       # Bausteine und Redaktionswerkzeuge
 ├── scss/tsg.scss            # Vereins-Stylesheet (Farben, Komponenten)
 ├── images/                  # Logo, Slider, Beitrags- und Sponsorenbilder
-├── dateien/                 # PDFs: Satzung, Antraege, Ergebnislisten
+├── dateien/                 # PDFs: Satzung, Anträge, Ergebnislisten
 └── docs/                    # Konzept und Redaktionshandbuch
 ```
 
@@ -78,12 +78,12 @@ Es gibt drei Wege - je nach technischer Erfahrung:
 
 **Wichtigster Grundsatz:** Wiederkehrende Angaben stehen **einmal** in
 `_data/*.yml` und werden auf allen Seiten automatisch eingesetzt. Eine
-geaenderte Trainingszeit wird an einer Stelle gepflegt, nicht an fuenf.
+geänderte Trainingszeit wird an einer Stelle gepflegt, nicht an fünf.
 
-Ausfuehrlich beschrieben in:
+Ausführlich beschrieben in:
 
-- [docs/REDAKTION.md](docs/REDAKTION.md) - Handbuch fuer die Webredaktion
-- [docs/KONZEPT.md](docs/KONZEPT.md) - Architektur, Rollen, Veroeffentlichung
+- [docs/REDAKTION.md](docs/REDAKTION.md) - Handbuch für die Webredaktion
+- [docs/KONZEPT.md](docs/KONZEPT.md) - Architektur, Rollen, Veröffentlichung
 
 ---
 
@@ -91,9 +91,9 @@ Ausfuehrlich beschrieben in:
 
 | Branch | Zweck |
 |--------|-------|
-| `main` | Produktivstand. Jeder Push loest die Veroeffentlichung aus. |
-| `develop` | Redaktionsstand. Hier sammeln sich Aenderungen bis zur Freigabe. |
-| `feature` | Ausgangspunkt fuer groessere Umbauten; einzelne Arbeiten in `feature/<thema>`. |
+| `main` | Produktivstand. Jeder Push löst die Veröffentlichung aus. |
+| `develop` | Redaktionsstand. Hier sammeln sich Änderungen bis zur Freigabe. |
+| `feature` | Ausgangspunkt für größere Umbauten; einzelne Arbeiten in `feature/<thema>`. |
 
 Arbeitsweise:
 
@@ -103,21 +103,21 @@ feature/<thema>  ->  develop  ->  main  ->  live
 
 Der "Bearbeiten"-Stift auf der Website schreibt bewusst nach `develop`
 (eingestellt in `_quarto.yml` unter `repo-branch`) - so kann niemand
-versehentlich direkt die oeffentliche Seite aendern.
+versehentlich direkt die öffentliche Seite ändern.
 
 ---
 
-## Veroeffentlichung
+## Veröffentlichung
 
-GitHub Actions uebernimmt beides automatisch:
+GitHub Actions übernimmt beides automatisch:
 
-- `.github/workflows/pruefung.yml` - prueft jeden Push auf `develop` und jeden
-  Pull Request (Inhaltspruefung + Testrendern, Vorschau als Artefakt).
+- `.github/workflows/pruefung.yml` - prüft jeden Push auf `develop` und jeden
+  Pull Request (Inhaltsprüfung + Testrendern, Vorschau als Artefakt).
 - `.github/workflows/veroeffentlichen.yml` - baut `main` und liefert nach
-  GitHub Pages aus. Eine Variante fuer FTP-Webspace ist in der Datei als
+  GitHub Pages aus. Eine Variante für FTP-Webspace ist in der Datei als
   Kommentar hinterlegt.
 
-Fuer eine eigene Domain die Datei `CNAME` mit dem Domainnamen im Projektstamm
+Für eine eigene Domain die Datei `CNAME` mit dem Domainnamen im Projektstamm
 anlegen; sie wird beim Rendern mit ausgeliefert.
 
 ---
@@ -126,14 +126,14 @@ anlegen; sie wird beim Rendern mit ausgeliefert.
 
 Das Repository liegt unter
 <https://github.com/The-Agencies/TSG_Homepage> und ist derzeit **privat**.
-Fuer die Veroeffentlichung ueber GitHub Pages muss es entweder oeffentlich
-geschaltet werden oder der Account einen Plan mit Pages fuer private
+Für die Veröffentlichung über GitHub Pages muss es entweder öffentlich
+geschaltet werden oder der Account einen Plan mit Pages für private
 Repositories haben. Alternativ die FTP-Variante in
 `.github/workflows/veroeffentlichen.yml` verwenden.
 
-Das Projekt enthaelt bewusst Platzhalter (`TODO`, `N.N.`), wo echte
-Vereinsdaten gebraucht werden - Namen, Beitragssaetze, Registernummer,
-Widget-Schluessel. `Rscript R/pruefe_inhalte.R` listet sie auf.
+Das Projekt enthält bewusst Platzhalter (`TODO`, `N.N.`), wo echte
+Vereinsdaten gebraucht werden - Namen, Beitragssätze, Registernummer,
+Widget-Schlüssel. `Rscript R/pruefe_inhalte.R` listet sie auf.
 
-Vor dem oeffentlichen Start muessen **Impressum und Datenschutzerklaerung**
-vom Vorstand geprueft und vervollstaendigt werden.
+Vor dem öffentlichen Start müssen **Impressum und Datenschutzerklärung**
+vom Vorstand geprüft und vervollständigt werden.

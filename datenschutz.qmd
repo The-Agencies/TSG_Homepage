@@ -1,12 +1,12 @@
 ---
-title: "Datenschutzerklaerung"
-description: "Datenschutzerklaerung der TSG 1905 Niederdorfelden e.V."
+title: "Datenschutzerklärung"
+description: "Datenschutzerklärung der TSG Niederdorfelden 1921 e.V."
 toc: true
 ---
 
 ::: {.tsg-infobox}
-**Rechtlicher Hinweis:** Dieser Text ist ein Geruest und ersetzt keine
-Rechtsberatung. Er muss an die tatsaechlich eingesetzte Technik angepasst und
+**Rechtlicher Hinweis:** Dieser Text ist ein Gerüst und ersetzt keine
+Rechtsberatung. Er muss an die tatsächlich eingesetzte Technik angepasst und
 vom Vorstand freigegeben werden - insbesondere die Abschnitte zu Hosting und
 eingebetteten Inhalten.
 :::
@@ -30,8 +30,8 @@ Cookies, verwendet kein Tracking und bindet keine Werbenetzwerke ein.
 
 Der Hosting-Anbieter erhebt beim Aufruf der Seite automatisch Daten in
 sogenannten Server-Logdateien: aufgerufene Seite, Datum und Uhrzeit,
-uebertragene Datenmenge, Referrer, Browsertyp und IP-Adresse. Die Verarbeitung
-erfolgt zur Sicherstellung eines stoerungsfreien Betriebs auf Grundlage von
+übertragene Datenmenge, Referrer, Browsertyp und IP-Adresse. Die Verarbeitung
+erfolgt zur Sicherstellung eines störungsfreien Betriebs auf Grundlage von
 Artikel 6 Absatz 1 Buchstabe f DS-GVO.
 
 TODO: Hosting-Anbieter benennen und - falls erforderlich - auf den Vertrag zur
@@ -39,40 +39,40 @@ Auftragsverarbeitung hinweisen.
 
 ## Schriftarten
 
-Diese Seite laedt Schriftarten von einem externen Anbieter (Google Fonts).
-Dabei wird die IP-Adresse an dessen Server uebertragen.
+Diese Seite lädt Schriftarten von einem externen Anbieter (Google Fonts).
+Dabei wird die IP-Adresse an dessen Server übertragen.
 
 TODO: Schriften lokal einbinden (empfohlen) oder diesen Abschnitt beibehalten.
-Beim lokalen Einbinden entfaellt die Uebertragung vollstaendig.
+Beim lokalen Einbinden entfällt die Übertragung vollständig.
 
 ## Eingebettete Inhalte Dritter
 
-Auf einzelnen Seiten koennen Spielplaene und Tabellen externer Anbieter
+Auf einzelnen Seiten können Spielpläne und Tabellen externer Anbieter
 (z.B. fussball.de, FuPa, click-TT) eingebettet sein. Beim Aufruf dieser Seiten
 wird eine Verbindung zu den Servern der Anbieter hergestellt, wobei die
-IP-Adresse uebertragen wird. Es gelten zusaetzlich die Datenschutzhinweise der
+IP-Adresse übertragen wird. Es gelten zusätzlich die Datenschutzhinweise der
 jeweiligen Anbieter.
 
 ## Fotos von Mitgliedern
 
 Fotos von Veranstaltungen werden nur mit Einwilligung der abgebildeten
-Personen beziehungsweise deren Erziehungsberechtigten veroeffentlicht. Eine
-erteilte Einwilligung kann jederzeit mit Wirkung fuer die Zukunft widerrufen
-werden - eine formlose Nachricht an die oben genannte Adresse genuegt.
+Personen beziehungsweise deren Erziehungsberechtigten veröffentlicht. Eine
+erteilte Einwilligung kann jederzeit mit Wirkung für die Zukunft widerrufen
+werden - eine formlose Nachricht an die oben genannte Adresse genügt.
 
 ## Ihre Rechte
 
 Sie haben das Recht auf Auskunft (Artikel 15 DS-GVO), Berichtigung
-(Artikel 16), Loeschung (Artikel 17), Einschraenkung der Verarbeitung
-(Artikel 18), Datenuebertragbarkeit (Artikel 20) und Widerspruch
-(Artikel 21). Ausserdem besteht ein Beschwerderecht bei einer
-Datenschutzaufsichtsbehoerde; zustaendig ist der Hessische Beauftragte fuer
+(Artikel 16), Löschung (Artikel 17), Einschränkung der Verarbeitung
+(Artikel 18), Datenübertragbarkeit (Artikel 20) und Widerspruch
+(Artikel 21). Außerdem besteht ein Beschwerderecht bei einer
+Datenschutzaufsichtsbehörde; zuständig ist der Hessische Beauftragte für
 Datenschutz und Informationsfreiheit.
 
 ## Mitgliederdaten
 
 Die Verarbeitung von Mitgliederdaten (Beitragseinzug, Spielbetrieb, Meldung an
-Verbaende) erfolgt zur Erfuellung des Mitgliedschaftsverhaeltnisses nach
+Verbände) erfolgt zur Erfüllung des Mitgliedschaftsverhältnisses nach
 Artikel 6 Absatz 1 Buchstabe b DS-GVO und ist in einer gesonderten
 Datenschutzinformation geregelt.
 
