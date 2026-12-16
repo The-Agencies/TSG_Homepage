@@ -1,12 +1,14 @@
 # Sponsoren und Partner.
 # logo: Pfad relativ zum Projektstamm, z.B. images/sponsoren/firma.png
 # stufe: hauptsponsor | premium | partner
+# Quelle der Logos: www.tsg-niederdorfelden.de (Stand 12/2026).
 sponsoren:
-  - name: "Ihr Logo hier"
-    stufe: hauptsponsor
-    logo: ""
+  - name: "Malermeisterbetrieb Daleiden"
+    stufe: premium
+    logo: "images/sponsoren/malermeisterbetrieb-daleiden.jpg"
     web: ""
-  - name: "Partner werden"
+
+  - name: "Teamshop - JAKO / Teamsport Rhein-Main"
     stufe: partner
-    logo: ""
-    web: ""
+    logo: "images/sponsoren/teamshop-jako.png"
+    web: "https://team.jako.de/de/team/niederdorfelden/"

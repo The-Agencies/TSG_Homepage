@@ -295,20 +295,19 @@ table.tsg-table {
 // --- Sponsoren -------------------------------------------------------------
 .tsg-sponsoren {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.25rem;
   align-items: center;
   margin: 1.5rem 0;
 
+  // Partnerlogos in ihren eigenen Farben - kein Graufilter.
   img {
     max-width: 100%;
-    filter: grayscale(100%);
-    opacity: 0.8;
-    transition: all 0.2s ease;
+    height: auto;
+    transition: transform 0.2s ease;
 
     &:hover {
-      filter: none;
-      opacity: 1;
+      transform: scale(1.03);
     }
   }
 }
