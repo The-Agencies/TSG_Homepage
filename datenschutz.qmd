@@ -5,10 +5,9 @@ toc: true
 ---
 
 ::: {.tsg-infobox}
-**Rechtlicher Hinweis:** Dieser Text ist ein Gerüst und ersetzt keine
-Rechtsberatung. Er muss an die tatsächlich eingesetzte Technik angepasst und
-vom Vorstand freigegeben werden - insbesondere die Abschnitte zu Hosting und
-eingebetteten Inhalten.
+**Rechtlicher Hinweis:** Dieser Text beschreibt die Datenverarbeitung dieser
+Internetseite nach bestem Wissen, ersetzt aber keine Rechtsberatung. Vor der
+Veröffentlichung sollte ihn der Vorstand freigeben.
 :::
 
 ## Verantwortliche Stelle
@@ -16,65 +15,145 @@ eingebetteten Inhalten.
 ```{r}
 source("R/tsg_content.R")
 v <- tsg_data("verein")
-tsg_html(sprintf('<p><strong>%s</strong><br>%s<br>%s %s<br>E-Mail: %s</p>',
-                 v$name, v$strasse, v$plz, v$ort,
-                 gsub("@", "&#64;", v$mail, fixed = TRUE)))
+tsg_html(sprintf('<p><strong>%s</strong><br>%s<br>%s %s<br>Telefon: %s<br>E-Mail: %s</p>
+                  <p>Vertreten durch: %s</p>',
+                 v$name, v$strasse, v$plz, v$ort, v$telefon,
+                 gsub("@", "&#64;", v$mail, fixed = TRUE),
+                 v$vertretungsberechtigt))
 ```
 
-## Umfang der Datenverarbeitung
+Einen Datenschutzbeauftragten hat der Verein nicht bestellt; er ist dazu nach
+Paragraf 38 BDSG nicht verpflichtet.
 
-Diese Internetseite ist eine **statische Seite**. Sie setzt selbst keine
-Cookies, verwendet kein Tracking und bindet keine Werbenetzwerke ein.
+## Grundsatz: keine Inhalte von Dritten
 
-## Server-Logdateien
+Diese Internetseite ist eine **statische Seite**. Sie setzt keine Cookies,
+verwendet kein Tracking, bindet keine Werbenetzwerke ein und lädt beim Aufruf
+**keine Inhalte von fremden Servern** nach. Schriftarten, Stylesheets, Skripte
+und Bilder liegen vollständig auf dem Server dieser Seite.
 
-Der Hosting-Anbieter erhebt beim Aufruf der Seite automatisch Daten in
+Das gilt ausdrücklich auch für Schriftarten: Die verwendeten Schriften Lato
+und News Cycle werden lokal ausgeliefert, es entsteht keine Verbindung zu
+Google.
+
+## Hosting und Server-Logdateien
+
+Die Seite wird bei **GitHub Pages** gehostet, einem Dienst der GitHub Inc.,
+88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA, einem
+Tochterunternehmen der Microsoft Corporation.
+
+Beim Aufruf der Seite verarbeitet der Anbieter automatisch Daten in
 sogenannten Server-Logdateien: aufgerufene Seite, Datum und Uhrzeit,
-übertragene Datenmenge, Referrer, Browsertyp und IP-Adresse. Die Verarbeitung
-erfolgt zur Sicherstellung eines störungsfreien Betriebs auf Grundlage von
+übertragene Datenmenge, Referrer, Browsertyp und IP-Adresse. Diese
+Verarbeitung ist technisch notwendig, um die Seite auszuliefern und den
+störungsfreien Betrieb sicherzustellen. Rechtsgrundlage ist das berechtigte
+Interesse des Vereins an einer sicheren und funktionsfähigen Internetseite,
 Artikel 6 Absatz 1 Buchstabe f DS-GVO.
 
-TODO: Hosting-Anbieter benennen und - falls erforderlich - auf den Vertrag zur
-Auftragsverarbeitung hinweisen.
+Dabei werden Daten in die USA übermittelt. Microsoft, einschließlich GitHub,
+ist nach dem EU-US Data Privacy Framework zertifiziert; zusätzlich bestehen
+Standardvertragsklauseln. Einzelheiten stehen in der
+[Datenschutzerklärung von GitHub](https://docs.github.com/privacy).
 
-## Schriftarten
+Der Verein selbst hat keinen Zugriff auf diese Logdateien und wertet sie nicht
+aus.
 
-Diese Seite lädt Schriftarten von einem externen Anbieter (Google Fonts).
-Dabei wird die IP-Adresse an dessen Server übertragen.
+## Links zu externen Angeboten
 
-TODO: Schriften lokal einbinden (empfohlen) oder diesen Abschnitt beibehalten.
-Beim lokalen Einbinden entfällt die Übertragung vollständig.
+Auf einzelnen Seiten wird auf Angebote Dritter **verlinkt** - etwa auf
+Spielpläne und Tabellen bei fussball.de und click-TT, auf die Mannschaftsseiten
+der JSG Gronau-Dorfelden, auf den Teamshop sowie auf das Aufnahmeformular und
+die Profile des Vereins bei Facebook und Instagram.
 
-## Eingebettete Inhalte Dritter
+Diese Inhalte sind **bewusst nicht eingebettet**. Es wird also erst dann eine
+Verbindung zu den Servern der Anbieter aufgebaut, wenn Sie einen solchen Link
+aktiv anklicken. Dabei wird Ihre IP-Adresse an den jeweiligen Anbieter
+übertragen; es gelten dann dessen Datenschutzhinweise. Auf deren Inhalt hat der
+Verein keinen Einfluss.
 
-Auf einzelnen Seiten können Spielpläne und Tabellen externer Anbieter
-(z.B. fussball.de, FuPa, click-TT) eingebettet sein. Beim Aufruf dieser Seiten
-wird eine Verbindung zu den Servern der Anbieter hergestellt, wobei die
-IP-Adresse übertragen wird. Es gelten zusätzlich die Datenschutzhinweise der
-jeweiligen Anbieter.
+## Kontaktaufnahme
 
-## Fotos von Mitgliedern
+Diese Seite enthält kein Kontaktformular. Wenn Sie uns per E-Mail, Telefon oder
+Brief schreiben, verarbeiten wir Ihre Angaben, um Ihre Anfrage zu beantworten.
+Rechtsgrundlage ist Artikel 6 Absatz 1 Buchstabe b DS-GVO, wenn es um eine
+Mitgliedschaft geht, sonst Artikel 6 Absatz 1 Buchstabe f DS-GVO. Wir löschen
+die Daten, sobald die Anfrage erledigt ist und keine Aufbewahrungspflichten
+entgegenstehen.
 
-Fotos von Veranstaltungen werden nur mit Einwilligung der abgebildeten
-Personen beziehungsweise deren Erziehungsberechtigten veröffentlicht. Eine
-erteilte Einwilligung kann jederzeit mit Wirkung für die Zukunft widerrufen
-werden - eine formlose Nachricht an die oben genannte Adresse genügt.
+## Mitgliederdaten
+
+Die folgenden Angaben beschreiben die Verarbeitung im Rahmen der
+Mitgliedschaft. Sie beruhen auf Paragraf 19 der
+[Satzung](verein/satzung.qmd).
+
+**Welche Daten:** Name und Anschrift, Geburtsdatum, Telefonnummern,
+E-Mail-Adresse, Bankverbindung, Lizenzen sowie Funktionen im Verein.
+
+**Wozu und auf welcher Grundlage:** zur Begründung, Durchführung und Beendigung
+der Mitgliedschaft, insbesondere für Mitgliederverwaltung, Beitragseinzug und
+Spielbetrieb. Rechtsgrundlage ist Artikel 6 Absatz 1 Buchstabe b DS-GVO.
+
+**An wen weitergegeben:**
+
+- an den **Landessportbund Hessen** und die zuständigen Fachverbände, soweit
+  der Verein als Mitglied zur Meldung verpflichtet ist
+- an das **Versicherungsunternehmen** des Vereins, soweit das für Abschluss und
+  Abwicklung der Versicherungsverträge erforderlich ist
+- an **Print- und Telemedien** im Rahmen der Berichterstattung über den
+  Sportbetrieb
+
+Grundlage ist jeweils Artikel 6 Absatz 1 Buchstabe b beziehungsweise
+Buchstabe f DS-GVO.
+
+**Mitgliederlisten** erhalten Vorstandsmitglieder und sonstige Funktionsträger
+nur, soweit ihre Aufgabe im Verein das erfordert.
+
+**Speicherdauer:** Nach dem Ende der Mitgliedschaft werden die Daten gelöscht,
+sobald sie nicht mehr benötigt werden. Buchungsbelege und steuerlich relevante
+Unterlagen bewahrt der Verein entsprechend den gesetzlichen Fristen von sechs
+beziehungsweise zehn Jahren auf.
+
+## Veröffentlichung von Namen und Fotos
+
+Im Rahmen des Sportbetriebs veröffentlicht der Verein auf dieser Seite
+Ergebnisse, Mannschaftsaufstellungen, Berichte sowie Namen und Funktionen von
+Funktionsträgerinnen und Funktionsträgern. Rechtsgrundlage ist Artikel 6
+Absatz 1 Buchstabe f DS-GVO.
+
+**Fotos**, auf denen einzelne Personen erkennbar sind, veröffentlichen wir nur
+mit deren Einwilligung - bei Minderjährigen mit Einwilligung der
+Erziehungsberechtigten. Rechtsgrundlage ist Artikel 6 Absatz 1 Buchstabe a
+DS-GVO. Eine erteilte Einwilligung können Sie jederzeit mit Wirkung für die
+Zukunft widerrufen (Artikel 7 Absatz 3 DS-GVO); eine formlose Nachricht an die
+oben genannte Adresse genügt. Nach dem Widerruf entfernen wir die betreffenden
+Fotos von dieser Seite.
+
+Unabhängig davon können Sie der Veröffentlichung von Einzelfotos Ihrer Person
+und Ihrer personenbezogenen Daten jederzeit gegenüber dem Vorstand
+widersprechen.
+
+Private Telefonnummern von Trainerinnen, Trainern und Funktionsträgern
+veröffentlicht der Verein auf dieser Seite bewusst nicht.
 
 ## Ihre Rechte
 
 Sie haben das Recht auf Auskunft (Artikel 15 DS-GVO), Berichtigung
 (Artikel 16), Löschung (Artikel 17), Einschränkung der Verarbeitung
-(Artikel 18), Datenübertragbarkeit (Artikel 20) und Widerspruch
-(Artikel 21). Außerdem besteht ein Beschwerderecht bei einer
-Datenschutzaufsichtsbehörde; zuständig ist der Hessische Beauftragte für
-Datenschutz und Informationsfreiheit.
+(Artikel 18), Datenübertragbarkeit (Artikel 20) sowie das Recht, einer
+Verarbeitung auf Grundlage berechtigter Interessen zu widersprechen
+(Artikel 21). Haben Sie in eine Verarbeitung eingewilligt, können Sie diese
+Einwilligung jederzeit für die Zukunft widerrufen (Artikel 7 Absatz 3).
 
-## Mitgliederdaten
+Wenden Sie sich dafür an die oben genannte verantwortliche Stelle.
 
-Die Verarbeitung von Mitgliederdaten (Beitragseinzug, Spielbetrieb, Meldung an
-Verbände) erfolgt zur Erfüllung des Mitgliedschaftsverhältnisses nach
-Artikel 6 Absatz 1 Buchstabe b DS-GVO und ist in einer gesonderten
-Datenschutzinformation geregelt.
+Außerdem steht Ihnen ein Beschwerderecht bei einer Datenschutzaufsichtsbehörde
+zu. Zuständig ist:
+
+::: {.tsg-infobox}
+Der Hessische Beauftragte für Datenschutz und Informationsfreiheit<br>
+Postfach 3163, 65021 Wiesbaden<br>
+[datenschutz.hessen.de](https://datenschutz.hessen.de)
+:::
 
 ```{r}
 tsg_stand()
