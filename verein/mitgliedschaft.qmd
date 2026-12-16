@@ -6,35 +6,51 @@ description: "Mitglied werden bei der TSG Niederdorfelden - Beiträge, Aufnahmea
 ## Mitglied werden
 
 Ein Probetraining ist in allen Abteilungen jederzeit und unverbindlich
-möglich. Für die Aufnahme wird der Aufnahmeantrag ausgefüllt, unterschrieben
-und bei der Abteilungsleitung oder im Vereinsheim abgegeben.
+möglich. Für die Aufnahme gibt es zwei Wege: das Online-Formular oder die
+Beitrittserklärung zum Ausdrucken. Das ausgefüllte und unterschriebene
+Formular wird bei der Abteilungsleitung oder im Vereinsheim abgegeben.
+
+[Online-Formular ausfüllen](https://form.jotform.com/220683970967066){.btn .btn-primary}
+[Beitrittserklärung als PDF](../dateien/Beitrittserklaerung_TSG_Stand_2022.pdf){.btn .btn-outline-primary}
 
 ::: {.tsg-infobox}
-**Aufnahmeantrag:** `dateien/aufnahmeantrag.pdf` im Projekt hinterlegen und
-hier verlinken.
-<!-- [Aufnahmeantrag (PDF)](../dateien/aufnahmeantrag.pdf) -->
+Voraussetzung für die Mitgliedschaft ist ein erteiltes **SEPA-Lastschriftmandat**.
+Es ist Teil der Beitrittserklärung. Minderjährige brauchen zusätzlich die
+Unterschrift einer erziehungsberechtigten Person.
 :::
 
 ## Beiträge
 
-<!-- Redaktion: Beitragssätze nach Beschluss der Mitgliederversammlung pflegen. -->
+Der Jahresbeitrag gilt **für alle Abteilungen** - wer mehrere Angebote nutzt,
+zahlt nicht mehr.
 
 | Mitgliedschaft | Beitrag pro Jahr |
 |----------------|------------------|
-| Kinder und Jugendliche | TODO |
-| Erwachsene | TODO |
-| Familien | TODO |
-| Passive Mitglieder | TODO |
+| Kinder, Jugendliche und Rentner | 96,00 Euro |
+| Erwachsene | 120,00 Euro |
+| Familienbeitrag | 240,00 Euro |
+| Passive Mitgliedschaft (Fördermitglied) | 75,00 Euro |
 
-: Beitragsübersicht {.tsg-table tbl-colwidths="[60,40]"}
+: Beitragsübersicht, Stand 2022 {.tsg-table tbl-colwidths="[60,40]"}
 
-Der Beitrag wird per SEPA-Lastschrift eingezogen.
+Der Beitrag wird einmal jährlich per SEPA-Lastschrift eingezogen. Wird
+stattdessen eine Rechnung gestellt, erhebt der Verein ein Entgelt von
+5,00 Euro. Für geliehene vereinseigene Sportmaterialien haftet das Mitglied.
+
+<!-- Redaktion: Beitragssätze nach Beschluss der Mitgliederversammlung pflegen.
+     Quelle der aktuellen Sätze: dateien/Beitrittserklaerung_TSG_Stand_2022.pdf -->
 
 ## Abmeldung
 
-Die Kündigung der Mitgliedschaft erfolgt schriftlich (Brief oder E-Mail) unter
-Einhaltung der in der [Satzung](satzung.qmd) genannten Frist zum Ende des
-Geschäftsjahres.
+Die Kündigung der Mitgliedschaft erfolgt in Textform - am einfachsten per
+E-Mail an [info\@tsg-niederdorfelden.de](mailto:info@tsg-niederdorfelden.de).
+Nach Paragraf 7 der [Satzung](satzung.qmd) gilt eine Frist von **drei Monaten
+zum Ende des Geschäftsjahres**. Das Geschäftsjahr ist das Kalenderjahr: Eine
+Kündigung muss also bis zum **30. September** vorliegen, damit die
+Mitgliedschaft zum 31. Dezember desselben Jahres endet.
+
+Bei einem Austritt während des Jahres ist der Beitrag für das laufende
+Geschäftsjahr noch in voller Höhe zu zahlen.
 
 ```{r}
 source("R/tsg_content.R")
